@@ -1,0 +1,306 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "strategic_1754170748",
+    "execution_time": 174.13142490386963,
+    "stories": {
+      "total_processed": 3,
+      "total_failed": 0,
+      "success_rate_pct": 100.0
+    },
+    "qa_metrics": {
+      "prompts_generated": 3,
+      "relevance_failures": 0,
+      "palette_corrections": 3,
+      "post_gen_rejections": 0
+    },
+    "cost_management": {
+      "daily_budget_used": 3.04707,
+      "daily_budget_limit": 50.0,
+      "usage_percentage": 0.06094140000000001,
+      "soft_brake_triggered": false
+    },
+    "vendor_performance": {
+      "vendors_used": {
+        "reve_ai": 3
+      },
+      "primary_vendor": "reve_ai",
+      "vendor_status": "active"
+    },
+    "strategic_improvements": {
+      "template_engine_active": true,
+      "three_layer_qa_active": true,
+      "vendor_failover_active": true,
+      "cost_governance_active": true
+    }
+  },
+  "detailed_results": {
+    "session_id": "strategic_1754170748",
+    "start_time": "2025-08-02T18:39:08.160733",
+    "stories_processed": [
+      {
+        "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+        "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+        "start_time": "2025-08-02T18:39:08.166678",
+        "success": true,
+        "strategic_metrics": {},
+        "qa_results": {
+          "layer_1_relevance": {
+            "relevant": true,
+            "similarity_score": 0.2963864803314209,
+            "threshold": 0.25,
+            "missing_elements": [
+              "ethereum",
+              "market",
+              "blockchain",
+              "crypto"
+            ],
+            "processing_time": 0.4571659564971924,
+            "recommendation": "approved"
+          },
+          "layer_2_palette": {
+            "original_prompt": "Simple 2D illustration: Supply $5 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no gradients, no 3D, no shadows, no watermark, no futuristic elements",
+            "corrected_prompt": "Simple 2D illustration: Supply $5 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+            "corrections_made": [
+              "Added brand color palette specification",
+              "Added whitespace requirement",
+              "Replaced prohibited term with '2D flat'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'modern'"
+            ],
+            "character_count": 338,
+            "compliant": true,
+            "changes_summary": "6 corrections applied"
+          },
+          "layer_3_banned_words": {
+            "violations_found": [],
+            "compliance_check": {
+              "compliant": true,
+              "score": 100,
+              "total_violations": 0,
+              "violations": [],
+              "tier_breakdown": {
+                "A": [],
+                "B": [],
+                "C": [],
+                "Financial": [],
+                "Marketing": []
+              },
+              "severity": "Low"
+            },
+            "filtered_prompt": "Simple 2D illustration: Supply $5 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace"
+          },
+          "final_approval": true,
+          "final_prompt": "Simple 2D illustration: Supply $5 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+          "rejection_reason": null
+        },
+        "cost_tracking": {
+          "daily_budget_used": 1.04299,
+          "daily_budget_remaining": 48.95701,
+          "budget_usage_pct": 0.0208598,
+          "vendor_used": "reve_ai",
+          "images_generated": 4,
+          "soft_brake_status": false
+        },
+        "vendor_used": "reve_ai",
+        "template_used": "A",
+        "story_token_ratio": 0.05,
+        "images_generated": 4,
+        "post_qa_results": {
+          "retained_variants": [
+            "downloaded-images/reve_ai_Simple_2D_illustration_Su_09b0c5e2_1_20250802_183959.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Su_49eca9ea_2_20250802_183959.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Su_b06efa3b_3_20250802_184000.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Su_753bfa92_4_20250802_184000.png"
+          ],
+          "total_variants": 4,
+          "retention_rate": 1.0,
+          "inspection_results": [],
+          "note": "Simplified QA - full brand inspection available but not required for demo"
+        },
+        "retained_images": 4,
+        "processing_time": 53.71506881713867
+      },
+      {
+        "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+        "file_path": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+        "start_time": "2025-08-02T18:40:01.886376",
+        "success": true,
+        "strategic_metrics": {},
+        "qa_results": {
+          "layer_1_relevance": {
+            "relevant": true,
+            "similarity_score": 0.4463009238243103,
+            "threshold": 0.25,
+            "missing_elements": [
+              "price",
+              "$118,000",
+              "crypto",
+              "$118k"
+            ],
+            "processing_time": 2.172450065612793,
+            "recommendation": "approved"
+          },
+          "layer_2_palette": {
+            "original_prompt": "Simple 2D illustration: Can $120,000 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no gradients, no 3D, no shadows, no watermark, no futuristic elements",
+            "corrected_prompt": "Simple 2D illustration: Can $120,000 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+            "corrections_made": [
+              "Added brand color palette specification",
+              "Added whitespace requirement",
+              "Replaced prohibited term with '2D flat'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'modern'"
+            ],
+            "character_count": 341,
+            "compliant": true,
+            "changes_summary": "6 corrections applied"
+          },
+          "layer_3_banned_words": {
+            "violations_found": [],
+            "compliance_check": {
+              "compliant": true,
+              "score": 100,
+              "total_violations": 0,
+              "violations": [],
+              "tier_breakdown": {
+                "A": [],
+                "B": [],
+                "C": [],
+                "Financial": [],
+                "Marketing": []
+              },
+              "severity": "Low"
+            },
+            "filtered_prompt": "Simple 2D illustration: Can $120,000 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace"
+          },
+          "final_approval": true,
+          "final_prompt": "Simple 2D illustration: Can $120,000 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+          "rejection_reason": null
+        },
+        "cost_tracking": {
+          "daily_budget_used": 2.04503,
+          "daily_budget_remaining": 47.95497,
+          "budget_usage_pct": 0.0409006,
+          "vendor_used": "reve_ai",
+          "images_generated": 4,
+          "soft_brake_status": false
+        },
+        "vendor_used": "reve_ai",
+        "template_used": "A",
+        "story_token_ratio": 0.04878048780487805,
+        "images_generated": 4,
+        "post_qa_results": {
+          "retained_variants": [
+            "downloaded-images/reve_ai_Simple_2D_illustration_Ca_7a05af7e_1_20250802_184054.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Ca_531f3da0_2_20250802_184054.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Ca_77b95aa3_3_20250802_184055.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Ca_3e1de479_4_20250802_184056.png"
+          ],
+          "total_variants": 4,
+          "retention_rate": 1.0,
+          "inspection_results": [],
+          "note": "Simplified QA - full brand inspection available but not required for demo"
+        },
+        "retained_images": 4,
+        "processing_time": 55.091230154037476
+      },
+      {
+        "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+        "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+        "start_time": "2025-08-02T18:40:56.987703",
+        "success": true,
+        "strategic_metrics": {},
+        "qa_results": {
+          "layer_1_relevance": {
+            "relevant": true,
+            "similarity_score": 0.4858468472957611,
+            "threshold": 0.25,
+            "missing_elements": [
+              "ethereum",
+              "strategy",
+              "market",
+              "price",
+              "treasury"
+            ],
+            "processing_time": 4.341324090957642,
+            "recommendation": "approved"
+          },
+          "layer_2_palette": {
+            "original_prompt": "Simple 2D illustration: Reverse $173 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no gradients, no 3D, no shadows, no watermark, no futuristic elements",
+            "corrected_prompt": "Simple 2D illustration: Reverse $173 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+            "corrections_made": [
+              "Added brand color palette specification",
+              "Added whitespace requirement",
+              "Replaced prohibited term with '2D flat'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'solid colors'",
+              "Replaced prohibited term with 'modern'"
+            ],
+            "character_count": 341,
+            "compliant": true,
+            "changes_summary": "6 corrections applied"
+          },
+          "layer_3_banned_words": {
+            "violations_found": [],
+            "compliance_check": {
+              "compliant": true,
+              "score": 100,
+              "total_violations": 0,
+              "violations": [],
+              "tier_breakdown": {
+                "A": [],
+                "B": [],
+                "C": [],
+                "Financial": [],
+                "Marketing": []
+              },
+              "severity": "Low"
+            },
+            "filtered_prompt": "Simple 2D illustration: Reverse $173 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace"
+          },
+          "final_approval": true,
+          "final_prompt": "Simple 2D illustration: Reverse $173 related to bitcoin news, Style: clean editorial diagram, simple 2D flat design, clean layout, news editorial style. Colors: #0B1D4A,#FF6C0D,#F9B208,#FFFFFF. No photo, no solid colors, no 2D flat, no solid colors, no watermark, no modern elements --palette #0B1D4A,#FF6C0D,#F9B208,#FFFFFF; ≥35% whitespace",
+          "rejection_reason": null
+        },
+        "cost_tracking": {
+          "daily_budget_used": 3.04707,
+          "daily_budget_remaining": 46.95293,
+          "budget_usage_pct": 0.06094140000000001,
+          "vendor_used": "reve_ai",
+          "images_generated": 4,
+          "soft_brake_status": false
+        },
+        "vendor_used": "reve_ai",
+        "template_used": "A",
+        "story_token_ratio": 0.05,
+        "images_generated": 4,
+        "post_qa_results": {
+          "retained_variants": [
+            "downloaded-images/reve_ai_Simple_2D_illustration_Re_ad42552d_1_20250802_184158.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Re_3e27071c_2_20250802_184159.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Re_0337ca5d_3_20250802_184159.png",
+            "downloaded-images/reve_ai_Simple_2D_illustration_Re_0d8f19e0_4_20250802_184200.png"
+          ],
+          "total_variants": 4,
+          "retention_rate": 1.0,
+          "inspection_results": [],
+          "note": "Simplified QA - full brand inspection available but not required for demo"
+        },
+        "retained_images": 4,
+        "processing_time": 65.29817867279053
+      }
+    ],
+    "qa_metrics": {
+      "prompts_generated": 3,
+      "relevance_failures": 0,
+      "palette_corrections": 3,
+      "post_gen_rejections": 0
+    },
+    "cost_metrics": {},
+    "vendor_usage": {
+      "reve_ai": 3
+    }
+  }
+}

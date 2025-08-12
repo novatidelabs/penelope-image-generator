@@ -1,0 +1,42 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "editorial_v3_1754268733",
+    "pipeline_version": "editorial_1.0.0",
+    "execution_time": 0,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 0,
+      "success_rate_pct": 0
+    },
+    "images": {
+      "total_generated": 0,
+      "images_per_story": 0
+    },
+    "editorial_quality": {
+      "average_score": 0,
+      "editorial_style_applications": 0
+    },
+    "banned_words": {
+      "prompts_filtered": 0,
+      "total_violations": 0,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 0,
+      "images_per_minute": 0
+    }
+  },
+  "detailed_results": {
+    "session_id": "editorial_v3_1754268733",
+    "start_time": "2025-08-03T21:52:13.603885",
+    "pipeline_version": "editorial_1.0.0",
+    "stories_processed": [],
+    "total_images_generated": 0,
+    "editorial_quality_scores": [],
+    "banned_words_stats": {},
+    "editorial_stats": {}
+  }
+}

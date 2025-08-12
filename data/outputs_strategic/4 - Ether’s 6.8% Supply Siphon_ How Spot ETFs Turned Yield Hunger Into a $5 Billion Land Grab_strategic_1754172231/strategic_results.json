@@ -1,0 +1,82 @@
+{
+  "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+  "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+  "start_time": "2025-08-02T19:03:51.220920",
+  "success": true,
+  "strategic_metrics": {},
+  "qa_results": {
+    "layer_1_relevance": {
+      "relevant": true,
+      "similarity_score": 0.3424310088157654,
+      "threshold": 0.25,
+      "missing_elements": [
+        "crypto",
+        "market",
+        "blockchain",
+        "ethereum"
+      ],
+      "processing_time": 18.0070538520813,
+      "recommendation": "approved"
+    },
+    "layer_2_palette": {
+      "original_prompt": "Flat 2D editorial graphic showing golden coins and rising arrows for bitcoin news, with headline text '4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turn', flat 2D editorial illustration, completely flat design, navy blue, bright orange, golden yellow, white background, strictly 2D, flat design, no shadows, no depth, no 3D elements, if text needed, use story headline or key terms only",
+      "corrected_prompt": "Flat 2D editorial graphic showing golden coins and rising arrows for bitcoin news, with headline text '4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turn', flat 2D editorial illustration, completely flat design, navy blue, bright orange, golden yellow, white background, strictly 2D, flat design, no flat design, no flat surface, no completely flat 2D elements, if text needed, use story headline or key terms only with clear composition",
+      "corrections_made": [
+        "Added clarity concept",
+        "Replaced prohibited term with 'completely flat 2D'",
+        "Replaced prohibited term with 'flat surface'",
+        "Replaced prohibited term with 'flat design'"
+      ],
+      "character_count": 437,
+      "compliant": true,
+      "changes_summary": "4 corrections applied"
+    },
+    "layer_3_banned_words": {
+      "violations_found": [],
+      "compliance_check": {
+        "compliant": true,
+        "score": 100,
+        "total_violations": 0,
+        "violations": [],
+        "tier_breakdown": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "Financial": [],
+          "Marketing": []
+        },
+        "severity": "Low"
+      },
+      "filtered_prompt": "Flat 2D editorial graphic showing golden coins and rising arrows for bitcoin news, with headline text '4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turn', flat 2D editorial illustration, completely flat design, navy blue, bright orange, golden yellow, white background, strictly 2D, flat design, no flat design, no flat surface, no completely flat 2D elements, if text needed, use story headline or key terms only with clear composition"
+    },
+    "final_approval": true,
+    "final_prompt": "Flat 2D editorial graphic showing golden coins and rising arrows for bitcoin news, with headline text '4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turn', flat 2D editorial illustration, completely flat design, navy blue, bright orange, golden yellow, white background, strictly 2D, flat design, no flat design, no flat surface, no completely flat 2D elements, if text needed, use story headline or key terms only with clear composition",
+    "rejection_reason": null
+  },
+  "cost_tracking": {
+    "daily_budget_used": 8.06243,
+    "daily_budget_remaining": 41.93757,
+    "budget_usage_pct": 0.16124860000000002,
+    "vendor_used": "reve_ai",
+    "images_generated": 4,
+    "soft_brake_status": false
+  },
+  "vendor_used": "reve_ai",
+  "template_used": "A",
+  "story_token_ratio": 0.047619047619047616,
+  "images_generated": 4,
+  "post_qa_results": {
+    "retained_variants": [
+      "downloaded-images/reve_ai_Flat_2D_editorial_graphic_d9dcf8cf_1_20250802_190501.png",
+      "downloaded-images/reve_ai_Flat_2D_editorial_graphic_681031e6_2_20250802_190502.png",
+      "downloaded-images/reve_ai_Flat_2D_editorial_graphic_03eb3aa6_3_20250802_190503.png",
+      "downloaded-images/reve_ai_Flat_2D_editorial_graphic_ff73af4b_4_20250802_190504.png"
+    ],
+    "total_variants": 4,
+    "retention_rate": 1.0,
+    "inspection_results": [],
+    "note": "Simplified QA - full brand inspection available but not required for demo"
+  },
+  "retained_images": 4,
+  "processing_time": 77.91455292701721
+}

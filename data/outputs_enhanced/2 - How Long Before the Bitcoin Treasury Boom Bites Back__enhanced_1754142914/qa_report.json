@@ -1,0 +1,25 @@
+{
+  "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+  "qa_summary": {
+    "relevance_score": 0.39605215191841125,
+    "brand_compliance": 100.0,
+    "post_generation_rate": 0.0,
+    "template_used": "A",
+    "corrections_applied": 2
+  },
+  "cost_analysis": {
+    "provider_used": "sdxl_local",
+    "provider_name": "Local Stable Diffusion XL",
+    "attempts": 1,
+    "response_time": 8.00357985496521,
+    "cost": 0.008
+  },
+  "quality_metrics": {
+    "relevance_score": 0.39605215191841125,
+    "brand_compliance_score": 100.0,
+    "post_generation_score": 0.0,
+    "template_effectiveness": 2,
+    "cost_efficiency": 0.002
+  },
+  "processing_time": 27.158602952957153
+}

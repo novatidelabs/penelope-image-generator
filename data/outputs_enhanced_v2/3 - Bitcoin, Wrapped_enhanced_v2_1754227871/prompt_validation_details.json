@@ -1,0 +1,14 @@
+{
+  "is_valid": true,
+  "similarity_score": 0.1768238880918221,
+  "character_count": 193,
+  "brand_compliant": true,
+  "banned_words_clean": true,
+  "auto_fixes_applied": [
+    "Replaced 3D term with 2D equivalent: flat blueprint",
+    "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+    "Aggressively truncated from 717 to 193 characters"
+  ],
+  "final_prompt": "\"flat design editorial illustration depicting the rivalry between Bitcoin ETF and traditional gold funds; --palette #0B1D4A,#FF6C0D,#F9B208; flat blueprint; ≥35% whitespace; No 3D, no gradients",
+  "errors": []
+}

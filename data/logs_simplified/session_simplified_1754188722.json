@@ -1,0 +1,214 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "simplified_1754188722",
+    "execution_time": 125.23286485671997,
+    "stories": {
+      "total_processed": 3,
+      "total_failed": 0,
+      "success_rate_pct": 100.0
+    },
+    "images": {
+      "total_generated": 12
+    },
+    "compliance": {
+      "average_score": 90.0,
+      "total_banned_words_violations": 0,
+      "unique_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 41.74,
+      "images_per_minute": 5.75
+    }
+  },
+  "detailed_results": {
+    "session_id": "simplified_1754188722",
+    "start_time": "2025-08-02T23:38:42.273039",
+    "stories_processed": [
+      {
+        "story_name": "8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet",
+        "file_path": "top_stories/8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet.txt",
+        "start_time": "2025-08-02T23:38:42.273645",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 648,
+          "compliance_score": 70,
+          "banned_words_violations": 0,
+          "processing_time": 42.415945053100586
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 70,
+          "compliant": false,
+          "violations": [
+            "Contains forbidden 3D element: 3d",
+            "Contains forbidden 3D element: gradient"
+          ],
+          "character_count": 648,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": false
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_10f89e88_1_20250802_233921.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_72476c4e_2_20250802_233921.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_1400ba58_3_20250802_233922.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_7ff7ac22_4_20250802_233923.png"
+        ],
+        "processing_time": 42.415945053100586
+      },
+      {
+        "story_name": "Strategic_Test_Story",
+        "file_path": "top_stories/Strategic_Test_Story.txt",
+        "start_time": "2025-08-02T23:39:24.695106",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 697,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 42.94060301780701
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 697,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Design_a_flat_2D_editoria_96bcedb7_1_20250802_234004.png",
+          "downloaded-images/reve_ai_Design_a_flat_2D_editoria_bae53f51_2_20250802_234004.png",
+          "downloaded-images/reve_ai_Design_a_flat_2D_editoria_08c8460b_3_20250802_234005.png",
+          "downloaded-images/reve_ai_Design_a_flat_2D_editoria_cea897f7_4_20250802_234006.png"
+        ],
+        "processing_time": 42.94060301780701
+      },
+      {
+        "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+        "file_path": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+        "start_time": "2025-08-02T23:40:07.637720",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 641,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 39.86611795425415
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 641,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_cea81ae7_1_20250802_234045.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_afc8bd48_2_20250802_234045.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_54e0f667_3_20250802_234046.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_36426ae5_4_20250802_234047.png"
+        ],
+        "processing_time": 39.86611795425415
+      }
+    ],
+    "total_images_generated": 12,
+    "compliance_scores": [
+      70,
+      100,
+      100
+    ],
+    "banned_words_violations": []
+  }
+}

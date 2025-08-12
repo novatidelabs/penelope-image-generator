@@ -1,0 +1,19 @@
+{
+  "daily_costs": {
+    "2025-08-02": {
+      "total": 4.3999999999999995,
+      "gpt4_tokens": 0.0,
+      "image_generation": 4.3999999999999995,
+      "embeddings": 0.0,
+      "clip_analysis": 0.0,
+      "operations_count": {
+        "stories_processed": 7,
+        "images_generated": 44,
+        "prompts_created": 0,
+        "analyses_run": 0
+      }
+    }
+  },
+  "total_spent": 4.3999999999999995,
+  "last_reset": "2025-08-02"
+}

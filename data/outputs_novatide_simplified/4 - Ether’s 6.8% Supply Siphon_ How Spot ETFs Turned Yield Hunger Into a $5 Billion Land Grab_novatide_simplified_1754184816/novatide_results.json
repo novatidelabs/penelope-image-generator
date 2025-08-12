@@ -1,0 +1,24 @@
+{
+  "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+  "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+  "start_time": "2025-08-02T22:33:36.907709",
+  "success": true,
+  "error": null,
+  "novatide_enhancements": {
+    "original_prompt_length": 770,
+    "enhanced_prompt_length": 614,
+    "compliance_score": 25,
+    "banned_words_violations": 0,
+    "brand_compliant": false
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_f7ae73ee_1_20250802_223427.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_b90173f4_2_20250802_223428.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_54736dc4_3_20250802_223429.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_d51ae9b1_4_20250802_223430.png"
+  ],
+  "processing_time": 56.56982898712158,
+  "enhanced_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: financial analysis with Ether s 6.8% Supply Siphon How Spot ETFs Turned Yield. \n\nMANDATORY NOVATIDE SPECIFICATIONS:\n- Dark charcoal background #171717\n- Primary elements in vibrant orange #F98404\n- Secondary elements in golden orange #F9B208\n- Text and lines in white #FFFFFF\n\nSTYLE REQUIREMENTS:\n- Flat vector blueprint design\n- Technical grid pattern overlay\n- Figtree font for any text\n- Strictly 2D perspective only\n\nFORBIDDEN ELEMENTS:\n- Photography or realistic textures\n- 3D perspective or depth effects\n- Gradients or complex shading\n- Any colors outside specified palette"
+}

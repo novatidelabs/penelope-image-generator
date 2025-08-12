@@ -1,0 +1,47 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "strategic_1754166857",
+    "execution_time": 0,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 0,
+      "success_rate_pct": 0
+    },
+    "qa_metrics": {
+      "prompts_generated": 0,
+      "relevance_failures": 0,
+      "palette_corrections": 0,
+      "post_gen_rejections": 0
+    },
+    "cost_management": {
+      "daily_budget_used": 0.0,
+      "daily_budget_limit": 50.0,
+      "usage_percentage": 0.0,
+      "soft_brake_triggered": false
+    },
+    "vendor_performance": {
+      "vendors_used": {},
+      "vendor_health": {}
+    },
+    "strategic_improvements": {
+      "template_engine_active": true,
+      "three_layer_qa_active": true,
+      "vendor_failover_active": true,
+      "cost_governance_active": true
+    }
+  },
+  "detailed_results": {
+    "session_id": "strategic_1754166857",
+    "start_time": "2025-08-02T17:34:17.500507",
+    "stories_processed": [],
+    "qa_metrics": {
+      "prompts_generated": 0,
+      "relevance_failures": 0,
+      "palette_corrections": 0,
+      "post_gen_rejections": 0
+    },
+    "cost_metrics": {},
+    "vendor_usage": {}
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "story_name": "9 - The FTX Solana Overhang",
+  "file_path": "top_stories/9 - The FTX Solana Overhang.txt",
+  "start_time": "2025-08-03T15:18:40.199328",
+  "success": true,
+  "error": null,
+  "enhancement_metrics": {
+    "original_prompt_length": 706,
+    "final_prompt_length": 801,
+    "banned_words_violations": 0,
+    "brand_fixes_applied": 2,
+    "combined_compliance_score": 91.0,
+    "processing_time": 65.95186281204224
+  },
+  "banned_words_filtering": {
+    "original_prompt": "\"Create a flat design editorial illustration for a financial theme. The central focus should be a large coin with a distinct logo, precariously balanced on a tightrope, symbolizing risk and volatility. Below the rope, design a safety net with a distinctive logo. On one side of the rope, a figure pushes smaller coins towards the large coin. On the opposite side, depict lawyers contemplating three signs symbolizing exit routes. Use a clean layout and simple shs for a minimal design. The color palette should include navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a professional news graphic style with flat icons, simple typography, and a clear visual hierarchy.\"",
+    "filtered_prompt": "\"Create a flat design editorial illustration for a financial theme. The central focus should be a large coin with a distinct logo, precariously balanced on a tightrope, symbolizing risk and volatility. Below the rope, design a safety net with a distinctive logo. On one side of the rope, a figure pushes smaller coins towards the large coin. On the opposite side, depict lawyers contemplating three signs symbolizing exit routes. Use a clean layout and simple shs for a minimal design. The color palette should include navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a professional news graphic style with flat icons, simple typography, and a clear visual hierarchy.\"",
+    "violations": {
+      "tier_a": [],
+      "tier_b": [],
+      "tier_c": []
+    },
+    "total_violations": 0,
+    "compliance_score": 100,
+    "stats": {
+      "prompts_filtered": 1,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0,
+      "total_replacements": 0
+    }
+  },
+  "brand_enforcement": {
+    "original_prompt": "\"Create a flat design editorial illustration for a financial theme. The central focus should be a large coin with a distinct logo, precariously balanced on a tightrope, symbolizing risk and volatility. Below the rope, design a safety net with a distinctive logo. On one side of the rope, a figure pushes smaller coins towards the large coin. On the opposite side, depict lawyers contemplating three signs symbolizing exit routes. Use a clean layout and simple shs for a minimal design. The color palette should include navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a professional news graphic style with flat icons, simple typography, and a clear visual hierarchy.\"",
+    "enhanced_prompt": "\"Create a flat design editorial illustration for a financial theme. The central focus should be a large coin with a distinct logo, precariously balanced on a tightrope, symbolizing risk and volatility. Below the rope, design a safety net with a distinctive logo. On one side of the rope, a figure pushes smaller coins towards the large coin. On the opposite side, depict lawyers contemplating three signs symbolizing exit routes. Use a clean layout and simple shs for a minimal design. The color palette should include navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a professional news graphic style with flat icons, simple typography, and a clear visual hierarchy.\", flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme",
+    "fixes_applied": [
+      "Added flat blueprint tag",
+      "Applied Figtree typography"
+    ],
+    "quality_score": 85,
+    "brand_compliant": true,
+    "stats": {
+      "prompts_processed": 1,
+      "2d_fixes_applied": 0,
+      "color_injections": 0,
+      "blueprint_tags_added": 1,
+      "font_applications": 1
+    }
+  },
+  "legacy_brand_compliance": {
+    "score": 100,
+    "compliant": true,
+    "violations": [],
+    "character_count": 801,
+    "within_limits": true,
+    "banned_words_check": {
+      "compliant": true,
+      "score": 100,
+      "total_violations": 0,
+      "violations": [],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_28e1d5b4_1_20250803_151941.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_d5653983_2_20250803_151941.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_f38c485a_3_20250803_151942.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_29eb8efd_4_20250803_151943.png"
+  ],
+  "processing_time": 65.95186281204224
+}

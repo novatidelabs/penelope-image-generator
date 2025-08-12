@@ -1,0 +1,15 @@
+=== PROMPT EVOLUTION ===
+
+1. ORIGINAL PROMPT:
+Create a flat design editorial illustration for a financial news concept. The subject is a large, gold Ether coin being partially drawn into a vacuum cleaner, filled with tiny white dollar bills, symbolizing a significant investment. The vacuum cleaner is adorned with two simple, unbranded logos. In the background, small traders are redirected from a signpost towards the vacuum, indicating a shift in financial trends. The layout should be clean and minimal, using simple shs and clear typography. The color palette includes a dark navy (#171717) background, bright orange (#F98404) accents, gold (#F9B208) highlights, and white (#FFFFFF) elements. The style should be professional and clear, with a visual hierarchy and no complex effects or gradients.
+
+2. AFTER BANNED WORDS FILTERING:
+Create a flat design editorial illustration for a financial news concept. The subject is a large, gold Ether coin being partially drawn into a vacuum cleaner, filled with tiny white dollar bills, symbolizing a significant investment. The vacuum cleaner is adorned with two simple, unbranded logos. In the background, small traders are redirected from a signpost towards the vacuum, indicating a shift in financial trends. The layout should be clean and minimal, using simple shs and clear typography. The color palette includes a dark navy (#171717) background, bright orange (#F98404) accents, gold (#F9B208) highlights, and white (#FFFFFF) elements. The style should be professional and clear, with a visual hierarchy and no complex effects or gradients.
+
+3. FINAL ENHANCED PROMPT:
+Create a flat design editorial illustration for a financial news concept. The subject is a large, gold Ether coin being partially drawn into a vacuum cleaner, filled with tiny white dollar bills, symbolizing a significant investment. The vacuum cleaner is adorned with two simple, unbranded logos. In the background, small traders are redirected from a signpost towards the vacuum, indicating a shift in financial trends. The layout should be clean and minimal, using simple shs and clear typography. The color palette includes a dark navy (#171717) background, bright orange (#F98404) accents, gold (#F9B208) highlights, and white (#FFFFFF) elements. The style should be professional and clear, with a visual hierarchy and no complex effects or flat colors., flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme
+
+=== ENHANCEMENTS APPLIED ===
+• Replaced \bgradients\b with flat colors
+• Added flat blueprint tag
+• Applied Figtree typography

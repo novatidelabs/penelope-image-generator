@@ -1,0 +1,107 @@
+{
+  "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+  "file_path": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+  "start_time": "2025-08-04T16:24:30.319160",
+  "success": true,
+  "strategic_metrics": {},
+  "qa_results": {
+    "layer_1_relevance": {
+      "relevant": true,
+      "similarity_score": 0.43191859126091003,
+      "threshold": 0.25,
+      "missing_elements": [],
+      "processing_time": 0.7210211753845215,
+      "recommendation": "approved"
+    },
+    "layer_2_palette": {
+      "original_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: How analysis $65 in bitcoin shown as golden coins and rising arrows with text 'How Long Before the Bitcoin Treasury Boom Bites Back'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, 3D perspective, gradients, realistic textures, any colors not specified above",
+      "corrected_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: How analysis $65 in bitcoin shown as golden coins and rising arrows with text 'How Long Before the Bitcoin Treasury Boom Bites Back'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, 3D perspective, gradients, realistic textures, any colors not specified above",
+      "corrections_made": [],
+      "character_count": 507,
+      "compliant": true,
+      "changes_summary": "0 corrections applied"
+    },
+    "layer_3_banned_words": {
+      "violations_found": [],
+      "compliance_check": {
+        "compliant": true,
+        "score": 100,
+        "total_violations": 0,
+        "violations": [],
+        "tier_breakdown": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "Financial": [],
+          "Marketing": []
+        },
+        "severity": "Low"
+      },
+      "filtered_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: How analysis $65 in bitcoin shown as golden coins and rising arrows with text 'How Long Before the Bitcoin Treasury Boom Bites Back'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, 3D perspective, gradients, realistic textures, any colors not specified above"
+    },
+    "final_approval": true,
+    "final_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: How analysis $65 in bitcoin shown as golden coins and rising arrows with text 'How Long Before the Bitcoin Treasury Boom Bites Back'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, 3D perspective, gradients, realistic textures, any colors not specified above",
+    "rejection_reason": null
+  },
+  "cost_tracking": {
+    "daily_budget_used": 1.00378,
+    "daily_budget_remaining": 48.99622,
+    "budget_usage_pct": 0.0200756,
+    "vendor_used": "reve_ai",
+    "images_generated": 4,
+    "soft_brake_status": false
+  },
+  "vendor_used": "reve_ai",
+  "template_used": "A",
+  "story_token_ratio": 0.1,
+  "images_generated": 4,
+  "post_qa_results": {
+    "retained_variants": [
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1b94d63b_1_20250804_162524.png",
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_6d5f864e_2_20250804_162525.png",
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_6f04f48a_3_20250804_162526.png",
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_16f00a9e_4_20250804_162527.png"
+    ],
+    "total_variants": 4,
+    "retention_rate": 1.0,
+    "inspection_results": [
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1b94d63b_1_20250804_162524.png",
+        "passed": true,
+        "color_score": 0.925635019938151,
+        "clip_score": 0.8278841320914098,
+        "reason": null
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_6d5f864e_2_20250804_162525.png",
+        "passed": true,
+        "color_score": 0.9066486358642578,
+        "clip_score": 0.8278841320914098,
+        "reason": null
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_6f04f48a_3_20250804_162526.png",
+        "passed": true,
+        "color_score": 0.7984320322672526,
+        "clip_score": 0.8278841320914098,
+        "reason": null
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_16f00a9e_4_20250804_162527.png",
+        "passed": true,
+        "color_score": 0.8167559305826823,
+        "clip_score": 0.8278841320914098,
+        "reason": null
+      }
+    ],
+    "needs_retry": false,
+    "summary": {
+      "total_images": 4,
+      "passed": 4,
+      "failed": 0,
+      "pass_rate_percent": 100.0
+    }
+  },
+  "retained_images": 4,
+  "processing_time": 69.21501111984253
+}

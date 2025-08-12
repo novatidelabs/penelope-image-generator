@@ -1,0 +1,19 @@
+TECHNICAL BLUEPRINT ILLUSTRATION: 1. MAIN CONCEPT DESCRIPTION: Generate a minimalist, flat 2D blueprint-style illustration of a chessboard, where the chess pieces are represented by Bitcoins and Ethereum coins. The Bitcoins, organized in the sh of a king, and Ethereum coins, arranged as a queen, should be placed on opposite sides of the chessboard. The trading of Bitcoin for Ethereum by Bit Digital should be indicated by a trail of slightly faded, dashed white arrows connecting the two coin-based figures. 2. MANDATORY COLOR SPECIFICATIONS: The flat 2D design should strictly adhere to the Novatide brand guidelines, with specific color usage: a dark charcoal color (#171717) for the background, vibrant orange (#F98404) for the Bitcoin king, golden orange (#F9B208) for the Ethereum queen, and white (#FFFFFF) for the trade arrows. 3. STYLE REQUIREMENTS WITH 2D EMPHASIS: The de...
+
+MANDATORY NOVATIDE SPECIFICATIONS:
+- Dark charcoal background #171717
+- Primary elements in vibrant orange #F98404  
+- Secondary elements in golden orange #F9B208
+- Text and lines in white #FFFFFF
+
+STYLE REQUIREMENTS:
+- Flat vector blueprint design
+- Technical grid pattern overlay
+- Figtree font for any text
+- Strictly 2D perspective only
+
+FORBIDDEN ELEMENTS:
+- Photography or realistic textures
+- 3D perspective or depth effects
+- Gradients or complex shading
+- Any colors outside specified palette

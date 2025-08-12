@@ -1,0 +1,21 @@
+{
+  "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+  "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+  "start_time": "2025-08-03T12:12:20.103526",
+  "success": true,
+  "error": null,
+  "combined_quality_score": 65.0,
+  "images_generated": false,
+  "generation_skipped": "Low quality score",
+  "processing_time": 0.0006067752838134766,
+  "editorial_data": {
+    "themes": [
+      "cryptocurrency and digital finance",
+      "blockchain technology and decentralized systems",
+      "financial markets and economic forces"
+    ],
+    "editorial_quality": 50,
+    "banned_words_violations": 0,
+    "final_prompt_length": 884
+  }
+}

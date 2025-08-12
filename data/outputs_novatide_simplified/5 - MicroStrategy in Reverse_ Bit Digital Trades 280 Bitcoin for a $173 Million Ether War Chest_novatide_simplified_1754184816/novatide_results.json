@@ -1,0 +1,24 @@
+{
+  "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+  "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+  "start_time": "2025-08-02T22:35:37.491337",
+  "success": true,
+  "error": null,
+  "novatide_enhancements": {
+    "original_prompt_length": 724,
+    "enhanced_prompt_length": 608,
+    "compliance_score": 25,
+    "banned_words_violations": 0,
+    "brand_compliant": false
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_e7ff547a_1_20250802_223631.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1a440405_2_20250802_223632.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1a23df24_3_20250802_223633.png",
+    "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_5b64c1ce_4_20250802_223634.png"
+  ],
+  "processing_time": 59.12899422645569,
+  "enhanced_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: financial analysis with MicroStrategy in Reverse Bit Digital Trades 280. \n\nMANDATORY NOVATIDE SPECIFICATIONS:\n- Dark charcoal background #171717\n- Primary elements in vibrant orange #F98404\n- Secondary elements in golden orange #F9B208\n- Text and lines in white #FFFFFF\n\nSTYLE REQUIREMENTS:\n- Flat vector blueprint design\n- Technical grid pattern overlay\n- Figtree font for any text\n- Strictly 2D perspective only\n\nFORBIDDEN ELEMENTS:\n- Photography or realistic textures\n- 3D perspective or depth effects\n- Gradients or complex shading\n- Any colors outside specified palette"
+}

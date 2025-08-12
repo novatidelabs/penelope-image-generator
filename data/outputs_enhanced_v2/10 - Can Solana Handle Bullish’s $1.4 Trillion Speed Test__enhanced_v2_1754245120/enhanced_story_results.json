@@ -1,0 +1,83 @@
+{
+  "story_name": "10 - Can Solana Handle Bullish’s $1.4 Trillion Speed Test_",
+  "file_path": "top_stories/10 - Can Solana Handle Bullish’s $1.4 Trillion Speed Test_.txt",
+  "start_time": "2025-08-03T15:19:46.183533",
+  "success": true,
+  "error": null,
+  "enhancement_metrics": {
+    "original_prompt_length": 811,
+    "final_prompt_length": 906,
+    "banned_words_violations": 0,
+    "brand_fixes_applied": 2,
+    "combined_compliance_score": 87.0,
+    "processing_time": 74.17923402786255
+  },
+  "banned_words_filtering": {
+    "original_prompt": "\"Create a flat design editorial illustration for a financial news article. The subject is a stylized racetrack that subtly resembles a Solana blockchain, starting at 'Traditional Exchange' and ending at 'Public Blockchain'. A large, sleek bull, representing Bullish exchange, is running towards the finish, leaving a trail of $1.4 trillion dollar bills. Include faded silhouettes of other animals observing from the sidelines. Use a clean layout with simple shs and minimal elements, ensuring a clear visual hierarchy. The color palette should consist of navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for other elements. The style should be professional, clear, and focused on the news content, with flat icons and simple typography.\"",
+    "filtered_prompt": "\"Create a flat design editorial illustration for a financial news article. The subject is a stylized racetrack that subtly resembles a Solana blockchain, starting at 'Traditional Exchange' and ending at 'Public Blockchain'. A large, sleek bull, representing Bullish exchange, is running towards the finish, leaving a trail of $1.4 trillion dollar bills. Include faded silhouettes of other animals observing from the sidelines. Use a clean layout with simple shs and minimal elements, ensuring a clear visual hierarchy. The color palette should consist of navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for other elements. The style should be professional, clear, and focused on the news content, with flat icons and simple typography.\"",
+    "violations": {
+      "tier_a": [],
+      "tier_b": [],
+      "tier_c": []
+    },
+    "total_violations": 0,
+    "compliance_score": 100,
+    "stats": {
+      "prompts_filtered": 2,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0,
+      "total_replacements": 0
+    }
+  },
+  "brand_enforcement": {
+    "original_prompt": "\"Create a flat design editorial illustration for a financial news article. The subject is a stylized racetrack that subtly resembles a Solana blockchain, starting at 'Traditional Exchange' and ending at 'Public Blockchain'. A large, sleek bull, representing Bullish exchange, is running towards the finish, leaving a trail of $1.4 trillion dollar bills. Include faded silhouettes of other animals observing from the sidelines. Use a clean layout with simple shs and minimal elements, ensuring a clear visual hierarchy. The color palette should consist of navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for other elements. The style should be professional, clear, and focused on the news content, with flat icons and simple typography.\"",
+    "enhanced_prompt": "\"Create a flat design editorial illustration for a financial news article. The subject is a stylized racetrack that subtly resembles a Solana blockchain, starting at 'Traditional Exchange' and ending at 'Public Blockchain'. A large, sleek bull, representing Bullish exchange, is running towards the finish, leaving a trail of $1.4 trillion dollar bills. Include faded silhouettes of other animals observing from the sidelines. Use a clean layout with simple shs and minimal elements, ensuring a clear visual hierarchy. The color palette should consist of navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for other elements. The style should be professional, clear, and focused on the news content, with flat icons and simple typography.\", flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme",
+    "fixes_applied": [
+      "Added flat blueprint tag",
+      "Applied Figtree typography"
+    ],
+    "quality_score": 85,
+    "brand_compliant": true,
+    "stats": {
+      "prompts_processed": 2,
+      "2d_fixes_applied": 0,
+      "color_injections": 0,
+      "blueprint_tags_added": 2,
+      "font_applications": 2
+    }
+  },
+  "legacy_brand_compliance": {
+    "score": 80,
+    "compliant": true,
+    "violations": [
+      "Prompt exceeds 850 character limit"
+    ],
+    "character_count": 906,
+    "within_limits": false,
+    "banned_words_check": {
+      "compliant": true,
+      "score": 100,
+      "total_violations": 0,
+      "violations": [],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_b3658684_1_20250803_152040.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_7d758b04_2_20250803_152041.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_77832ade_3_20250803_152042.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_3efd251a_4_20250803_152045.png"
+  ],
+  "processing_time": 74.17923402786255
+}

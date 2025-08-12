@@ -1,0 +1,14 @@
+=== PROMPT EVOLUTION ===
+
+1. ORIGINAL PROMPT:
+"Create a flat design editorial illustration for a financial news article. The image should depict a large Bitcoin coin, propelled upwards by two pillars labeled 'Spot-ETF Demand' and 'Crypto Week', towards a rising sun labeled '$120K'. Add wind gusts labeled 'Fed Cuts' aiding the coin's ascent. Include a backdrop of Capitol Hill radiating light rays labeled 'GENIUS' and 'CLARITY'. Use a clean layout with simple shs and a color palette of navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Ensure a professional, minimal design with clear visual hierarchy, using flat icons and simple typography."
+
+2. AFTER BANNED WORDS FILTERING:
+"Create a flat design editorial illustration for a financial news article. The image should depict a large Bitcoin coin, propelled upwards by two pillars labeled 'Spot-ETF Demand' and 'Crypto Week', towards a rising sun labeled '$120K'. Add wind gusts labeled 'Fed Cuts' aiding the coin's ascent. Include a backdrop of Capitol Hill radiating light rays labeled 'GENIUS' and 'CLARITY'. Use a clean layout with simple shs and a color palette of navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Ensure a professional, minimal design with clear visual hierarchy, using flat icons and simple typography."
+
+3. FINAL ENHANCED PROMPT:
+"Create a flat design editorial illustration for a financial news article. The image should depict a large Bitcoin coin, propelled upwards by two pillars labeled 'Spot-ETF Demand' and 'Crypto Week', towards a rising sun labeled '$120K'. Add wind gusts labeled 'Fed Cuts' aiding the coin's ascent. Include a backdrop of Capitol Hill radiating light rays labeled 'GENIUS' and 'CLARITY'. Use a clean layout with simple shs and a color palette of navy (#171717), bright orange (#F98404), gold (#F9B208), and white (#FFFFFF). Ensure a professional, minimal design with clear visual hierarchy, using flat icons and simple typography.", flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme
+
+=== ENHANCEMENTS APPLIED ===
+• Added flat blueprint tag
+• Applied Figtree typography

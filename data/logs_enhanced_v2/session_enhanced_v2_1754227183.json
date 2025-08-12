@@ -1,0 +1,95 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "enhanced_v2_1754227183",
+    "pipeline_version": "2.0-enhanced",
+    "execution_time": 54.08157014846802,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 3,
+      "success_rate_pct": 0.0
+    },
+    "images": {
+      "total_generated": 0
+    },
+    "enhanced_metrics": {
+      "average_semantic_similarity": 0.024,
+      "validation_success_rate_pct": 0.0,
+      "total_auto_fixes_applied": 9,
+      "prompts_under_char_limit": 0,
+      "brand_compliant_prompts": 0
+    },
+    "performance": {
+      "avg_story_time": 18.03,
+      "images_per_minute": 0.0
+    }
+  },
+  "detailed_results": {
+    "session_id": "enhanced_v2_1754227183",
+    "start_time": "2025-08-03T10:19:43.521670",
+    "pipeline_version": "2.0-enhanced",
+    "stories_processed": [
+      {
+        "story_name": "3 - Bitcoin, Wrapped",
+        "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "start_time": "2025-08-03T10:19:43.522544",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 804,
+          "similarity_score": 0.024390243902439025,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Replaced 3D term with 2D equivalent: flat blueprint",
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Truncated from 866 to 804 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      },
+      {
+        "story_name": "7 - Platforms as Portfolios",
+        "file_path": "top_stories/7 - Platforms as Portfolios.txt",
+        "start_time": "2025-08-03T10:20:01.138341",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 719,
+          "similarity_score": 0.0297951582867784,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Replaced 3D term with 2D equivalent: flat blueprint",
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Truncated from 781 to 719 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      },
+      {
+        "story_name": "9 - The FTX Solana Overhang",
+        "file_path": "top_stories/9 - The FTX Solana Overhang.txt",
+        "start_time": "2025-08-03T10:20:19.633383",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 776,
+          "similarity_score": 0.01818181818181818,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Replaced 3D term with 2D equivalent: flat blueprint",
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Truncated from 838 to 776 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      }
+    ],
+    "total_images_generated": 0,
+    "prompt_validations": [
+      

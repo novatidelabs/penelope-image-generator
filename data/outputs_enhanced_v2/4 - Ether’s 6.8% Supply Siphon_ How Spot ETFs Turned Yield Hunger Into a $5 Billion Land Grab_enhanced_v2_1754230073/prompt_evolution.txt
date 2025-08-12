@@ -1,0 +1,47 @@
+=== PROMPT EVOLUTION ===
+
+1. ORIGINAL PROMPT:
+"Create a flat design editorial illustration for a financial news article. The main subject is a 2D globe puzzle in shades of dollar green and cryptocurrency blue. Highlight one puzzle piece in gold, representing Ethereum. Include flat icon hands reaching for this piece, each holding a parachute with a dollar symbol, indicating a $5 billion investment. Place the globe on a sea of coins. Overlay simple typography with phrases like '6.8% ETF Supply', 'Yield Hunger', and '$5 Billion Land Grab'. Use a clean layout with a clear visual hierarchy. The color palette should include navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. The illustration should be minimalistic, professional, and clear, with no complex effects or 3D elements."
+
+2. AFTER BANNED WORDS FILTERING:
+"Create a flat design editorial illustration for a financial news article. The main subject is a 2D globe puzzle in shades of dollar green and cryptocurrency blue. Highlight one puzzle piece in gold, representing Ethereum. Include flat icon hands reaching for this piece, each holding a parachute with a dollar symbol, indicating a $5 billion investment. Place the globe on a sea of coins. Overlay simple typography with phrases like '6.8% ETF Supply', 'Yield Hunger', and '$5 Billion Land Grab'. Use a clean layout with a clear visual hierarchy. The color palette should include navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. The illustration should be minimalistic, professional, and clear, with no complex effects or 3D elements."
+
+3. FINAL ENHANCED PROMPT:
+EDITORIAL ILLUSTRATION: Cryptocurrency market dynamics and digital asset transformation
+
+Create an editorial illustration that combines the visual clarity of flat minimalism with the structural precision of outlined design. Use bold, solid-colored geometric shapes and simple forms to convey the essence of the concept, avoiding any flat colors, flat design effects, or ornamental details. Each object in the composition should be defined with strong, clean outlines that enhance contrast and guide the viewer's attention.
+
+The visual composition must be minimalistic — limited to only the most essential elements. Leverage negative space and careful spatial arrangement to create focus, tension, and clarity. Avoid clutter. Every object present in the image should carry symbolic weight.
+
+Integrate visual rhetorical devices to communicate complex ideas with simplicity and depth:
+• Metaphor: Use analogous visuals to express abstract ideas
+• Synecdoche: Represent a whole through one of its parts or vice versa  
+• Ellipsis: Deliberately omit elements that the viewer can mentally complete
+• Metonymy: Use an object closely associated with a concept to stand in for the idea itself
+• Paradox: Combine contradictory visual symbols to suggest tension or irony
+
+Optionally, incorporate blueprint aesthetics — a deep blue background with fine white technical line drawings — to evoke design thinking, planning, or speculative futures. Use this sparingly and only if it enhances the conceptual message.
+
+Draw inspiration from Saul Bass: Use strong silhouettes, asymmetric compositions, expressive cut-out shapes, and bold contrasts. Avoid photo-realism. Embrace abstraction and symbolic language to suggest rather than describe.
+
+All visual elements must be conceptually tied to the core message or theme of the news story. There should be a strong and thoughtful semantic relationship between the imagery and the actual content being represented. No decorative or arbitrary details — each form must contribute meaningfully to the narrative or the underlying idea expressed in the article.
+
+SPECIFIC VISUAL CONCEPT: "Create a flat design editorial illustration for a financial news article. The main subject is a 2D globe puzzle in shades of dollar green and cryptocurrency blue. Highlight one puzzle piece in gold, representing Ethereum. Include flat icon hands reaching for this piece, each holding a parachute with a dollar symbol, indicating a $5 billion investment. Place the globe on a sea of coins. Overlay simple typography with phrases like '6.8% ETF Supply', 'Yield Hunger', and '$5 Billion Land Grab'. Use a clean layout with a clear visual hierarchy. The color palette should include navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. The illustration should be minimalistic, professional, and clear, with no complex effects or flat design elements.", --font Figtree heavy caps
+
+CONCEPTUAL GROUNDING TO STORY:
+- Supply/demand tensions (visual metaphor: scales, flows, containers)
+- Growth dynamics (visual metaphor: ascending forms, expansion, upward movement)
+- Market decline (visual metaphor: descending elements, compression, downward flow)
+- Mainstream adoption (visual metaphor: bridge, gateway, convergence)
+- Bitcoin symbolism (visual metaphor: digital gold, foundational blocks, network nodes)
+- Ethereum ecosystem (visual metaphor: interconnected platforms, building blocks)
+- Blockchain technology (visual metaphor: linked chains, distributed networks)
+CRITICAL: All visual elements must have strong semantic relationship to these core concepts. Each form must contribute meaningfully to the narrative expressed in the article.
+
+=== ENHANCEMENTS APPLIED ===
+• Applied editorial illustration foundation with visual rhetorical devices
+• Integrated Saul Bass-inspired aesthetic principles
+• Added minimalistic composition with symbolic weight
+• Replaced \b3D\b with flat design
+• Replaced \bgradients\b with flat colors
+• Applied Figtree typography

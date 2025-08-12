@@ -1,0 +1,58 @@
+{
+  "story_name": "7 - Platforms as Portfolios",
+  "file_path": "top_stories/7 - Platforms as Portfolios.txt",
+  "start_time": "2025-08-03T12:17:53.333438",
+  "success": true,
+  "error": null,
+  "metrics": {
+    "prompt_length": 705,
+    "compliance_score": 100,
+    "banned_words_violations": 0,
+    "processing_time": 51.43099403381348
+  },
+  "banned_words_compliance": {
+    "compliant": true,
+    "score": 100,
+    "total_violations": 0,
+    "violations": [],
+    "tier_breakdown": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "Financial": [],
+      "Marketing": []
+    },
+    "severity": "Low"
+  },
+  "brand_compliance": {
+    "score": 100,
+    "compliant": true,
+    "violations": [],
+    "character_count": 705,
+    "within_limits": true,
+    "banned_words_check": {
+      "compliant": true,
+      "score": 100,
+      "total_violations": 0,
+      "violations": [],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_013d7e7e_1_20250803_121841.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_09c2dcaf_2_20250803_121842.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_69cd3714_3_20250803_121843.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_ce511787_4_20250803_121844.png"
+  ],
+  "processing_time": 51.43099403381348
+}

@@ -1,0 +1,19 @@
+TECHNICAL BLUEPRINT ILLUSTRATION: financial analysis with Ether s 6.8% Supply Siphon How Spot ETFs Turned Yield. 
+
+MANDATORY NOVATIDE SPECIFICATIONS:
+- Dark charcoal background #171717
+- Primary elements in vibrant orange #F98404
+- Secondary elements in golden orange #F9B208
+- Text and lines in white #FFFFFF
+
+STYLE REQUIREMENTS:
+- Flat vector blueprint design
+- Technical grid pattern overlay
+- Figtree font for any text
+- Strictly 2D perspective only
+
+FORBIDDEN ELEMENTS:
+- Photography or realistic textures
+- 3D perspective or depth effects
+- Gradients or complex shading
+- Any colors outside specified palette

@@ -1,0 +1,30 @@
+Create an editorial illustration that combines the visual clarity of flat minimalism with the structural precision of outlined design. Use bold, solid-colored geometric shapes and simple forms to convey the essence of the concept, avoiding any gradients, 3D effects, or ornamental details. Each object in the composition should be defined with strong, clean outlines that enhance contrast and guide the viewer's attention.
+
+The visual composition must be minimalistic — limited to only the most essential elements. Leverage negative space and careful spatial arrangement to create focus, tension, and clarity. Avoid clutter. Every object present in the image should carry symbolic weight.
+
+Integrate visual rhetorical devices to communicate complex ideas with simplicity and depth:
+• Metaphor: Use analogous visuals to express abstract ideas (e.g., a candle melting into a clock to suggest time burning away).
+• Synecdoche: Represent a whole through one of its parts or vice versa (e.g., a clenched fist holding a single coin to represent economic struggle).
+• Ellipsis: Deliberately omit elements that the viewer can mentally complete (e.g., an incomplete circle suggesting an ongoing cycle).
+• Metonymy: Use an object closely associated with a concept to stand in for the idea itself (e.g., a balance scale representing justice or regulation).
+• Paradox: Combine contradictory visual symbols to suggest tension or irony (e.g., a birdcage made of feathers to imply gentle oppression).
+
+Optionally, incorporate blueprint aesthetics — a deep blue background with fine white technical line drawings — to evoke design thinking, planning, or speculative futures. Use this sparingly and only if it enhances the conceptual message.
+
+Draw inspiration from the work of Saul Bass: Use strong silhouettes, asymmetric compositions, expressive cut-out shapes, and bold contrasts. Avoid photo-realism. Embrace abstraction and symbolic language to suggest rather than describe.
+
+🔍 Important: All visual elements must be conceptually tied to the core message or theme of the news story. There should be a strong and thoughtful semantic relationship between the imagery and the actual content being represented. No decorative or arbitrary details — each form must contribute meaningfully to the narrative or the underlying idea expressed in the article.
+
+Specific Visual Concept: Golden scales balancing digital coins against traditional currency
+
+Emphasize these rhetorical devices: metaphor, synecdoche, metonymy
+
+Core Story Concept: "Create a flat design editorial illustration for a financial news publication. The content involves a Bitcoin coin being pushed up a 'Crypto Week' hill by stylized figures representing 'institutional investors', 'regulatory hopes', and 'Fed rate cuts'. Mark the hill with flags at '$118K', '$120K', and '$200K' milestones, and a 'ETFs & Regulation' flag at the peak. Use a simple blue sky background with a rising sun. The color palette includes navy (#171717), orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a professional news graphic style with a clean layout, minimal design, simple shs, flat icons, and clear visual hierarchy. Avoid complex effects, gradients, or 3D elements."
+
+Incorporate blueprint aesthetics with deep blue background and white technical line drawings to suggest analytical depth and planning.
+
+Color Palette: Use Novatide brand colors - navy #0B1D4A for backgrounds, orange #FF6C0D for primary accents, yellow #F9B208 for highlights, with clean white outlines and details.
+
+Typography: If text elements are needed, use --font Figtree heavy caps for maximum clarity and brand consistency.
+
+Brand Requirements: Ensure flat design principles, no 3D effects, maintain professional news illustration quality, and create export-ready visuals suitable for digital publication.

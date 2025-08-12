@@ -1,0 +1,58 @@
+{
+  "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+  "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+  "start_time": "2025-08-03T15:11:47.839611",
+  "success": true,
+  "error": null,
+  "metrics": {
+    "prompt_length": 833,
+    "compliance_score": 100,
+    "banned_words_violations": 0,
+    "processing_time": 63.11293983459473
+  },
+  "banned_words_compliance": {
+    "compliant": true,
+    "score": 100,
+    "total_violations": 0,
+    "violations": [],
+    "tier_breakdown": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "Financial": [],
+      "Marketing": []
+    },
+    "severity": "Low"
+  },
+  "brand_compliance": {
+    "score": 100,
+    "compliant": true,
+    "violations": [],
+    "character_count": 833,
+    "within_limits": true,
+    "banned_words_check": {
+      "compliant": true,
+      "score": 100,
+      "total_violations": 0,
+      "violations": [],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_186b2ed4_1_20250803_151245.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_012d6d09_2_20250803_151246.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_328a86b6_3_20250803_151247.png",
+    "downloaded-images/reve_ai_Create_a_flat_design_edit_21fbecd3_4_20250803_151248.png"
+  ],
+  "processing_time": 63.11293983459473
+}

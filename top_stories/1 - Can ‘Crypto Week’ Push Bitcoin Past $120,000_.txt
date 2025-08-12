@@ -1,0 +1,102 @@
+﻿# Can ‘Crypto Week’ Push Bitcoin Past $120,000?
+
+
+# Bitcoin’s $118K Breakout: Institutional Tailwinds and Regulatory Hopes  
+
+
+With Fed rate-cut bets building and core inflation refusing to fade, Bitcoin sprinted past $118,000 for the first time on Friday, becoming Wall Street’s real-time inflation hedge [40][38][1].  
+Macro Pulse Line: Futures traders now price in two Federal Reserve cuts by December, matching the central bank’s projection of a 3.9 percent policy rate by end-2025 [41].
+
+
+By the close, the broader digital-asset market was worth about $3.7 trillion, up roughly $40 billion on the day [7].  
+
+
+Spot-ETF demand and next week’s congressional “Crypto Week” are the twin pillars of the bull case; investors hope formal rules will open the door to larger pension and insurance allocations [13][14]. Equity spill-over is already visible—Coinbase, MicroStrategy and Marathon added 4 percent to 8 percent on Friday [4]. Whether Bitcoin drills through $120,000 now hinges on legislative clarity and the pace of ETF inflows.
+
+
+## Slower Growth, Sticky Prices: Bitcoin’s Macro Sweet Spot?  
+
+
+The International Monetary Fund trimmed its 2025 global-growth forecast and raised inflation estimates in April, underscoring a world where real yields remain scarce [38].  
+
+
+In the United States, June Fed projections showed GDP growth slowing to 1.4 percent while core PCE hovers at 3.1 percent—conditions that pushed the median “dot plot” toward cuts later this year [41]. Derivatives markets echo that view, assigning a 67 percent probability to a September move and fuelling $1 billion in net spot-ETF creations during the latest rally [40].
+
+
+Persistent inflation has revived Bitcoin’s “digital-gold” narrative; 21Shares sees the token reaching $200,000 if monetary accommodation accelerates [39]. Combined, slower growth and sticky prices give institutions a reason to seek scarce, liquid hedges—casting Bitcoin as a macro-sensitive asset rather than a speculative outlier.
+
+
+## ETFs and Whales Are Vacuuming Up the Remaining Float  
+
+
+Glassnode data show spot ETFs now hold more than 865,000 BTC—about $94 billion—after adding 37,000 coins in early July [43]. On-chain metrics confirm the squeeze: 65.7 percent of Bitcoin hasn’t moved in over a year, and the MVRV ratio sits at 2.77×, signalling tight float and hefty unrealised gains [42].
+
+
+Futures activity amplifies the trend. Open interest climbed to $81 billion as of 11 July, while Ethereum briefly surpassed Bitcoin in 24-hour volumes—evidence of leverage broadening across majors [65]. Funding rates turned positive as prices advanced, suggesting directional bets rather than mere basis trades [66].  
+
+
+Correlation with growth stocks has tightened, hinting at crossover capital from traditional equity desks [11]. In short, structural demand is outpacing new supply even before potential regulatory catalysts land.
+
+
+## Can Capitol Hill’s ‘Crypto Week’ Turn Clarity Into Capital?  
+
+
+The House has designated the week of 14 July “Crypto Week,” scheduling floor votes on the Senate-passed GENIUS stablecoin bill and the CLARITY market-structure act [15][51]. GENIUS would mandate one-to-one reserve backing, OCC supervision and bankruptcy-priority safeguards for dollar-pegged tokens [52]. CLARITY, meanwhile, offers dual registration with the SEC or CFTC, spelling out custody and disclosure rules that today vary by enforcement action [27].
+
+
+Supporters argue the package could unlock billions in institutional inflows by reducing legal ambiguity; Block Scholes estimates each $1 billion of new ETF demand can lift Bitcoin by $2,000 [19]. Opposition centres on privacy and bank-funding risks, yet bipartisan momentum appears intact. If both measures pass, the U.S. would leap into a rules-based regime, potentially widening the addressable market for tokenised dollars and digital commodities alike.
+
+
+## Liquidations, KYC and Boardroom Bloat: The Catch in the Rally  
+
+
+Bitcoin’s sprint above $118,000 triggered $1.29 billion in liquidations—93 percent of them shorts—highlighting how quickly leverage can unwind [28]. Prior episodes show similar cascades can erase gains just as fast; CryptoProcessing calculates that concentrated liquidations can amplify intraday swings by up to 30 percent [22].
+
+
+Regulated stablecoins carry risks of their own. GIS warns that full KYC requirements could erode transaction privacy and let authorities freeze wallets, echoing traditional banking overreach [24]. The GENIUS bill also bars yield-bearing tokens, potentially stifling innovation in interest-accruing digital dollars [19].  
+
+
+Governance worries persist as well: Riot Blockchain paid executives $230 million in equity last year—three-quarters of its market-cap increase—drawing shareholder criticism during a bull market [67]. These frictions temper the otherwise bullish narrative heading into the legislative vote.
+
+
+## Peak Season or Pitfall? Charting the Path Beyond $120K  
+
+
+Historical cycle models place Bitcoin 518–546 days past the 2024 halving, a window that has historically preceded peaks by only a few months [63]. Standard Chartered’s flow-based framework projects $135,000 by the third quarter and $200,000 by year-end if ETF demand holds [62]. Passage of GENIUS and CLARITY could accelerate that trajectory; Reuters notes that regulatory optimism alone helped spark the latest breakout [25].
+
+
+Still, the asset remains tethered to macro variables. Faster-than-expected disinflation could dull the digital-gold appeal, while any slowdown in ETF inflows would test conviction built on a tightening float [40]. Longer term, dollar-stablecoins exceeding $2 trillion could deepen Treasury markets and export U.S. monetary policy worldwide, but they would also raise geopolitical reliance on the Federal Reserve [19]. Investors face a landscape of high upside, real policy risk and leverage-charged volatility.
+
+
+
+
+
+
+
+
+## Bibliography  
+[1] Bitcoin tops $118,000 for the first time, and keeps on going -- https://apnews.com/article/bitcoin-etf-cryptocurrency-trump-stablecoin-65a06629b5426a6849bb64055f23b3ea  
+[4] Crypto-Related Stocks Get Boost From Bitcoin's Record-Setting Performance -- https://finance.yahoo.com/news/crypto-related-stocks-boost-bitcoins-155026116.html  
+[7] Cryptocurrency Market Cap Surges 1.2% to $3.71 Trillion -- https://www.ainvest.com/news/cryptocurrency-market-cap-surges-1-2-3-71-trillion-2507/  
+[11] Bitcoin's Correlation with Growth Stocks Signals Institutional Maturity -- https://www.ainvest.com/news/bitcoin-correlation-growth-stocks-signals-institutional-maturity-2507/  
+[13] Crypto investors look ahead to policy wins, propelling bitcoin to record high -- https://www.reuters.com/business/bitcoins-record-high-lifts-crypto-stocks-renewed-regulatory-optimism-2025-07-11/  
+[14] Bitcoin’s new record lifts industry stocks ahead of ‘Crypto Week’ in Washington -- https://www.theglobeandmail.com/business/article-bitcoin-cryptocurrency-stocks-regulatory-optimism/  
+[15] House Announces Week of July 14th as “Crypto Week” -- https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=410793  
+[19] Deep dive into US crypto regulations -- https://www.blockscholes.com/research/bybit-x-block-scholes-crypto-insights-report-deep-dive-into-us-crypto-regulations  
+[22] Let’s Talk Crypto Volatility — CryptoProcessing -- https://cryptoprocessing.com/insights/crypto-volatility  
+[24] Crypto regulation’s (un)intended consequences – GIS Reports -- https://www.gisreportsonline.com/r/crypto-regulation-consequences/  
+[25] Crypto investors look ahead to policy wins, propelling bitcoin to record high -- https://www.reuters.com/business/bitcoins-record-high-lifts-crypto-stocks-renewed-regulatory-optimism-2025-07-11/  
+[28] Bitcoin Surge Triggers $1.29 Billion Liquidation Event -- https://www.ainvest.com/news/bitcoin-surge-triggers-1-29-billion-liquidation-event-2507/  
+[38] GDP international comparisons: Economic indicators -- https://commonslibrary.parliament.uk/research-briefings/sn02784/  
+[39] Bitcoin (BTC) Price Prediction: Analyst Sees $200K Potential by Year-End -- https://blockchain.news/flashnews/bitcoin-btc-price-prediction-analyst-sees-200k-potential-by-year-end-following-favorable-us-cpi-inflation-data  
+[40] Bitcoin Smashes $109K on $1B ETF Surge -- https://www.tradingnews.com/news/bitcoin-smashes-109k-usd-etf-demand  
+[41] June 18, 2025: FOMC Projections materials -- https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250618.htm  
+[42] Why Does Bitcoin Have Value: Quantitative Analysis -- https://pocketoption.com/blog/en/knowledge-base/learning/why-does-bitcoin-have-value/  
+[43] Glassnode Insights – Analysis & Research -- https://insights.glassnode.com/tag/analyses/  
+[52] Senate passes landmark GENIUS Act stablecoin bill -- https://www.cnbc.com/2025/06/17/genius-stablecoin-bill-crypto.html  
+[51] State of Crypto: Previewing Congress' 'Crypto Week' -- https://www.coindesk.com/policy/2025/07/11/state-of-crypto-previewing-congress-crypto-week  
+[65] Ethereum Surpasses Bitcoin in 24-Hour Futures Trading Volume -- https://www.ainvest.com/news/ethereum-surpasses-bitcoin-24-hour-futures-trading-volume-6-8-2507/  
+[66] Bitcoin Blasts Past $118K as Bulls Smell Blood -- https://www.tipranks.com/news/uncategorized/bitcoin-blasts-past-118k-as-bulls-smell-blood-120k-could-be-just-the-warm-up  
+[62] Standard Chartered Predicts Bitcoin Will Hit $135,000 -- https://www.fool.com/investing/2025/07/11/standard-chartered-predicts-bitcoin-will-hit-13500/  
+[63] Bitcoin Weeks Away From Bull-Market Peak if History Repeats -- https://dailyhodl.com/2025/07/10/bitcoin-just-weeks-away-from-hitting-bull-market-peak-if-history-repeats-according-to-analyst-heres-his-outlook/  
+[67] Investors Push Back on Bitcoin Miner Exec Pay -- https://www.vaneck.com/us/en/blogs/digital-assets/matthew-sigel-investors-push-back-on-bitcoin-miner-exec-pay/

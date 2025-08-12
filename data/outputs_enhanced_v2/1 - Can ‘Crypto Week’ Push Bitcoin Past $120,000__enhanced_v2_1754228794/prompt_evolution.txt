@@ -1,0 +1,15 @@
+=== PROMPT EVOLUTION ===
+
+1. ORIGINAL PROMPT:
+"Create a flat design editorial illustration for a financial news piece. The central element should be a golden Bitcoin coin (#F9B208) with balanced scales. On the left side of the scales, depict icons for institutional investors, ETF inflows, and 'Crypto Week' legislation using simple shs and minimal design. On the right, represent risks with a melting ice cube for disinflation, a downward arrow for slowdown in ETF inflows, and a privacy icon, all in a clear visual hierarchy. The background should be dark navy (#171717) with bright orange accents (#F98404) and white (#FFFFFF) elements. Maintain a clean layout, professional news graphic style, and clear typography. No brand names or 3D effects."
+
+2. AFTER BANNED WORDS FILTERING:
+"Create a flat design editorial illustration for a financial news piece. The central element should be a golden Bitcoin coin (#F9B208) with balanced scales. On the left side of the scales, depict icons for institutional investors, ETF inflows, and 'Crypto Week' legislation using simple shs and minimal design. On the right, represent risks with a melting ice cube for disinflation, a downward arrow for slowdown in ETF inflows, and a privacy icon, all in a clear visual hierarchy. The background should be dark navy (#171717) with bright orange accents (#F98404) and white (#FFFFFF) elements. Maintain a clean layout, professional news graphic style, and clear typography. No brand names or 3D effects."
+
+3. FINAL ENHANCED PROMPT:
+"Create a flat design editorial illustration for a financial news piece. The central element should be a golden Bitcoin coin (#F9B208) with balanced scales. On the left side of the scales, depict icons for institutional investors, ETF inflows, and 'Crypto Week' legislation using simple shs and minimal design. On the right, represent risks with a melting ice cube for disinflation, a downward arrow for slowdown in ETF inflows, and a privacy icon, all in a clear visual hierarchy. The background should be dark navy (#171717) with bright orange accents (#F98404) and white (#FFFFFF) elements. Maintain a clean layout, professional news graphic style, and clear typography. No brand names or flat design effects.", flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme
+
+=== ENHANCEMENTS APPLIED ===
+• Replaced \b3D\b with flat design
+• Added flat blueprint tag
+• Applied Figtree typography

@@ -1,0 +1,170 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "enhanced_v2_1754227365",
+    "pipeline_version": "2.0-enhanced",
+    "execution_time": 48.95861101150513,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 3,
+      "success_rate_pct": 0.0
+    },
+    "images": {
+      "total_generated": 0
+    },
+    "enhanced_metrics": {
+      "average_semantic_similarity": 0.03,
+      "validation_success_rate_pct": 0.0,
+      "total_auto_fixes_applied": 7,
+      "prompts_under_char_limit": 3,
+      "brand_compliant_prompts": 0
+    },
+    "performance": {
+      "avg_story_time": 16.32,
+      "images_per_minute": 0.0
+    }
+  },
+  "detailed_results": {
+    "session_id": "enhanced_v2_1754227365",
+    "start_time": "2025-08-03T10:22:45.219817",
+    "pipeline_version": "2.0-enhanced",
+    "stories_processed": [
+      {
+        "story_name": "3 - Bitcoin, Wrapped",
+        "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "start_time": "2025-08-03T10:22:45.221413",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 150,
+          "similarity_score": 0.03271341463414634,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Replaced 3D term with 2D equivalent: flat blueprint",
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Aggressively truncated from 703 to 150 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      },
+      {
+        "story_name": "7 - Platforms as Portfolios",
+        "file_path": "top_stories/7 - Platforms as Portfolios.txt",
+        "start_time": "2025-08-03T10:22:59.634847",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 151,
+          "similarity_score": 0.03823072049760986,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Aggressively truncated from 773 to 151 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      },
+      {
+        "story_name": "9 - The FTX Solana Overhang",
+        "file_path": "top_stories/9 - The FTX Solana Overhang.txt",
+        "start_time": "2025-08-03T10:23:14.873011",
+        "success": false,
+        "enhanced_metrics": {},
+        "validation_results": {
+          "character_count": 153,
+          "similarity_score": 0.01983075435203095,
+          "brand_compliant": false,
+          "banned_words_clean": true,
+          "auto_fixes_applied": [
+            "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+            "Aggressively truncated from 794 to 153 characters"
+          ],
+          "is_valid": false
+        },
+        "error": "Prompt validation failed: "
+      }
+    ],
+    "total_images_generated": 0,
+    "prompt_validations": [
+      {
+        "is_valid": false,
+        "similarity_score": 0.03271341463414634,
+        "character_count": 150,
+        "brand_compliant": false,
+        "banned_words_clean": true,
+        "auto_fixes_applied": [
+          "Replaced 3D term with 2D equivalent: flat blueprint",
+          "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+          "Aggressively truncated from 703 to 150 characters"
+        ],
+        "errors": []
+      },
+      {
+        "is_valid": false,
+        "similarity_score": 0.03823072049760986,
+        "character_count": 151,
+        "brand_compliant": false,
+        "banned_words_clean": true,
+        "auto_fixes_applied": [
+          "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+          "Aggressively truncated from 773 to 151 characters"
+        ],
+        "errors": []
+      },
+      {
+        "is_valid": false,
+        "similarity_score": 0.01983075435203095,
+        "character_count": 153,
+        "brand_compliant": false,
+        "banned_words_clean": true,
+        "auto_fixes_applied": [
+          "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+          "Aggressively truncated from 794 to 153 characters"
+        ],
+        "errors": []
+      }
+    ],
+    "semantic_scores": [
+      0.03271341463414634,
+      0.03823072049760986,
+      0.01983075435203095
+    ],
+    "auto_fixes_applied": [
+      "Replaced 3D term with 2D equivalent: flat blueprint",
+      "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+      "Aggressively truncated from 703 to 150 characters",
+      "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+      "Aggressively truncated from 773 to 151 characters",
+      "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+      "Aggressively truncated from 794 to 153 characters"
+    ],
+    "compliance_violations": []
+  },
+  "validation_details": [
+    {
+      "similarity_score": 0.03271341463414634,
+      "character_count": 150,
+      "brand_compliant": false,
+      "auto_fixes_count": 3,
+      "is_valid": false
+    },
+    {
+      "similarity_score": 0.03823072049760986,
+      "character_count": 151,
+      "brand_compliant": false,
+      "auto_fixes_count": 2,
+      "is_valid": false
+    },
+    {
+      "similarity_score": 0.01983075435203095,
+      "character_count": 153,
+      "brand_compliant": false,
+      "auto_fixes_count": 2,
+      "is_valid": false
+    }
+  ]
+}

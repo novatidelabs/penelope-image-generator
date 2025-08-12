@@ -1,0 +1,218 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "editorial_v3_1754231747",
+    "pipeline_version": "3.0.0 - Editorial Focus",
+    "execution_time": 55.95000720024109,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 3,
+      "success_rate_pct": 0.0,
+      "professional_illustrations": 0
+    },
+    "images": {
+      "total_generated": 0,
+      "images_per_story": 0
+    },
+    "editorial_quality": {},
+    "performance": {
+      "avg_story_time": 18.65,
+      "professional_rate_pct": 0
+    }
+  },
+  "detailed_results": {
+    "session_id": "editorial_v3_1754231747",
+    "start_time": "2025-08-03T11:35:47.119317",
+    "pipeline_version": "3.0.0 - Editorial Focus",
+    "stories_processed": [
+      {
+        "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+        "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+        "start_time": "2025-08-03T11:35:47.120175",
+        "success": false,
+        "editorial_quality": {},
+        "rhetorical_devices_used": [],
+        "editorial_analysis": {
+          "original_concept": "Create a flat design editorial illustration of a large vacuum cleaner, symbolizing a major financial institution and a new social platform, drawing in numerous gold (#F9B208) Ether coins from a landsc representing the cryptocurrency market. The coins are directed into a transparent bag labeled \"6.8% of Ether Supply\". In the background, include a signpost with two directions: one labeled \"Bitcoin\" with a few scattered coins, and the other \"Ether\" with a crowd of coins being vacuumed up, indicating a shift from BTC to ETH. Add a rising sun on the horizon labeled \"$5 billion\", symbolizing the growth of spot ETFs. Use a clean layout with simple shs and a color palette of navy (#171717) for the background, bright orange (#F98404) for accents, and white (#FFFFFF) for elements. Maintain a professional news graphic style with clear visual hier...",
+          "editorial_prompt": "Create an editorial illustration that combines the visual clarity of flat minimalism with the structural precision of outlined design. Use bold, solid-colored geometric shapes and simple forms to convey the essence of the concept, avoiding any gradients, 3D effects, or ornamental details. Each object in the composition should be defined with strong, clean outlines that enhance contrast and guide the viewer's attention.\n\nThe visual composition must be minimalistic — limited to only the most essential elements. Leverage negative space and careful spatial arrangement to create focus, tension, and clarity. Avoid clutter. Every object present in the image should carry symbolic weight.\n\nIntegrate visual rhetorical devices to communicate complex ideas with simplicity and depth:\n• Metaphor: Use analogous visuals to express abstract ideas (e.g., a candle melting into a clock to suggest time burning away).\n• Synecdoche: Represent a whole through one of its parts or vice versa (e.g., a clenched fist holding a single coin to represent economic struggle).\n• Ellipsis: Deliberately omit elements that the viewer can mentally complete (e.g., an incomplete circle suggesting an ongoing cycle).\n• Metonymy: Use an object closely associated with a concept to stand in for the idea itself (e.g., a balance scale representing justice or regulation).\n• Paradox: Combine contradictory visual symbols to suggest tension or irony (e.g., a birdcage made of feathers to imply gentle oppression).\n\nOptionally, incorporate blueprint aesthetics — a deep blue background with fine white technical line drawings — to evoke design thinking, planning, or speculative futures. Use this sparingly and only if it enhances the conceptual message.\n\nDraw inspiration from the work of Saul Bass: Use strong silhouettes, asymmetric compositions, expressive cut-out shapes, and bold contrasts. Avoid photo-realism. Embrace abstraction and symbolic language to suggest rather than describe.\n\n🔍 Important: All visual elements must be conceptually tied to the core message or theme of the news story. There should be a strong and thoughtful semantic relationship between the imagery and the actual content being represented. No decorative or arbitrary details — each form must contribute meaningfully to the narrative or the underlying idea expressed in the article.\n\nSpecific Visual Concept: Golden scales balancing digital coins against traditional currency\n\nEmphasize these rhetorical devices: metaphor, synecdoche, metonymy\n\nCore Story Concept: Create a flat design editorial illustration of a large vacuum cleaner, symbolizing a major financial institution and a new social platform, drawing in numerous gold (#F9B208) Ether coins from a landsc representing the cryptocurrency market. The coins are directed into a transparent bag labeled \"6.8% of Ether Supply\". In the background, include a signpost with two directions: one labeled \"Bitcoin\" with a few scattered coins, and the other \"Ether\" with a crowd of coins being vacuumed up, indicating a shift from BTC to ETH. Add a rising sun on the horizon labeled \"$5 billion\", symbolizing the growth of spot ETFs. Use a clean layout with simple shs and a color palette of navy (#171717) for the background, bright orange (#F98404) for accents, and white (#FFFFFF) for elements. Maintain a professional news graphic style with clear visual hier...\n\nIncorporate blueprint aesthetics with deep blue background and white technical line drawings to suggest analytical depth and planning.\n\nColor Palette: Use Novatide brand colors - navy #0B1D4A for backgrounds, orange #FF6C0D for primary accents, yellow #F9B208 for highlights, with clean white outlines and details.\n\nTypography: If text elements are needed, use --font Figtree heavy caps for maximum clarity and brand consistency.\n\nBrand Requirements: Ensure flat design principles, no 3D effects, maintain professional news illustration quality, and create export-ready visuals suitable for digital publication.",
+          "story_analysis": {
+            "primary_themes": [
+              "cryptocurrency",
+              "financial_markets",
+              "regulation"
+            ],
+            "conceptual_elements": [],
+            "emotional_tone": "optimistic",
+            "complexity_level": "high",
+            "symbolic_opportunities": [
+              "digital transformation (incomplete circles, transitional forms)",
+              "value creation (ascending elements, building blocks)",
+              "decentralization (scattered to unified forms)",
+              "market forces (balance scales, opposing arrows)",
+              "volatility (jagged lines, unstable forms)",
+              "growth/decline (ascending/descending shapes)",
+              "regulatory oversight (watchful eye, protective barriers)",
+              "policy impact (cause-effect chains, domino effects)",
+              "institutional power (solid foundations, architectural elements)"
+            ]
+          },
+          "rhetorical_devices": [
+            "metaphor",
+            "synecdoche",
+            "metonymy"
+          ],
+          "visual_metaphors": [
+            "Golden scales balancing digital coins against traditional currency",
+            "Incomplete circle of interconnected blocks suggesting ongoing blockchain growth",
+            "Arrow piercing upward through layered barriers",
+            "Sunrise behind geometric mountain peaks",
+            "Balance scale with institutional symbols vs. individual representations",
+            "Protective umbrella with holes suggesting incomplete coverage"
+          ],
+          "quality_metrics": {
+            "conceptual_grounding": 25,
+            "rhetorical_device_integration": 25,
+            "brand_compliance": 24,
+            "editorial_sophistication": 24,
+            "overall_score": 98
+          },
+          "stats": {
+            "prompts_processed": 1,
+            "editorial_templates_applied": 1,
+            "rhetorical_devices_integrated": 3,
+            "conceptual_groundings_added": 1,
+            "brand_integrations": 1
+          }
+        },
+        "error": "'GenerationResult' object has no attribute 'error'"
+      },
+      {
+        "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+        "file_path": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+        "start_time": "2025-08-03T11:36:07.843591",
+        "success": false,
+        "editorial_quality": {},
+        "rhetorical_devices_used": [],
+        "editorial_analysis": {
+          "original_concept": "Create a flat design editorial illustration of Bitcoin's journey to $120,000. The main subject is Bitcoin, represented as a flat icon, climbing a steep hill labeled \"Crypto Week\". Incorporate simple shs like boxes or boulders as obstacles symbolizing regulatory changes and ETF inflows. At the peak of the hill, place a finish line with a \"$120,000\" flag. Subtly incorporate a simplified silhouette of Capitol Hill in the background. Use a clean layout with a clear visual hierarchy. The color palette should consist of a navy (#171717) background, bright orange (#F98404) accents, gold (#F9B208) highlights, and white (#FFFFFF) elements. Ensure the illustration is professional and suitable for a financial news publication.",
+          "editorial_prompt": "Create an editorial illustration that combines the visual clarity of flat minimalism with the structural precision of outlined design. Use bold, solid-colored geometric shapes and simple forms to convey the essence of the concept, avoiding any gradients, 3D effects, or ornamental details. Each object in the composition should be defined with strong, clean outlines that enhance contrast and guide the viewer's attention.\n\nThe visual composition must be minimalistic — limited to only the most essential elements. Leverage negative space and careful spatial arrangement to create focus, tension, and clarity. Avoid clutter. Every object present in the image should carry symbolic weight.\n\nIntegrate visual rhetorical devices to communicate complex ideas with simplicity and depth:\n• Metaphor: Use analogous visuals to express abstract ideas (e.g., a candle melting into a clock to suggest time burning away).\n• Synecdoche: Represent a whole through one of its parts or vice versa (e.g., a clenched fist holding a single coin to represent economic struggle).\n• Ellipsis: Deliberately omit elements that the viewer can mentally complete (e.g., an incomplete circle suggesting an ongoing cycle).\n• Metonymy: Use an object closely associated with a concept to stand in for the idea itself (e.g., a balance scale representing justice or regulation).\n• Paradox: Combine contradictory visual symbols to suggest tension or irony (e.g., a birdcage made of feathers to imply gentle oppression).\n\nOptionally, incorporate blueprint aesthetics — a deep blue background with fine white technical line drawings — to evoke design thinking, planning, or speculative futures. Use this sparingly and only if it enhances the conceptual message.\n\nDraw inspiration from the work of Saul Bass: Use strong silhouettes, asymmetric compositions, expressive cut-out shapes, and bold contrasts. Avoid photo-realism. Embrace abstraction and symbolic language to suggest rather than describe.\n\n🔍 Important: All visual elements must be conceptually tied to the core message or theme of the news story. There should be a strong and thoughtful semantic relationship between the imagery and the actual content being represented. No decorative or arbitrary details — each form must contribute meaningfully to the narrative or the underlying idea expressed in the article.\n\nSpecific Visual Concept: Golden scales balancing digital coins against traditional currency\n\nEmphasize these rhetorical devices: metaphor, synecdoche, metonymy\n\nCore Story Concept: Create a flat design editorial illustration of Bitcoin's journey to $120,000. The main subject is Bitcoin, represented as a flat icon, climbing a steep hill labeled \"Crypto Week\". Incorporate simple shs like boxes or boulders as obstacles symbolizing regulatory changes and ETF inflows. At the peak of the hill, place a finish line with a \"$120,000\" flag. Subtly incorporate a simplified silhouette of Capitol Hill in the background. Use a clean layout with a clear visual hierarchy. The color palette should consist of a navy (#171717) background, bright orange (#F98404) accents, gold (#F9B208) highlights, and white (#FFFFFF) elements. Ensure the illustration is professional and suitable for a financial news publication.\n\nIncorporate blueprint aesthetics with deep blue background and white technical line drawings to suggest analytical depth and planning.\n\nColor Palette: Use Novatide brand colors - navy #0B1D4A for backgrounds, orange #FF6C0D for primary accents, yellow #F9B208 for highlights, with clean white outlines and details.\n\nTypography: If text elements are needed, use --font Figtree heavy caps for maximum clarity and brand consistency.\n\nBrand Requirements: Ensure flat design principles, no 3D effects, maintain professional news illustration quality, and create export-ready visuals suitable for digital publication.",
+          "story_analysis": {
+            "primary_themes": [
+              "cryptocurrency",
+              "financial_markets",
+              "regulation"
+            ],
+            "conceptual_elements": [],
+            "emotional_tone": "optimistic",
+            "complexity_level": "high",
+            "symbolic_opportunities": [
+              "digital transformation (incomplete circles, transitional forms)",
+              "value creation (ascending elements, building blocks)",
+              "decentralization (scattered to unified forms)",
+              "market forces (balance scales, opposing arrows)",
+              "volatility (jagged lines, unstable forms)",
+              "growth/decline (ascending/descending shapes)",
+              "regulatory oversight (watchful eye, protective barriers)",
+              "policy impact (cause-effect chains, domino effects)",
+              "institutional power (solid foundations, architectural elements)"
+            ]
+          },
+          "rhetorical_devices": [
+            "metaphor",
+            "synecdoche",
+            "metonymy"
+          ],
+          "visual_metaphors": [
+            "Golden scales balancing digital coins against traditional currency",
+            "Incomplete circle of interconnected blocks suggesting ongoing blockchain growth",
+            "Arrow piercing upward through layered barriers",
+            "Sunrise behind geometric mountain peaks",
+            "Balance scale with institutional symbols vs. individual representations",
+            "Protective umbrella with holes suggesting incomplete coverage"
+          ],
+          "quality_metrics": {
+            "conceptual_grounding": 25,
+            "rhetorical_device_integration": 25,
+            "brand_compliance": 24,
+            "editorial_sophistication": 24,
+            "overall_score": 98
+          },
+          "stats": {
+            "prompts_processed": 2,
+            "editorial_templates_applied": 2,
+            "rhetorical_devices_integrated": 6,
+            "conceptual_groundings_added": 2,
+            "brand_integrations": 2
+          }
+        },
+        "error": "'GenerationResult' object has no attribute 'error'"
+      },
+      {
+        "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+        "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+        "start_time": "2025-08-03T11:36:24.530100",
+        "success": false,
+        "editorial_quality": {},
+        "rhetorical_devices_used": [],
+        "editorial_analysis": {
+          "original_concept": "\"Create a flat design editorial illustration depicting the asset transfer from Bitcoin to Ethereum. The main focus should be a stylized seesaw with a smaller pile of flat Bitcoin coins labeled \"280 BTC\" under a cloud on one side, and a larger pile of flat Ether coins labeled \"100,603 ETH\" and \"$173 Million\" under a treasure chest on the other. The seesaw should tilt towards the Ether side. Include a simple 2D citysc with a rising sun in the background. Use a clean layout with minimal design and simple shs. Colors should be navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for elements. The illustration should be in a professional news graphic style with clear visual hierarchy, flat icons, and simple typography.\"",
+          "editorial_prompt": "Create an editorial illustration that combines the visual clarity of flat minimalism with the structural precision of outlined design. Use bold, solid-colored geometric shapes and simple forms to convey the essence of the concept, avoiding any gradients, 3D effects, or ornamental details. Each object in the composition should be defined with strong, clean outlines that enhance contrast and guide the viewer's attention.\n\nThe visual composition must be minimalistic — limited to only the most essential elements. Leverage negative space and careful spatial arrangement to create focus, tension, and clarity. Avoid clutter. Every object present in the image should carry symbolic weight.\n\nIntegrate visual rhetorical devices to communicate complex ideas with simplicity and depth:\n• Metaphor: Use analogous visuals to express abstract ideas (e.g., a candle melting into a clock to suggest time burning away).\n• Synecdoche: Represent a whole through one of its parts or vice versa (e.g., a clenched fist holding a single coin to represent economic struggle).\n• Ellipsis: Deliberately omit elements that the viewer can mentally complete (e.g., an incomplete circle suggesting an ongoing cycle).\n• Metonymy: Use an object closely associated with a concept to stand in for the idea itself (e.g., a balance scale representing justice or regulation).\n• Paradox: Combine contradictory visual symbols to suggest tension or irony (e.g., a birdcage made of feathers to imply gentle oppression).\n\nOptionally, incorporate blueprint aesthetics — a deep blue background with fine white technical line drawings — to evoke design thinking, planning, or speculative futures. Use this sparingly and only if it enhances the conceptual message.\n\nDraw inspiration from the work of Saul Bass: Use strong silhouettes, asymmetric compositions, expressive cut-out shapes, and bold contrasts. Avoid photo-realism. Embrace abstraction and symbolic language to suggest rather than describe.\n\n🔍 Important: All visual elements must be conceptually tied to the core message or theme of the news story. There should be a strong and thoughtful semantic relationship between the imagery and the actual content being represented. No decorative or arbitrary details — each form must contribute meaningfully to the narrative or the underlying idea expressed in the article.\n\nSpecific Visual Concept: Golden scales balancing digital coins against traditional currency\n\nEmphasize these rhetorical devices: metaphor, synecdoche, metonymy\n\nCore Story Concept: \"Create a flat design editorial illustration depicting the asset transfer from Bitcoin to Ethereum. The main focus should be a stylized seesaw with a smaller pile of flat Bitcoin coins labeled \"280 BTC\" under a cloud on one side, and a larger pile of flat Ether coins labeled \"100,603 ETH\" and \"$173 Million\" under a treasure chest on the other. The seesaw should tilt towards the Ether side. Include a simple 2D citysc with a rising sun in the background. Use a clean layout with minimal design and simple shs. Colors should be navy (#171717) for the background, bright orange (#F98404) for accents, gold (#F9B208) for highlights, and white (#FFFFFF) for elements. The illustration should be in a professional news graphic style with clear visual hierarchy, flat icons, and simple typography.\"\n\nIncorporate blueprint aesthetics with deep blue background and white technical line drawings to suggest analytical depth and planning.\n\nColor Palette: Use Novatide brand colors - navy #0B1D4A for backgrounds, orange #FF6C0D for primary accents, yellow #F9B208 for highlights, with clean white outlines and details.\n\nTypography: If text elements are needed, use --font Figtree heavy caps for maximum clarity and brand consistency.\n\nBrand Requirements: Ensure flat design principles, no 3D effects, maintain professional news illustration quality, and create export-ready visuals suitable for digital publication.",
+          "story_analysis": {
+            "primary_themes": [
+              "cryptocurrency",
+              "financial_markets",
+              "regulation"
+            ],
+            "conceptual_elements": [],
+            "emotional_tone": "optimistic",
+            "complexity_level": "high",
+            "symbolic_opportunities": [
+              "digital transformation (incomplete circles, transitional forms)",
+              "value creation (ascending elements, building blocks)",
+              "decentralization (scattered to unified forms)",
+              "market forces (balance scales, opposing arrows)",
+              "volatility (jagged lines, unstable forms)",
+              "growth/decline (ascending/descending shapes)",
+              "regulatory oversight (watchful eye, protective barriers)",
+              "policy impact (cause-effect chains, domino effects)",
+              "institutional power (solid foundations, architectural elements)"
+            ]
+          },
+          "rhetorical_devices": [
+            "metaphor",
+            "synecdoche",
+            "metonymy"
+          ],
+          "visual_metaphors": [
+            "Golden scales balancing digital coins against traditional currency",
+            "Incomplete circle of interconnected blocks suggesting ongoing blockchain growth",
+            "Building blocks stacking upward representing platform development",
+            "Bridge spanning two cliffs symbolizing technological connection",
+            "Arrow piercing upward through layered barriers",
+            "Sunrise behind geometric mountain peaks",
+            "Balance scale with institutional symbols vs. individual representations",
+            "Protective umbrella with holes suggesting incomplete coverage"
+          ],
+          "quality_metrics": {
+            "conceptual_grounding": 25,
+            "rhetorical_device_integration": 25,
+            "brand_compliance": 24,
+            "editorial_sophistication": 24,
+            "overall_score": 98
+          },
+          "stats": {
+            "prompts_processed": 3,
+            "editorial_templates_applied": 3,
+            "rhetorical_devices_integrated": 9,
+            "conceptual_groundings_added": 3,
+            "brand_integrations": 3
+          }
+        },
+        "error": "'GenerationResult' object has no attribute 'error'"
+      }
+    ],
+    "total_images_generated": 0,
+    "editorial_quality_metrics": {},
+    "professional_illustrations": 0
+  }
+}

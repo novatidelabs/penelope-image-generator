@@ -1,0 +1,25 @@
+{
+  "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+  "qa_summary": {
+    "relevance_score": 0.38154834508895874,
+    "brand_compliance": 100.0,
+    "post_generation_rate": 0.0,
+    "template_used": "A",
+    "corrections_applied": 2
+  },
+  "cost_analysis": {
+    "provider_used": "sdxl_local",
+    "provider_name": "Local Stable Diffusion XL",
+    "attempts": 1,
+    "response_time": 8.005084037780762,
+    "cost": 0.008
+  },
+  "quality_metrics": {
+    "relevance_score": 0.38154834508895874,
+    "brand_compliance_score": 100.0,
+    "post_generation_score": 0.0,
+    "template_effectiveness": 2,
+    "cost_efficiency": 0.002
+  },
+  "processing_time": 26.524893045425415
+}

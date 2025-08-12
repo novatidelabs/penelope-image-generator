@@ -1,0 +1,19 @@
+TECHNICAL BLUEPRINT ILLUSTRATION: 1. MAIN CONCEPT DESCRIPTION: Create a 2D flat design illustration in a blueprint style that encapsulates the Solana situation. The main elements of the design should include a large droplet of water, symbolizing the SOL coins, suspended over a desert landsc, with small dry plants reaching towards the droplet. The droplet should contain silhouettes of different coins, indicating the imminent influx of SOL coins back into the market. In the background, depict a sun casting a long shadow, representing the regulatory uncertainty. 2. MANDATORY COLOR SPECIFICATIONS: The color palette should strictly adhere to the Novatide brand guidelines. Use a dark charcoal (#171717) for the background. The droplet should be in vibrant orange (#F98404), while the desert landsc and the sun should be rendered in golden orange (#F9B208). The shadow of the sun sh...
+
+MANDATORY NOVATIDE SPECIFICATIONS:
+- Dark charcoal background #171717
+- Primary elements in vibrant orange #F98404  
+- Secondary elements in golden orange #F9B208
+- Text and lines in white #FFFFFF
+
+STYLE REQUIREMENTS:
+- Flat vector blueprint design
+- Technical grid pattern overlay
+- Figtree font for any text
+- Strictly 2D perspective only
+
+FORBIDDEN ELEMENTS:
+- Photography or realistic textures
+- 3D perspective or depth effects
+- Gradients or complex shading
+- Any colors outside specified palette

@@ -1,0 +1,115 @@
+{
+  "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+  "file_path": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+  "start_time": "2025-08-02T20:05:51.492754",
+  "success": true,
+  "strategic_metrics": {},
+  "qa_results": {
+    "layer_1_relevance": {
+      "relevant": true,
+      "similarity_score": 0.5096964240074158,
+      "threshold": 0.25,
+      "missing_elements": [
+        "$118,000",
+        "$118k",
+        "price"
+      ],
+      "processing_time": 0.6507539749145508,
+      "recommendation": "approved"
+    },
+    "layer_2_palette": {
+      "original_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: Can analysis $120,000 in bitcoin shown as golden coins and rising arrows with text 'Can Crypto Week Push Bitcoin Past $120,000'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, 3D perspective, gradients, realistic textures, any colors not specified above",
+      "corrected_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: Can analysis $120,000 in bitcoin shown as golden coins and rising arrows with text 'Can Crypto Week Push Bitcoin Past $120,000'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, completely flat 2D flat view, solid colors only, realistic solid color, any colors not specified above",
+      "corrections_made": [
+        "Replaced prohibited term with 'completely flat 2D'",
+        "Replaced prohibited term with 'solid colors only'",
+        "Replaced prohibited term with 'flat view'",
+        "Replaced prohibited term with 'solid color'"
+      ],
+      "character_count": 527,
+      "compliant": true,
+      "changes_summary": "4 corrections applied"
+    },
+    "layer_3_banned_words": {
+      "violations_found": [],
+      "compliance_check": {
+        "compliant": true,
+        "score": 100,
+        "total_violations": 0,
+        "violations": [],
+        "tier_breakdown": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "Financial": [],
+          "Marketing": []
+        },
+        "severity": "Low"
+      },
+      "filtered_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: Can analysis $120,000 in bitcoin shown as golden coins and rising arrows with text 'Can Crypto Week Push Bitcoin Past $120,000'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, completely flat 2D flat view, solid colors only, realistic solid color, any colors not specified above"
+    },
+    "final_approval": true,
+    "final_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: Can analysis $120,000 in bitcoin shown as golden coins and rising arrows with text 'Can Crypto Week Push Bitcoin Past $120,000'. MANDATORY: Dark charcoal background #171717, primary elements in vibrant orange #F98404, secondary elements in golden orange #F9B208, text/lines in white #FFFFFF. STYLE: Flat vector blueprint design, technical grid pattern, Figtree font. FORBIDDEN: Photography, completely flat 2D flat view, solid colors only, realistic solid color, any colors not specified above",
+    "rejection_reason": null
+  },
+  "cost_tracking": {
+    "daily_budget_used": 18.09264,
+    "daily_budget_remaining": 31.90736,
+    "budget_usage_pct": 0.3618528,
+    "vendor_used": "reve_ai",
+    "images_generated": 4,
+    "soft_brake_status": false
+  },
+  "vendor_used": "reve_ai",
+  "template_used": "A",
+  "story_token_ratio": 0.07142857142857142,
+  "images_generated": 4,
+  "post_qa_results": {
+    "retained_variants": [
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_0609bc95_1_20250802_200616.png",
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_27bff4eb_2_20250802_200617.png",
+      "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_04d42376_4_20250802_200618.png"
+    ],
+    "total_variants": 4,
+    "retention_rate": 0.75,
+    "inspection_results": [
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_0609bc95_1_20250802_200616.png",
+        "passed": true,
+        "color_score": 0.7154318491617838,
+        "clip_score": 0.7949646594955443,
+        "reason": null
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_27bff4eb_2_20250802_200617.png",
+        "passed": true,
+        "color_score": 0.445529301961263,
+        "clip_score": 0.7949646594955443,
+        "reason": null
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_ef2d9964_3_20250802_200617.png",
+        "passed": false,
+        "color_score": 0.13503646850585938,
+        "clip_score": 0.7949646594955443,
+        "reason": "Color compliance 0.14 < 0.15"
+      },
+      {
+        "image": "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_04d42376_4_20250802_200618.png",
+        "passed": true,
+        "color_score": 0.8134085337320963,
+        "clip_score": 0.7949646594955443,
+        "reason": null
+      }
+    ],
+    "needs_retry": false,
+    "summary": {
+      "total_images": 4,
+      "passed": 3,
+      "failed": 1,
+      "pass_rate_percent": 75.0
+    }
+  },
+  "retained_images": 3,
+  "processing_time": 45.54995679855347
+}

@@ -1,0 +1,15 @@
+{
+  "is_valid": true,
+  "similarity_score": 0.06179195703507458,
+  "character_count": 165,
+  "brand_compliant": true,
+  "banned_words_clean": true,
+  "auto_fixes_applied": [
+    "Replaced 3D term with 2D equivalent: solid color",
+    "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+    "Aggressively truncated from 724 to 148 characters",
+    "Added story concept to narrative: with Regulators"
+  ],
+  "final_prompt": "flat 2D editorial illustration for a financial news graphic with Regulators;  --palette #0B1D4A,#FF6C0D,#F9B208; flat blueprint; ≥35% whitespace; No 3D, no gradients",
+  "errors": []
+}

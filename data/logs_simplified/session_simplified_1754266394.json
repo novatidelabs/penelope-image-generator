@@ -1,0 +1,197 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "simplified_1754266394",
+    "execution_time": 110.30440497398376,
+    "stories": {
+      "total_processed": 3,
+      "total_failed": 0,
+      "success_rate_pct": 100.0
+    },
+    "images": {
+      "total_generated": 0
+    },
+    "compliance": {
+      "average_score": 90.0,
+      "total_banned_words_violations": 0,
+      "unique_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 36.77,
+      "images_per_minute": 0.0
+    }
+  },
+  "detailed_results": {
+    "session_id": "simplified_1754266394",
+    "start_time": "2025-08-03T21:13:14.306686",
+    "stories_processed": [
+      {
+        "story_name": "8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet",
+        "file_path": "top_stories/8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet.txt",
+        "start_time": "2025-08-03T21:13:14.307163",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 794,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 38.331871032714844
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 794,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": false,
+        "generation_error": "Failed to login to RevAI",
+        "processing_time": 38.331871032714844
+      },
+      {
+        "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+        "file_path": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+        "start_time": "2025-08-03T21:13:52.663101",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 675,
+          "compliance_score": 85,
+          "banned_words_violations": 0,
+          "processing_time": 35.552107095718384
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 85,
+          "compliant": true,
+          "violations": [
+            "Contains forbidden 3D element: 3d"
+          ],
+          "character_count": 675,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": false
+        },
+        "images_generated": false,
+        "generation_error": "Failed to login to RevAI",
+        "processing_time": 35.552107095718384
+      },
+      {
+        "story_name": "3 - Bitcoin, Wrapped",
+        "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "start_time": "2025-08-03T21:14:28.217171",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 728,
+          "compliance_score": 85,
+          "banned_words_violations": 0,
+          "processing_time": 36.38835620880127
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 85,
+          "compliant": true,
+          "violations": [
+            "Contains forbidden 3D element: gradient"
+          ],
+          "character_count": 728,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": false
+        },
+        "images_generated": false,
+        "generation_error": "Failed to login to RevAI",
+        "processing_time": 36.38835620880127
+      }
+    ],
+    "total_images_generated": 0,
+    "compliance_scores": [
+      100,
+      85,
+      85
+    ],
+    "banned_words_violations": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "story_info": {
+    "name": "6 - Can a 300-KB Proof Kick-Start Ethereum\u2019s Next Fed-Fueled Rally_",
+    "processed_at": "2025-07-31T14:18:59.741304",
+    "story_length": 9787,
+    "word_count": 1158
+  },
+  "pipeline_results": {
+    "analysis_success": true,
+    "prompts_generated": 0,
+    "validation_score": 0,
+    "images_generated": 0,
+    "total_execution_time": 0
+  },
+  "folder_structure": {
+    "story_folder": "data/outputs/Can_a_300_KB_Proof_Kick_Start_Ethereums_Next_Fed_F_20250731_141859",
+    "images_folder": "data/outputs/Can_a_300_KB_Proof_Kick_Start_Ethereums_Next_Fed_F_20250731_141859/images",
+    "prompts_folder": "data/outputs/Can_a_300_KB_Proof_Kick_Start_Ethereums_Next_Fed_F_20250731_141859/prompts",
+    "analysis_folder": "data/outputs/Can_a_300_KB_Proof_Kick_Start_Ethereums_Next_Fed_F_20250731_141859/analysis"
+  }
+}

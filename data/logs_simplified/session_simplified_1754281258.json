@@ -1,0 +1,79 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "simplified_1754281258",
+    "execution_time": 43.26036286354065,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 1,
+      "success_rate_pct": 0.0
+    },
+    "images": {
+      "total_generated": 0
+    },
+    "compliance": {
+      "average_score": 100.0,
+      "total_banned_words_violations": 0,
+      "unique_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 43.26,
+      "images_per_minute": 0.0
+    }
+  },
+  "detailed_results": {
+    "session_id": "simplified_1754281258",
+    "start_time": "2025-08-04T01:20:58.384960",
+    "stories_processed": [
+      {
+        "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+        "file_path": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+        "start_time": "2025-08-04T01:20:58.385192",
+        "success": false,
+        "error": "'GenerationResult' object has no attribute 'error'",
+        "metrics": {},
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 670,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        }
+      }
+    ],
+    "total_images_generated": 0,
+    "compliance_scores": [
+      100
+    ],
+    "banned_words_violations": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "story_name": "3 - Bitcoin, Wrapped",
+  "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+  "start_time": "2025-08-03T15:15:53.548543",
+  "success": true,
+  "error": null,
+  "combined_quality_score": 100.0,
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Focus_the_conceptual_desi_269c1003_1_20250803_151631.png",
+    "downloaded-images/reve_ai_Focus_the_conceptual_desi_343b5b54_2_20250803_151632.png",
+    "downloaded-images/reve_ai_Focus_the_conceptual_desi_22b46eb1_3_20250803_151633.png",
+    "downloaded-images/reve_ai_Focus_the_conceptual_desi_03c32272_4_20250803_151634.png"
+  ],
+  "processing_time": 50.58088707923889,
+  "editorial_data": {
+    "themes": [
+      "cryptocurrency and digital finance",
+      "blockchain technology and decentralized systems",
+      "financial markets and economic forces"
+    ],
+    "editorial_quality": 100,
+    "banned_words_violations": 0,
+    "final_prompt_length": 884
+  }
+}

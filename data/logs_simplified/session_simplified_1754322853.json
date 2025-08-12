@@ -1,0 +1,211 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "simplified_1754322853",
+    "execution_time": 292.95472502708435,
+    "stories": {
+      "total_processed": 3,
+      "total_failed": 0,
+      "success_rate_pct": 100.0
+    },
+    "images": {
+      "total_generated": 12
+    },
+    "compliance": {
+      "average_score": 100.0,
+      "total_banned_words_violations": 0,
+      "unique_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 97.65,
+      "images_per_minute": 2.46
+    }
+  },
+  "detailed_results": {
+    "session_id": "simplified_1754322853",
+    "start_time": "2025-08-04T12:54:13.122383",
+    "stories_processed": [
+      {
+        "story_name": "8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet",
+        "file_path": "top_stories/8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet.txt",
+        "start_time": "2025-08-04T12:54:13.123833",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 664,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 98.77116298675537
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 664,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_c1190086_1_20250804_125542.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_7f471a93_2_20250804_125542.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_baac7801_3_20250804_125543.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_1beab5c5_4_20250804_125544.png"
+        ],
+        "processing_time": 98.77116298675537
+      },
+      {
+        "story_name": "3 - Bitcoin, Wrapped",
+        "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "start_time": "2025-08-04T12:55:51.957408",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 823,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 108.51595687866211
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 823,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_dae2a7b6_1_20250804_125736.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_75544fd8_2_20250804_125736.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_c4f8e820_3_20250804_125737.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_8535a6b4_4_20250804_125738.png"
+        ],
+        "processing_time": 108.51595687866211
+      },
+      {
+        "story_name": "7 - Platforms as Portfolios",
+        "file_path": "top_stories/7 - Platforms as Portfolios.txt",
+        "start_time": "2025-08-04T12:57:40.499998",
+        "success": true,
+        "error": null,
+        "metrics": {
+          "prompt_length": 741,
+          "compliance_score": 100,
+          "banned_words_violations": 0,
+          "processing_time": 85.53713011741638
+        },
+        "banned_words_compliance": {
+          "compliant": true,
+          "score": 100,
+          "total_violations": 0,
+          "violations": [],
+          "tier_breakdown": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "Financial": [],
+            "Marketing": []
+          },
+          "severity": "Low"
+        },
+        "brand_compliance": {
+          "score": 100,
+          "compliant": true,
+          "violations": [],
+          "character_count": 741,
+          "within_limits": true,
+          "banned_words_check": {
+            "compliant": true,
+            "score": 100,
+            "total_violations": 0,
+            "violations": [],
+            "tier_breakdown": {
+              "A": [],
+              "B": [],
+              "C": [],
+              "Financial": [],
+              "Marketing": []
+            },
+            "severity": "Low"
+          },
+          "2d_compliant": true
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_7e2df6f2_1_20250804_125859.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_98686184_2_20250804_125859.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_792efcb8_3_20250804_125900.png",
+          "downloaded-images/reve_ai_Create_a_flat_design_edit_90582c23_4_20250804_125900.png"
+        ],
+        "processing_time": 85.53713011741638
+      }
+    ],
+    "total_images_generated": 12,
+    "compliance_scores": [
+      100,
+      100,
+      100
+    ],
+    "banned_words_violations": []
+  }
+}

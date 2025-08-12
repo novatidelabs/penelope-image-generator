@@ -1,0 +1,21 @@
+{
+  "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+  "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+  "start_time": "2025-08-03T21:11:22.004254",
+  "success": true,
+  "error": null,
+  "combined_quality_score": 100.0,
+  "images_generated": false,
+  "generation_error": "Failed to login to RevAI",
+  "processing_time": 28.04878807067871,
+  "editorial_data": {
+    "themes": [
+      "cryptocurrency and digital finance",
+      "blockchain technology and decentralized systems",
+      "financial markets and economic forces"
+    ],
+    "editorial_quality": 100,
+    "banned_words_violations": 0,
+    "final_prompt_length": 884
+  }
+}

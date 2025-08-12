@@ -1,0 +1,25 @@
+{
+  "story_name": "7 - Platforms as Portfolios",
+  "qa_summary": {
+    "relevance_score": 0.19201675057411194,
+    "brand_compliance": 100.0,
+    "post_generation_rate": 0.0,
+    "template_used": "A",
+    "corrections_applied": 2
+  },
+  "cost_analysis": {
+    "provider_used": "sdxl_local",
+    "provider_name": "Local Stable Diffusion XL",
+    "attempts": 1,
+    "response_time": 8.008636951446533,
+    "cost": 0.008
+  },
+  "quality_metrics": {
+    "relevance_score": 0.19201675057411194,
+    "brand_compliance_score": 100.0,
+    "post_generation_score": 0.0,
+    "template_effectiveness": 2,
+    "cost_efficiency": 0.002
+  },
+  "processing_time": 25.06482481956482
+}

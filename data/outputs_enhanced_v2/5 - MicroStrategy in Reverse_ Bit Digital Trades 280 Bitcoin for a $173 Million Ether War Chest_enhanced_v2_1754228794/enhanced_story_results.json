@@ -1,0 +1,83 @@
+{
+  "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+  "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+  "start_time": "2025-08-03T10:48:01.707991",
+  "success": true,
+  "error": null,
+  "enhancement_metrics": {
+    "original_prompt_length": 646,
+    "final_prompt_length": 741,
+    "banned_words_violations": 0,
+    "brand_fixes_applied": 2,
+    "combined_compliance_score": 88.0,
+    "processing_time": 43.91887092590332
+  },
+  "banned_words_filtering": {
+    "original_prompt": "\"Design a 2D flat editorial illustration for a financial news context. The focal point is a balance scale with 280 golden Bitcoin coins on one side, contrasted by a chest filled with blue gems labeled \"$173 Million\" on the other. In the background, incorporate a simple line graph indicating a 26% stock increase. Use a gradient backdrop transitioning from yellow to blue. Follow a color palette of navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. Emphasize a clean layout, simple shs, and minimal typography. The design should reflect a professional, clear, and easy-to-understand news graphic style with a clear visual hierarchy.\"",
+    "filtered_prompt": "\"Design a 2D flat editorial illustration for a financial news context. The focal point is a balance scale with 280 golden Bitcoin coins on one side, contrasted by a chest filled with blue gems labeled \"$173 Million\" on the other. In the background, incorporate a simple line graph indicating a 26% stock increase. Use a gradient backdrop transitioning from yellow to blue. Follow a color palette of navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. Emphasize a clean layout, simple shs, and minimal typography. The design should reflect a professional, clear, and easy-to-understand news graphic style with a clear visual hierarchy.\"",
+    "violations": {
+      "tier_a": [],
+      "tier_b": [],
+      "tier_c": []
+    },
+    "total_violations": 0,
+    "compliance_score": 100,
+    "stats": {
+      "prompts_filtered": 3,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0,
+      "total_replacements": 0
+    }
+  },
+  "brand_enforcement": {
+    "original_prompt": "\"Design a 2D flat editorial illustration for a financial news context. The focal point is a balance scale with 280 golden Bitcoin coins on one side, contrasted by a chest filled with blue gems labeled \"$173 Million\" on the other. In the background, incorporate a simple line graph indicating a 26% stock increase. Use a gradient backdrop transitioning from yellow to blue. Follow a color palette of navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. Emphasize a clean layout, simple shs, and minimal typography. The design should reflect a professional, clear, and easy-to-understand news graphic style with a clear visual hierarchy.\"",
+    "enhanced_prompt": "\"Design a 2D flat editorial illustration for a financial news context. The focal point is a balance scale with 280 golden Bitcoin coins on one side, contrasted by a chest filled with blue gems labeled \"$173 Million\" on the other. In the background, incorporate a simple line graph indicating a 26% stock increase. Use a gradient backdrop transitioning from yellow to blue. Follow a color palette of navy #171717, orange #F98404, gold #F9B208, and white #FFFFFF. Emphasize a clean layout, simple shs, and minimal typography. The design should reflect a professional, clear, and easy-to-understand news graphic style with a clear visual hierarchy.\", flat blueprint style, --font Figtree heavy caps, cryptocurrency theme, financial market theme",
+    "fixes_applied": [
+      "Added flat blueprint tag",
+      "Applied Figtree typography"
+    ],
+    "quality_score": 85,
+    "brand_compliant": true,
+    "stats": {
+      "prompts_processed": 3,
+      "2d_fixes_applied": 2,
+      "color_injections": 0,
+      "blueprint_tags_added": 3,
+      "font_applications": 3
+    }
+  },
+  "legacy_brand_compliance": {
+    "score": 85,
+    "compliant": true,
+    "violations": [
+      "Contains forbidden 3D element: gradient"
+    ],
+    "character_count": 741,
+    "within_limits": true,
+    "banned_words_check": {
+      "compliant": true,
+      "score": 100,
+      "total_violations": 0,
+      "violations": [],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": false
+  },
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_Design_a_2D_flat_editoria_35082c56_1_20250803_104843.png",
+    "downloaded-images/reve_ai_Design_a_2D_flat_editoria_ca9240c2_2_20250803_104843.png",
+    "downloaded-images/reve_ai_Design_a_2D_flat_editoria_fbc679c6_3_20250803_104844.png",
+    "downloaded-images/reve_ai_Design_a_2D_flat_editoria_f0bc6234_4_20250803_104845.png"
+  ],
+  "processing_time": 43.91887092590332
+}

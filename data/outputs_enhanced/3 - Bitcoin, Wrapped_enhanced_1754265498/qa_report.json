@@ -1,0 +1,25 @@
+{
+  "story_name": "3 - Bitcoin, Wrapped",
+  "qa_summary": {
+    "relevance_score": 0.32345062494277954,
+    "brand_compliance": 80.0,
+    "post_generation_rate": 0.0,
+    "template_used": "A",
+    "corrections_applied": 3
+  },
+  "cost_analysis": {
+    "provider_used": "",
+    "provider_name": "",
+    "attempts": 1,
+    "response_time": 0.0006010532379150391,
+    "cost": 0.0
+  },
+  "quality_metrics": {
+    "relevance_score": 0.32345062494277954,
+    "brand_compliance_score": 80.0,
+    "post_generation_score": 0,
+    "template_effectiveness": 3,
+    "cost_efficiency": 0.0
+  },
+  "processing_time": 15.564808130264282
+}

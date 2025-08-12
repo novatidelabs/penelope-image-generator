@@ -1,0 +1,38 @@
+{
+  "story_name": "9 - The FTX Solana Overhang",
+  "file_path": "top_stories/9 - The FTX Solana Overhang.txt",
+  "start_time": "2025-08-03T10:32:46.421606",
+  "success": true,
+  "enhanced_metrics": {
+    "initial_prompt_length": 667,
+    "final_prompt_length": 170,
+    "character_savings": 497,
+    "semantic_similarity": 0.0623565441650548,
+    "auto_fixes_count": 5,
+    "processing_time": 44.30137777328491
+  },
+  "validation_results": {
+    "character_count": 170,
+    "similarity_score": 0.0623565441650548,
+    "brand_compliant": true,
+    "banned_words_clean": true,
+    "auto_fixes_applied": [
+      "Replaced 3D term with 2D equivalent: flat blueprint",
+      "Added brand color palette",
+      "Added required tags: ≥35% whitespace, No photo, no gradients, no 3D, no watermark",
+      "Aggressively truncated from 766 to 157 characters",
+      "Added story concept to narrative: with Solana"
+    ],
+    "is_valid": true
+  },
+  "error": null,
+  "images_generated": true,
+  "generated_image_count": 4,
+  "generated_image_paths": [
+    "downloaded-images/reve_ai_flat_design_editorial_ill_a704f3ec_1_20250803_103327.png",
+    "downloaded-images/reve_ai_flat_design_editorial_ill_a9badb4f_2_20250803_103328.png",
+    "downloaded-images/reve_ai_flat_design_editorial_ill_0a981912_3_20250803_103329.png",
+    "downloaded-images/reve_ai_flat_design_editorial_ill_a3b1f7f9_4_20250803_103329.png"
+  ],
+  "processing_time": 44.30137777328491
+}

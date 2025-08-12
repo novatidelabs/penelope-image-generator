@@ -1,0 +1,89 @@
+{
+  "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+  "file_path": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+  "start_time": "2025-08-03T11:15:24.839360",
+  "success": true,
+  "error": null,
+  "enhancement_metrics": {
+    "original_prompt_length": 680,
+    "final_prompt_length": 1414,
+    "banned_words_violations": 0,
+    "brand_fixes_applied": 5,
+    "combined_compliance_score": 82.0,
+    "processing_time": 18.397853136062622
+  },
+  "banned_words_filtering": {
+    "original_prompt": "Create a flat design editorial illustration for a financial news story. Divide the image into two sections. On the left, depict a large Bitcoin coin with a rocket labeled \"Crypto Week\" attached, aiming to surpass a \"$120,000\" cloud. On the right, illustrate the U.S. Capitol building with a glowing \"Open\" sign and a line of smaller cryptocurrency coins labeled with pension funds, insurance, and ETF symbols. Use a clean layout with simple shs and minimal elements. The color palette should be navy (#171717), orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a clear visual hierarchy with flat icons and simple typography. No brand names or 3D effects are allowed.",
+    "filtered_prompt": "Create a flat design editorial illustration for a financial news story. Divide the image into two sections. On the left, depict a large Bitcoin coin with a rocket labeled \"Crypto Week\" attached, aiming to surpass a \"$120,000\" cloud. On the right, illustrate the U.S. Capitol building with a glowing \"Open\" sign and a line of smaller cryptocurrency coins labeled with pension funds, insurance, and ETF symbols. Use a clean layout with simple shs and minimal elements. The color palette should be navy (#171717), orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a clear visual hierarchy with flat icons and simple typography. No brand names or 3D effects are allowed.",
+    "violations": {
+      "tier_a": [],
+      "tier_b": [],
+      "tier_c": []
+    },
+    "total_violations": 0,
+    "compliance_score": 100,
+    "stats": {
+      "prompts_filtered": 2,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0,
+      "total_replacements": 0
+    }
+  },
+  "brand_enforcement": {
+    "original_prompt": "Create a flat design editorial illustration for a financial news story. Divide the image into two sections. On the left, depict a large Bitcoin coin with a rocket labeled \"Crypto Week\" attached, aiming to surpass a \"$120,000\" cloud. On the right, illustrate the U.S. Capitol building with a glowing \"Open\" sign and a line of smaller cryptocurrency coins labeled with pension funds, insurance, and ETF symbols. Use a clean layout with simple shs and minimal elements. The color palette should be navy (#171717), orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a clear visual hierarchy with flat icons and simple typography. No brand names or 3D effects are allowed.",
+    "enhanced_prompt": "EDITORIAL ILLUSTRATION: Cryptocurrency market dynamics and digital asset transformation\n\nCreate an editorial illustration with flat minimalism and outlined design. Use bold geometric shapes, strong silhouettes, and asymmetric compositions inspired by Saul Bass. Integrate visual metaphors and symbolic language. Leverage negative space for focus and clarity. Each element must carry symbolic weight - no decorative details.\n\nCONCEPT: Create a flat design editorial illustration for a financial news story. Divide the image into two sections. On the left, depict a large Bitcoin coin with a rocket labeled \"Crypto Week\" attached, aiming to surpass a \"$120,000\" cloud. On the right, illustrate the U.S. Capitol building with a glowing \"Open\" sign and a line of smaller cryptocurrency coins labeled with pension funds, insurance, and ETF symbols. Use a clean layout with simple shs and minimal elements. The color palette should be navy (#171717), orange (#F98404), gold (#F9B208), and white (#FFFFFF). Maintain a clear visual hierarchy with flat icons and simple typography. No brand names or flat design effects are allowed., --font Figtree heavy caps\n\nSTORY CONCEPTS: Supply/demand (scales, flows), Growth (ascending forms), Decline (descending elements), Bitcoin (digital gold, blocks), Ethereum (platforms, building), Blockchain (linked chains)\nEach visual element must meaningfully connect to these core themes.",
+    "fixes_applied": [
+      "Applied condensed editorial illustration foundation",
+      "Integrated Saul Bass-inspired aesthetic principles",
+      "Added visual metaphors and symbolic language",
+      "Replaced \\b3D\\b with flat design",
+      "Applied Figtree typography"
+    ],
+    "quality_score": 80,
+    "brand_compliant": true,
+    "editorial_style_applied": true,
+    "stats": {
+      "prompts_processed": 2,
+      "2d_fixes_applied": 2,
+      "color_injections": 0,
+      "blueprint_tags_added": 0,
+      "font_applications": 2
+    }
+  },
+  "legacy_brand_compliance": {
+    "score": 70,
+    "compliant": false,
+    "violations": [
+      "Tier C: ape",
+      "Tier C: Leverage",
+      "Prompt exceeds 850 character limit"
+    ],
+    "character_count": 1414,
+    "within_limits": false,
+    "banned_words_check": {
+      "compliant": false,
+      "score": 80,
+      "total_violations": 2,
+      "violations": [
+        "Tier C: ape",
+        "Tier C: Leverage"
+      ],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [
+          "ape",
+          "Leverage"
+        ],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": false,
+  "generation_error": "Unknown error",
+  "processing_time": 18.397853136062622
+}

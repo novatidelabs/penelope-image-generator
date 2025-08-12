@@ -1,0 +1,16 @@
+=== PROMPT EVOLUTION ===
+
+1. ORIGINAL PROMPT:
+"Create a flat design editorial illustration for a financial news story. Depict a golden Bitcoin coin (#F9B208) ascending a staircase marked with dollar amounts, supported by pillars labeled 'Spot-ETF demand' and 'Crypto Week'. Include a simplified silhouette of the U.S. Capitol in the background. Add a calendar page marked '2025' being torn off at the top. Use a dark navy (#171717) background, bright orange (#F98404) accents, and white (#FFFFFF) elements. Maintain a clean layout, minimal design, and clear visual hierarchy. Emphasize simple shs, clean typography, and flat icons for a professional, news graphic style."
+
+2. AFTER BANNED WORDS FILTERING:
+"Create a flat design editorial illustration for a financial news story. Depict a golden Bitcoin coin (#F9B208) ascending a staircase marked with dollar amounts, supported by pillars labeled 'Spot-ETF demand' and 'Crypto Week'. Include a simplified silhouette of the U.S. Capitol in the background. Add a calendar page marked '2025' being torn off at the top. Use a dark navy (#171717) background, bright orange (#F98404) accents, and white (#FFFFFF) elements. Maintain a clean layout, minimal design, and clear visual hierarchy. Emphasize simple shs, clean typography, and flat icons for a professional, news graphic style."
+
+3. FINAL ENHANCED PROMPT:
+Create a sophisticated editorial illustration representing cryptocurrency market dynamics and digital asset transformation. Use flat minimalism with bold geometric shapes, strong silhouettes, and asymmetric compositions inspired by Saul Bass. Integrate visual metaphors and symbolic language while leveraging negative space for focus and clarity. Each element must carry symbolic weight with no decorative details. "Create a flat design editorial illustration for a financial news story. Depict a golden Bitcoin coin (#F9B208) ascending a staircase marked with dollar amounts, supported by pillars labeled 'Spot-ETF demand' and 'Crypto Week'. Include a simplified silhouette of the U.S. Capitol in the background. Add a calendar page marked '2025' being torn off at the top. Use a dark navy (#171717) background, bright orange (#F98404) accents, and white (#FFFFFF) elements. Maintain a clean layout, minimal design, and clear visual hierarchy. Emphasize simple shs, clean typography, and flat icons for a professional, news graphic style.", --font Figtree heavy caps Incorporate visual metaphors representing these key themes: Supply/demand (scales, flows), Growth (ascending forms), Decline (descending elements), Bitcoin (digital gold, blocks), Ethereum (platforms, building), Blockchain (linked chains). Each visual element should meaningfully connect to these core concepts.
+
+=== ENHANCEMENTS APPLIED ===
+• Applied RevAI-compatible editorial illustration foundation
+• Integrated Saul Bass-inspired aesthetic principles
+• Added visual metaphors and symbolic language
+• Applied Figtree typography

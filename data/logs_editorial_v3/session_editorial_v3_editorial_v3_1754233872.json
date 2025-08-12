@@ -1,0 +1,67 @@
+{
+  "report": {
+    "success": true,
+    "session_id": "editorial_v3_1754233872",
+    "pipeline_version": "editorial_1.0.0",
+    "execution_time": 0.0036630630493164062,
+    "stories": {
+      "total_processed": 0,
+      "total_failed": 3,
+      "success_rate_pct": 0.0
+    },
+    "images": {
+      "total_generated": 0,
+      "images_per_story": 0
+    },
+    "editorial_quality": {
+      "average_score": 0,
+      "editorial_style_applications": 3
+    },
+    "banned_words": {
+      "prompts_filtered": 3,
+      "total_violations": 0,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0
+    },
+    "performance": {
+      "avg_story_time": 0.0,
+      "images_per_minute": 0.0
+    }
+  },
+  "detailed_results": {
+    "session_id": "editorial_v3_1754233872",
+    "start_time": "2025-08-03T12:11:12.866396",
+    "pipeline_version": "editorial_1.0.0",
+    "stories_processed": [
+      {
+        "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+        "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+        "start_time": "2025-08-03T12:11:12.866909",
+        "success": false,
+        "error": "'GenerationResult' object has no attribute 'error'",
+        "combined_quality_score": 100.0
+      },
+      {
+        "story_name": "2 - How Long Before the Bitcoin Treasury Boom Bites Back_",
+        "file_path": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+        "start_time": "2025-08-03T12:11:12.868680",
+        "success": false,
+        "error": "'GenerationResult' object has no attribute 'error'",
+        "combined_quality_score": 100.0
+      },
+      {
+        "story_name": "3 - Bitcoin, Wrapped",
+        "file_path": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "start_time": "2025-08-03T12:11:12.869335",
+        "success": false,
+        "error": "'GenerationResult' object has no attribute 'error'",
+        "combined_quality_score": 100.0
+      }
+    ],
+    "total_images_generated": 0,
+    "editorial_quality_scores": [],
+    "banned_words_stats": {},
+    "editorial_stats": {}
+  }
+}

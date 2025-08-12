@@ -1,0 +1,111 @@
+{
+  "report": {
+    "success": true,
+    "pipeline_type": "novatide_simplified",
+    "session_id": "novatide_simplified_1754184816",
+    "execution_time": 179.72125482559204,
+    "stories": {
+      "total_processed": 3,
+      "total_failed": 0,
+      "success_rate_pct": 100.0
+    },
+    "images": {
+      "total_generated": 12
+    },
+    "novatide_compliance": {
+      "average_score": 25.0,
+      "brand_colors_enforced": true,
+      "blueprint_style_enforced": true,
+      "2d_strict_enforcement": true
+    },
+    "performance": {
+      "avg_story_time": 59.91,
+      "images_per_minute": 4.01
+    }
+  },
+  "detailed_results": {
+    "session_id": "novatide_simplified_1754184816",
+    "start_time": "2025-08-02T22:33:36.903114",
+    "pipeline_type": "novatide_simplified",
+    "stories_processed": [
+      {
+        "story_name": "4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+        "file_path": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+        "start_time": "2025-08-02T22:33:36.907709",
+        "success": true,
+        "error": null,
+        "novatide_enhancements": {
+          "original_prompt_length": 770,
+          "enhanced_prompt_length": 614,
+          "compliance_score": 25,
+          "banned_words_violations": 0,
+          "brand_compliant": false
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_f7ae73ee_1_20250802_223427.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_b90173f4_2_20250802_223428.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_54736dc4_3_20250802_223429.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_d51ae9b1_4_20250802_223430.png"
+        ],
+        "processing_time": 56.56982898712158,
+        "enhanced_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: financial analysis with Ether s 6.8% Supply Siphon How Spot ETFs Turned Yield. \n\nMANDATORY NOVATIDE SPECIFICATIONS:\n- Dark charcoal background #171717\n- Primary elements in vibrant orange #F98404\n- Secondary elements in golden orange #F9B208\n- Text and lines in white #FFFFFF\n\nSTYLE REQUIREMENTS:\n- Flat vector blueprint design\n- Technical grid pattern overlay\n- Figtree font for any text\n- Strictly 2D perspective only\n\nFORBIDDEN ELEMENTS:\n- Photography or realistic textures\n- 3D perspective or depth effects\n- Gradients or complex shading\n- Any colors outside specified palette"
+      },
+      {
+        "story_name": "1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_",
+        "file_path": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+        "start_time": "2025-08-02T22:34:33.493056",
+        "success": true,
+        "error": null,
+        "novatide_enhancements": {
+          "original_prompt_length": 640,
+          "enhanced_prompt_length": 601,
+          "compliance_score": 25,
+          "banned_words_violations": 0,
+          "brand_compliant": false
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_e6f1daf8_1_20250802_223530.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_7defe7b3_2_20250802_223531.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_5351c16e_3_20250802_223531.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_19174114_4_20250802_223532.png"
+        ],
+        "processing_time": 63.98673415184021,
+        "enhanced_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: bitcoin analysis with Can Crypto Week Push Bitcoin Past $120,000. \n\nMANDATORY NOVATIDE SPECIFICATIONS:\n- Dark charcoal background #171717\n- Primary elements in vibrant orange #F98404\n- Secondary elements in golden orange #F9B208\n- Text and lines in white #FFFFFF\n\nSTYLE REQUIREMENTS:\n- Flat vector blueprint design\n- Technical grid pattern overlay\n- Figtree font for any text\n- Strictly 2D perspective only\n\nFORBIDDEN ELEMENTS:\n- Photography or realistic textures\n- 3D perspective or depth effects\n- Gradients or complex shading\n- Any colors outside specified palette"
+      },
+      {
+        "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+        "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+        "start_time": "2025-08-02T22:35:37.491337",
+        "success": true,
+        "error": null,
+        "novatide_enhancements": {
+          "original_prompt_length": 724,
+          "enhanced_prompt_length": 608,
+          "compliance_score": 25,
+          "banned_words_violations": 0,
+          "brand_compliant": false
+        },
+        "images_generated": true,
+        "generated_image_count": 4,
+        "generated_image_paths": [
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_e7ff547a_1_20250802_223631.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1a440405_2_20250802_223632.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_1a23df24_3_20250802_223633.png",
+          "downloaded-images/reve_ai_TECHNICAL_BLUEPRINT_ILLUS_5b64c1ce_4_20250802_223634.png"
+        ],
+        "processing_time": 59.12899422645569,
+        "enhanced_prompt": "TECHNICAL BLUEPRINT ILLUSTRATION: financial analysis with MicroStrategy in Reverse Bit Digital Trades 280. \n\nMANDATORY NOVATIDE SPECIFICATIONS:\n- Dark charcoal background #171717\n- Primary elements in vibrant orange #F98404\n- Secondary elements in golden orange #F9B208\n- Text and lines in white #FFFFFF\n\nSTYLE REQUIREMENTS:\n- Flat vector blueprint design\n- Technical grid pattern overlay\n- Figtree font for any text\n- Strictly 2D perspective only\n\nFORBIDDEN ELEMENTS:\n- Photography or realistic textures\n- 3D perspective or depth effects\n- Gradients or complex shading\n- Any colors outside specified palette"
+      }
+    ],
+    "total_images_generated": 12,
+    "compliance_scores": [
+      25,
+      25,
+      25
+    ]
+  }
+}

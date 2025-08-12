@@ -1,0 +1,89 @@
+{
+  "story_name": "5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest",
+  "file_path": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+  "start_time": "2025-08-03T11:15:43.238687",
+  "success": true,
+  "error": null,
+  "enhancement_metrics": {
+    "original_prompt_length": 630,
+    "final_prompt_length": 1399,
+    "banned_words_violations": 0,
+    "brand_fixes_applied": 5,
+    "combined_compliance_score": 82.0,
+    "processing_time": 16.087306022644043
+  },
+  "banned_words_filtering": {
+    "original_prompt": "\"Create a flat design editorial illustration of a stylized digital scale. One side should hold 280 golden Bitcoin coins (#F9B208) and the other, blueish-purple Ethereum gems with a \"$173 million\" tag. Include a magnet labeled \"Staking Yield\" above the Ethereum, attracting a few gems. Feature a sign labeled \"Digital Bit\" below the scale. The background should be dark navy (#171717) with bright orange accents (#F98404) and white elements (#FFFFFF). Use simple shs, clean layout, and clear visual hierarchy. The illustration should be in 2D news graphic style with minimal design and flat icons. No complex effects or gradients.\"",
+    "filtered_prompt": "\"Create a flat design editorial illustration of a stylized digital scale. One side should hold 280 golden Bitcoin coins (#F9B208) and the other, blueish-purple Ethereum gems with a \"$173 million\" tag. Include a magnet labeled \"Staking Yield\" above the Ethereum, attracting a few gems. Feature a sign labeled \"Digital Bit\" below the scale. The background should be dark navy (#171717) with bright orange accents (#F98404) and white elements (#FFFFFF). Use simple shs, clean layout, and clear visual hierarchy. The illustration should be in 2D news graphic style with minimal design and flat icons. No complex effects or gradients.\"",
+    "violations": {
+      "tier_a": [],
+      "tier_b": [],
+      "tier_c": []
+    },
+    "total_violations": 0,
+    "compliance_score": 100,
+    "stats": {
+      "prompts_filtered": 3,
+      "tier_a_violations": 0,
+      "tier_b_violations": 0,
+      "tier_c_violations": 0,
+      "total_replacements": 0
+    }
+  },
+  "brand_enforcement": {
+    "original_prompt": "\"Create a flat design editorial illustration of a stylized digital scale. One side should hold 280 golden Bitcoin coins (#F9B208) and the other, blueish-purple Ethereum gems with a \"$173 million\" tag. Include a magnet labeled \"Staking Yield\" above the Ethereum, attracting a few gems. Feature a sign labeled \"Digital Bit\" below the scale. The background should be dark navy (#171717) with bright orange accents (#F98404) and white elements (#FFFFFF). Use simple shs, clean layout, and clear visual hierarchy. The illustration should be in 2D news graphic style with minimal design and flat icons. No complex effects or gradients.\"",
+    "enhanced_prompt": "EDITORIAL ILLUSTRATION: Cryptocurrency market dynamics and digital asset transformation\n\nCreate an editorial illustration with flat minimalism and outlined design. Use bold geometric shapes, strong silhouettes, and asymmetric compositions inspired by Saul Bass. Integrate visual metaphors and symbolic language. Leverage negative space for focus and clarity. Each element must carry symbolic weight - no decorative details.\n\nCONCEPT: \"Create a flat design editorial illustration of a stylized digital scale. One side should hold 280 golden Bitcoin coins (#F9B208) and the other, blueish-purple Ethereum gems with a \"$173 million\" tag. Include a magnet labeled \"Staking Yield\" above the Ethereum, attracting a few gems. Feature a sign labeled \"Digital Bit\" below the scale. The background should be dark navy (#171717) with bright orange accents (#F98404) and white elements (#FFFFFF). Use simple shs, clean layout, and clear visual hierarchy. The illustration should be in 2D news graphic style with minimal design and flat icons. No complex effects or flat colors.\", --font Figtree heavy caps\n\nSTORY CONCEPTS: Supply/demand (scales, flows), Decline (descending elements), Transformation (transitional forms), Competition (opposing forces), Adoption (bridge, gateway), Bitcoin (digital gold, blocks), Ethereum (platforms, building)\nEach visual element must meaningfully connect to these core themes.",
+    "fixes_applied": [
+      "Applied condensed editorial illustration foundation",
+      "Integrated Saul Bass-inspired aesthetic principles",
+      "Added visual metaphors and symbolic language",
+      "Replaced \\bgradients\\b with flat colors",
+      "Applied Figtree typography"
+    ],
+    "quality_score": 80,
+    "brand_compliant": true,
+    "editorial_style_applied": true,
+    "stats": {
+      "prompts_processed": 3,
+      "2d_fixes_applied": 3,
+      "color_injections": 0,
+      "blueprint_tags_added": 0,
+      "font_applications": 3
+    }
+  },
+  "legacy_brand_compliance": {
+    "score": 70,
+    "compliant": false,
+    "violations": [
+      "Tier C: ape",
+      "Tier C: Leverage",
+      "Prompt exceeds 850 character limit"
+    ],
+    "character_count": 1399,
+    "within_limits": false,
+    "banned_words_check": {
+      "compliant": false,
+      "score": 80,
+      "total_violations": 2,
+      "violations": [
+        "Tier C: ape",
+        "Tier C: Leverage"
+      ],
+      "tier_breakdown": {
+        "A": [],
+        "B": [],
+        "C": [
+          "ape",
+          "Leverage"
+        ],
+        "Financial": [],
+        "Marketing": []
+      },
+      "severity": "Low"
+    },
+    "2d_compliant": true
+  },
+  "images_generated": false,
+  "generation_error": "Unknown error",
+  "processing_time": 16.087306022644043
+}
