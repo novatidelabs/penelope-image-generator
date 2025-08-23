@@ -131,7 +131,7 @@ class AnalogyType(Enum):
 
 @dataclass(frozen=True)
 class VisualAnalogy:
-    """Domain entity representing a sophisticated visual metaphor"""
+    """Domain entity representing a sophisticated visual metaphor with detailed descriptions"""
     
     analogy_type: AnalogyType
     universal_concept: str              # High-level concept anyone can understand
@@ -140,6 +140,8 @@ class VisualAnalogy:
     emotional_tone: str                 # Visual mood alignment
     complexity_score: float             # 0.0 (simple) to 1.0 (complex)
     universality_score: float          # 0.0 (niche) to 1.0 (universal)
+    detailed_description: str = ""      # Detailed explanation of the analogy
+    visual_narrative: str = ""          # Story that the visual tells
     
     def __post_init__(self):
         """Validates analogy quality metrics"""
@@ -172,35 +174,63 @@ class AnalogyEngineeringService:
         self.analogy_templates = self._initialize_analogy_templates()
     
     def _initialize_analogy_templates(self) -> Dict[str, Dict[str, Any]]:
-        """Initializes high-quality analogy templates"""
+        """Initializes detailed, specific analogy templates with clear visual mappings"""
         return {
             "institutional_collection": {
                 "type": AnalogyType.ARCHITECTURAL,
-                "concept": "Secure vault collection system",
-                "base_elements": ["transparent_vault", "collection_mechanism", "institutional_branding"],
-                "universality": 0.9,
-                "complexity": 0.3
+                "concept": "Corporate Treasure Chest System",
+                "detailed_description": "a large wooden treasure chest positioned in the center with golden Bitcoin coins flowing into it from labeled corporate storage boxes",
+                "specific_elements": {
+                    "Bitcoin": "Large flat golden circular discs featuring bold ₿ cryptocurrency symbol, arranged in organized floating rows as completely flat 2D shapes",
+                    "Companies": "Three flat rectangular boxes clearly labeled 'TESLA', 'MICROSTRATEGY', 'BLOCK' positioned on the left side of composition as flat geometric rectangles",
+                    "Storage": "Large flat wooden treasure chest with open hinged lid positioned on the right side, showing flat coin discs accumulated inside as flat geometric shape",
+                    "Flow": "Curved flat directional arrow path clearly showing flat coin discs flowing from flat corporate boxes toward the central flat treasure chest"
+                },
+                "visual_narrative": "Corporate Bitcoin treasury accumulation visualized through treasure collection metaphor system",
+                "universality": 0.95,
+                "complexity": 0.2
             },
             "price_momentum": {
                 "type": AnalogyType.TRANSPORTATION,
-                "concept": "Rocket propulsion system",
-                "base_elements": ["vehicle", "fuel_systems", "target_destination"],
-                "universality": 0.95,
-                "complexity": 0.4
+                "concept": "Bitcoin Rocket Launch to Moon Target",
+                "detailed_description": "an orange rocket ship featuring Bitcoin cryptocurrency symbol launching upward toward a moon displaying the price target destination",
+                "specific_elements": {
+                    "Bitcoin": "Large flat orange rocket shape with bold ₿ cryptocurrency symbol prominently displayed on the side, positioned diagonally upward at 45-degree angle as completely flat 2D geometric shape",
+                    "Target": "Large flat circular moon positioned in upper right corner with '$120K' price target text clearly visible and readable as flat disc shape",
+                    "Path": "Dotted flat curved trajectory line connecting the flat rocket to the flat moon destination, showing upward price movement as simple flat line",
+                    "Launch": "Small flat rectangular launch platform positioned at bottom left with stylized flat flames and flat exhaust trail shapes"
+                },
+                "visual_narrative": "Bitcoin price momentum and target achievement visualized through rocket launch metaphor system",
+                "universality": 0.9,
+                "complexity": 0.2
             },
             "strategic_exchange": {
                 "type": AnalogyType.MECHANICAL,
-                "concept": "Precision balance mechanism",
-                "base_elements": ["balance_scale", "input_container", "output_container"],
-                "universality": 0.85,
-                "complexity": 0.2
+                "concept": "Simple Balance Scale",
+                "detailed_description": "Classic balance scale with cryptocurrency symbols on each side showing market comparison",
+                "specific_elements": {
+                    "Bitcoin": "Stack of orange circular coins with ₿ symbols on left scale platform",
+                    "Ethereum": "Stack of blue diamond shapes with Ξ symbols on right scale platform",
+                    "Scale": "Black balance scale with central fulcrum positioned in middle",
+                    "Indicator": "Arrow pointing to heavier side with weight advantage"
+                },
+                "visual_narrative": "Cryptocurrency market comparison visualized through balance scale metaphor",
+                "universality": 0.9,
+                "complexity": 0.1
             },
             "network_capacity": {
                 "type": AnalogyType.INDUSTRIAL,
-                "concept": "Industrial processing pipeline",
-                "base_elements": ["input_flow", "processing_capacity", "output_metrics"],
-                "universality": 0.7,
-                "complexity": 0.6
+                "concept": "Highway Traffic Flow",
+                "detailed_description": "Multi-lane highway with geometric cars representing transaction flow and network capacity",
+                "specific_elements": {
+                    "Transactions": "Small geometric car shapes moving along highway lanes in organized rows",
+                    "Network": "Three-lane highway with clear lane dividers stretching horizontally across image",
+                    "Speed": "Rectangular speed limit signs showing '1000 TPS' positioned above highway",
+                    "Capacity": "Traffic density meter on right side showing network load percentage"
+                },
+                "visual_narrative": "Blockchain network capacity visualized as highway traffic management system",
+                "universality": 0.95,
+                "complexity": 0.1
             }
         }
     
@@ -265,7 +295,9 @@ class AnalogyEngineeringService:
             story_mapping=story_mapping,
             emotional_tone=sentiment,
             complexity_score=template["complexity"],
-            universality_score=template["universality"]
+            universality_score=template["universality"],
+            detailed_description=template.get("detailed_description", ""),
+            visual_narrative=template.get("visual_narrative", "")
         )
     
     def _create_story_mappings(self, template: Dict[str, Any], story_context: StoryContext, 
@@ -274,37 +306,53 @@ class AnalogyEngineeringService:
         
         mappings = {}
         
-        if template["concept"] == "Secure vault collection system":
-            mappings = {
-                "Financial Assets": "Orange coins with crypto symbols",
-                "Institutional Collectors": "Geometric collection funnels with institution names",
-                "Storage System": "Transparent vault with organized storage",
-                "Market Impact": "Percentage counters and depletion indicators"
-            }
-        
-        elif template["concept"] == "Rocket propulsion system":
-            mappings = {
-                "Asset Price": "Rocket vehicle with current price marking",
-                "Market Catalysts": "Fuel tanks with catalyst labels",
-                "Price Target": "Destination platform with target price",
-                "Momentum Forces": "Fuel lines and pressure indicators"
-            }
-        
-        elif template["concept"] == "Precision balance mechanism":
-            mappings = {
-                "Input Assets": "Left side container with asset symbols",
-                "Output Assets": "Right side container with larger value stack",
-                "Value Multiplication": "Mathematical indicators showing conversion ratio",
-                "Strategic Decision": "Corporate branding and strategy labels"
-            }
-        
-        elif template["concept"] == "Industrial processing pipeline":
-            mappings = {
-                "Network Input": "Input flow pipes with transaction volume",
-                "Processing Capacity": "Industrial processing units with capacity meters",
-                "Output Metrics": "Performance gauges and throughput indicators",
-                "Stress Testing": "Pressure indicators and system alerts"
-            }
+        # Use detailed specific elements from template if available
+        if "specific_elements" in template:
+            for key, description in template["specific_elements"].items():
+                clean_key = key.replace("_", " ").title()
+                mappings[clean_key] = description
+        else:
+            # Fallback mappings based on concept name
+            if "Corporate Bitcoin Treasury Collection System" in template["concept"]:
+                mappings = {
+                    "Bitcoin Assets": "Orange geometric coins with ₿ symbols, each coin clearly defined with sharp edges",
+                    "Corporate Collectors": "Large collection funnels labeled with real company names (MicroStrategy, Tesla, Block)",
+                    "Storage Vault": "Transparent glass vault with organized compartments showing coin stacks",
+                    "Collection Process": "Automated conveyor systems moving coins from funnels to vault",
+                    "Market Impact": "Digital displays showing accumulation percentages and treasury sizes"
+                }
+            elif "Bitcoin Price Rocket Launch System" in template["concept"]:
+                mappings = {
+                    "Bitcoin Rocket": "Golden rocket ship with ₿ symbol on the side, pointing upward",
+                    "Price Levels": "Launch platform levels marked with price targets ($100K, $120K)",
+                    "Fuel System": "Institutional investment fuel tanks feeding the rocket",
+                    "Launch Trajectory": "Clear upward path with milestone markers",
+                    "Market Forces": "Control tower monitoring systems showing market conditions"
+                }
+            elif "Cryptocurrency Exchange Balance System" in template["concept"]:
+                mappings = {
+                    "Bitcoin Side": "Orange coins with ₿ symbols on left scale platform",
+                    "Ethereum Side": "Blue diamond-shaped tokens with Ξ symbols on right platform",
+                    "Balance Mechanism": "Precision scale with clear fulcrum and measurement indicators",
+                    "Exchange Process": "Arrows showing conversion flow between platforms",
+                    "Value Indicators": "Digital displays showing exchange rates and quantities"
+                }
+            elif "Blockchain Network Processing Factory" in template["concept"]:
+                mappings = {
+                    "Transaction Input": "Conveyor belt bringing in transaction packages",
+                    "Processing Units": "Industrial machines processing transactions with speed indicators",
+                    "Network Nodes": "Connected processing stations with data flow indicators",
+                    "Output Stream": "Completed transaction blocks exiting the facility",
+                    "Capacity Meters": "Gauges showing throughput, speed, and network health"
+                }
+            else:
+                # Legacy fallback
+                mappings = {
+                    "Financial Assets": "Orange coins with crypto symbols",
+                    "Institutional Collectors": "Geometric collection funnels with institution names",
+                    "Storage System": "Transparent vault with organized storage",
+                    "Market Impact": "Percentage counters and depletion indicators"
+                }
         
         return mappings
     
@@ -312,7 +360,12 @@ class AnalogyEngineeringService:
                                   sentiment: str) -> List[str]:
         """Determines specific visual elements based on template and context"""
         
-        base_elements = template["base_elements"].copy()
+        # Extract elements from specific_elements if available, otherwise use fallback
+        if "specific_elements" in template:
+            base_elements = list(template["specific_elements"].keys())
+        else:
+            # Fallback to basic elements if base_elements exists
+            base_elements = template.get("base_elements", ["central_element", "supporting_elements"]).copy()
         
         # Add entity-specific elements
         for entity in entities:
@@ -353,32 +406,61 @@ class TwoShotPromptingService:
     def __init__(self, visual_dna: VisualDNA):
         self.visual_dna = visual_dna
     
-    def generate_editorial_prompt(self, story_context: StoryContext, analogy: VisualAnalogy) -> str:
-        """Generates editorial-quality prompt using two-shot methodology"""
+    def generate_editorial_prompt(self, story_context: StoryContext, analogy: VisualAnalogy) -> Dict[str, str]:
+        """Generates editorial-quality two-shot prompts with separate Shot 1 and Shot 2"""
         
-        # Shot 1: Creative Foundation
-        creative_foundation = self._create_creative_foundation(story_context, analogy)
+        # Shot 1: Creative Foundation - Establishes the core visual concept
+        shot_1 = self._create_shot_1_creative_foundation(story_context, analogy)
         
-        # Shot 2: Professional Refinement
-        professional_refinement = self._apply_professional_refinement(creative_foundation, analogy)
+        # Shot 2: Professional Refinement - Applies brand compliance and editorial standards
+        shot_2 = self._create_shot_2_professional_refinement(analogy)
         
-        # Final Assembly
-        final_prompt = self._assemble_final_prompt(professional_refinement, analogy)
-        
-        return final_prompt
-    
-    def _create_creative_foundation(self, story_context: StoryContext, analogy: VisualAnalogy) -> Dict[str, str]:
-        """Shot 1: Establishes creative visual foundation"""
-        
-        foundation = {
-            "base_style": "A minimalist Saul Bass editorial illustration",
-            "central_element": self._determine_central_element(analogy),
-            "supporting_elements": self._describe_supporting_elements(analogy),
-            "composition_approach": self._define_composition_approach(analogy),
-            "narrative_connection": self._establish_narrative_connection(story_context, analogy)
+        return {
+            "shot_1_creative": shot_1,
+            "shot_2_refinement": shot_2,
+            "combined_prompt": f"{shot_1} {shot_2}"
         }
+    
+    def _create_shot_1_creative_foundation(self, story_context: StoryContext, analogy: VisualAnalogy) -> str:
+        """Shot 1: Creates detailed creative foundation with specific visual elements"""
         
-        return foundation
+        # Detailed 2D visual concept in English
+        base_description = f"Create a professional flat 2D minimalist editorial illustration showing {analogy.detailed_description}."
+        
+        # Add detailed visual elements with specific positioning
+        key_elements = list(analogy.story_mapping.items())[:3]  # Limit to 3 elements
+        visual_elements = []
+        for element_name, element_description in key_elements:
+            visual_elements.append(f"{element_description} with precise positioning and clear visual hierarchy")
+        
+        # Detailed elements with spatial relationships
+        elements_text = ". ".join(visual_elements)
+        
+        # Specific Saul Bass FLAT 2D style instructions in English
+        saul_bass_style = "Style requirements: Apply strict Saul Bass minimalist aesthetic with completely flat geometric shapes, thick black outlines, dramatic asymmetrical layout, bold angular forms, high contrast colors. CRITICAL: Every single element must be completely flat 2D with no depth, no 3D effects, no dimensional volume, no perspective, no shading that suggests depth. All shapes must appear as flat cutouts on a single plane."
+        
+        shot_1 = f"{base_description} Visual elements: {elements_text}. {saul_bass_style}"
+        
+        return shot_1
+    
+    def _create_shot_2_professional_refinement(self, analogy: VisualAnalogy) -> str:
+        """Shot 2: Applies professional editorial standards and brand compliance"""
+        
+        shot_2_parts = [
+            "Apply exact color specifications:",
+            "- Background: solid deep black #000000",
+            "- Primary shapes: bright orange #FF6C0D", 
+            "- Secondary accents: golden yellow #F9B208",
+            "- Text and contrast elements: pure white #FFFFFF",
+            "Typography: Use Figtree font family for all text elements (Bold for titles, Regular for body text).",
+            "ABSOLUTE FLAT 2D requirements: completely flat design with zero dimensional depth, no 3D effects whatsoever, no gradients, no shadows, no depth illusion, no perspective, no photorealistic elements, no volumetric shapes, no rounded edges that suggest dimension.",
+            "Technical specifications: thick black outlines maximum 2px width creating flat cutout appearance, dramatic asymmetrical composition, bold geometric shapes that are completely flat, high contrast ratio minimum 15:1, clean vector illustration style, 16:9 aspect ratio.",
+            "Layout requirements: φ-grid positioning, minimum 30% whitespace, orthographic projection only, blueprint aesthetic with grid overlay.",
+            "MANDATORY FLAT ELEMENT SPECIFICATIONS: All coins must be flat circular discs, all boxes must be flat rectangles, all arrows must be flat lines, all text must be flat typography, treasure chest must appear as flat geometric shape with no dimensional depth.",
+            "Final result: professional editorial-quality minimalist poster with maximum visual impact where every element appears as a flat cutout."
+        ]
+        
+        return " ".join(shot_2_parts)
     
     def _apply_professional_refinement(self, foundation: Dict[str, str], analogy: VisualAnalogy) -> Dict[str, str]:
         """Shot 2: Applies professional editorial standards and brand compliance"""
@@ -506,12 +588,14 @@ class TwoShotPromptingService:
 
 @dataclass
 class EditorialImage:
-    """Aggregate root for editorial image generation process"""
+    """Aggregate root for editorial image generation process with two-shot prompts"""
     
     id: str
     story_context: StoryContext
     visual_analogy: VisualAnalogy
     generated_prompt: str
+    shot_1_creative: str
+    shot_2_refinement: str
     brand_compliance_score: float
     quality_metrics: Dict[str, float]
     generation_timestamp: datetime.datetime
@@ -656,16 +740,16 @@ class EditorialImageGenerationService:
         visual_analogy = self.analogy_service.engineer_analogy(story_context)
         
         # Step 2: Generate editorial prompt using two-shot methodology
-        generated_prompt = self.prompting_service.generate_editorial_prompt(story_context, visual_analogy)
+        two_shot_prompts = self.prompting_service.generate_editorial_prompt(story_context, visual_analogy)
         
         # Step 3: Validate brand compliance
-        compliance_validation = self.visual_dna.validate_compliance(generated_prompt)
+        compliance_validation = self.visual_dna.validate_compliance(two_shot_prompts["combined_prompt"])
         brand_compliance_score = sum(compliance_validation.values()) / len(compliance_validation)
         
         # Step 4: Calculate quality metrics
         quality_metrics = {
             "analogy_quality": visual_analogy.get_quality_score(),
-            "prompt_clarity": self._calculate_prompt_clarity(generated_prompt),
+            "prompt_clarity": self._calculate_prompt_clarity(two_shot_prompts["combined_prompt"]),
             "universality_score": visual_analogy.universality_score,
             "complexity_optimization": 1.0 - visual_analogy.complexity_score
         }
@@ -675,7 +759,9 @@ class EditorialImageGenerationService:
             id=f"editorial_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}",
             story_context=story_context,
             visual_analogy=visual_analogy,
-            generated_prompt=generated_prompt,
+            generated_prompt=two_shot_prompts["combined_prompt"],
+            shot_1_creative=two_shot_prompts["shot_1_creative"],
+            shot_2_refinement=two_shot_prompts["shot_2_refinement"],
             brand_compliance_score=brand_compliance_score,
             quality_metrics=quality_metrics,
             generation_timestamp=datetime.datetime.now()
@@ -782,8 +868,12 @@ def main():
             "quality_metrics": editorial_image.quality_metrics,
             "brand_compliance": editorial_image.brand_compliance_score,
             "publication_ready": editorial_image.is_publication_ready(),
-            "generated_prompt": editorial_image.generated_prompt,
-            "prompt_length": len(editorial_image.generated_prompt),
+            "shot_1_creative": editorial_image.shot_1_creative,
+            "shot_2_refinement": editorial_image.shot_2_refinement,
+            "combined_prompt": editorial_image.generated_prompt,
+            "shot_1_length": len(editorial_image.shot_1_creative),
+            "shot_2_length": len(editorial_image.shot_2_refinement),
+            "total_prompt_length": len(editorial_image.generated_prompt),
             "recommendations": editorial_image.get_optimization_recommendations()
         })
     
@@ -800,8 +890,14 @@ def main():
         prompts_data["prompts"].append({
             "story_title": editorial_image.story_context.title,
             "analogy_engineered": editorial_image.visual_analogy.universal_concept,
-            "final_prompt": editorial_image.generated_prompt,
-            "character_count": len(editorial_image.generated_prompt),
+            "detailed_description": editorial_image.visual_analogy.detailed_description,
+            "visual_narrative": editorial_image.visual_analogy.visual_narrative,
+            "shot_1_creative": editorial_image.shot_1_creative,
+            "shot_2_refinement": editorial_image.shot_2_refinement,
+            "combined_prompt": editorial_image.generated_prompt,
+            "shot_1_character_count": len(editorial_image.shot_1_creative),
+            "shot_2_character_count": len(editorial_image.shot_2_refinement),
+            "total_character_count": len(editorial_image.generated_prompt),
             "quality_score": editorial_image.visual_analogy.get_quality_score(),
             "brand_compliance": editorial_image.brand_compliance_score
         })
