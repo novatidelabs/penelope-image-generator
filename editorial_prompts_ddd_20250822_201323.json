@@ -1,0 +1,23 @@
+{
+  "generation_timestamp": "20250822_201323",
+  "prompt_methodology": "two_shot_editorial_system",
+  "quality_assurance": "domain_driven_validation",
+  "prompts": [
+    {
+      "story_title": "Bitcoin Momentum Toward $120K",
+      "analogy_engineered": "Secure vault collection system",
+      "final_prompt": "A minimalist Saul Bass editorial illustration features a large transparent glass vault in the center with thick black outlines and orange bands orange coins with crypto symbols. geometric collection funnels with institution names. transparent vault with organized storage. percentage counters and depletion indicators. The composition maintains strict minimalism with clear spatial hierarchy. The composition uses Novatide's color palette: deep navy blue #0B1D4A background, bright orange #FF6C0D for primary elements, yellow #F9B208 for highlights, gray #A1A1AA for secondary elements, and white #FFFFFF for text. Vintage-inspired editorial illustration with stark geometric shapes and bold black outlines in the style of 1960s editorial posters. The design maintains professional editorial standards with high contrast, clear readability, and sophisticated visual hierarchy. 16:9 aspect ratio, vector-style precision, flat 2D design, maximum contrast optimization, editorial-grade composition. Architectural precision with structural clarity.",
+      "character_count": 1044,
+      "quality_score": 0.84,
+      "brand_compliance": 0.75
+    },
+    {
+      "story_title": "Ethereum ETF Collection Impact",
+      "analogy_engineered": "Secure vault collection system",
+      "final_prompt": "A minimalist Saul Bass editorial illustration features a large transparent glass vault in the center with thick black outlines and orange bands orange coins with crypto symbols. geometric collection funnels with institution names. transparent vault with organized storage. percentage counters and depletion indicators. The composition maintains strict minimalism with clear spatial hierarchy. The composition uses Novatide's color palette: deep navy blue #0B1D4A background, bright orange #FF6C0D for primary elements, yellow #F9B208 for highlights, gray #A1A1AA for secondary elements, and white #FFFFFF for text. Vintage-inspired editorial illustration with stark geometric shapes and bold black outlines in the style of 1960s editorial posters. The design maintains professional editorial standards with high contrast, clear readability, and sophisticated visual hierarchy. 16:9 aspect ratio, vector-style precision, flat 2D design, maximum contrast optimization, editorial-grade composition. Architectural precision with structural clarity.",
+      "character_count": 1044,
+      "quality_score": 0.84,
+      "brand_compliance": 0.75
+    }
+  ]
+}

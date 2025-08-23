@@ -31,12 +31,15 @@ class RevAIConnectorAgent:
         self.generator = None
         print("🖼️ Reve AI Connector Agent initialized")
     
-    async def generate_images(self, validated_prompts: List[Dict[str, Any]]) -> Dict[str, Any]:
+    async def generate_images(self, validated_data: Dict[str, Any]) -> Dict[str, Any]:
         """Generate images using validated prompts."""
         start_time = time.time()
         
         try:
-            if not validated_prompts:
+            # Extract prompts from validated data structure
+            visual_dna_prompts = validated_data.get("visual_dna_prompts", [])
+            
+            if not visual_dna_prompts:
                 return {
                     "success": False,
                     "error": "No validated prompts provided"
@@ -49,10 +52,18 @@ class RevAIConnectorAgent:
             generated_images = []
             generation_results = []
             
-            print(f"🎨 Starting generation for {len(validated_prompts)} prompts...")
+            print(f"🎨 Starting generation for {len(visual_dna_prompts)} prompts...")
             
-            for i, prompt_data in enumerate(validated_prompts):
-                prompt = prompt_data.get("prompt", "")
+            for i, prompt_data in enumerate(visual_dna_prompts):
+                # Handle both string prompts and dict objects
+                if isinstance(prompt_data, str):
+                    prompt = prompt_data
+                elif isinstance(prompt_data, dict):
+                    prompt = prompt_data.get("prompt", "")
+                else:
+                    print(f"⚠️ Unexpected prompt data type at index {i}: {type(prompt_data)}")
+                    continue
+                    
                 if not prompt:
                     print(f"⚠️ Skipping empty prompt at index {i}")
                     continue
@@ -60,7 +71,7 @@ class RevAIConnectorAgent:
                 # Compress prompt for RevAI's 850-character limit (safe buffer from 1024 max)
                 compressed_prompt = self._compress_prompt_for_revai(prompt)
                 
-                print(f"🖼️ Generating image {i+1}/{len(validated_prompts)}...")
+                print(f"🖼️ Generating image {i+1}/{len(visual_dna_prompts)}...")
                 print(f"📝 Prompt: {compressed_prompt[:100]}...")
                 
                 try:
@@ -134,7 +145,7 @@ class RevAIConnectorAgent:
             self.logger.log_agent_interaction(
                 "RevAIConnector",
                 "generate_images",
-                {"prompt_count": len(validated_prompts)},
+                {"prompt_count": len(visual_dna_prompts)},
                 result["data"],
                 execution_time
             )
@@ -160,36 +171,35 @@ class RevAIConnectorAgent:
     
     def _compress_prompt_for_revai(self, full_prompt: str) -> str:
         """
-        Intelligently optimize prompts for RevAI's 850-character limit (safe buffer from 1024 max)
-        while preserving professional photography elements and branding.
+        Optimize prompts for RevAI while ENFORCING Visual DNA compliance.
+        
+        CRITICAL: Must preserve Visual DNA rules and REMOVE photography elements.
         """
         if len(full_prompt) <= 850:
             return full_prompt
         
-        # Extract key visual elements for professional photography
-        photography_elements = []
-        subject_elements = []
+        # Extract ONLY Visual DNA compliant elements
+        visual_dna_elements = []
         brand_elements = []
+        forbidden_elements = []
         
-        # Photography technical elements
-        if any(word in full_prompt.lower() for word in ["shot on", "camera", "lens", "sony", "canon"]):
-            photography_elements.append("shot on professional camera")
-        if any(word in full_prompt.lower() for word in ["lighting", "golden hour", "natural"]):
-            photography_elements.append("natural lighting")
-        if any(word in full_prompt.lower() for word in ["depth of field", "f/", "85mm", "50mm"]):
-            photography_elements.append("shallow depth of field")
-        if any(word in full_prompt.lower() for word in ["editorial", "commercial", "corporate"]):
-            photography_elements.append("editorial photography style")
+        prompt_lower = full_prompt.lower()
         
-        # Subject and scene elements
-        if any(word in full_prompt.lower() for word in ["poker", "table", "cards", "chips"]):
-            subject_elements.append("corporate poker scene")
-        if any(word in full_prompt.lower() for word in ["bitcoin", "crypto", "financial"]):
-            subject_elements.append("Bitcoin financial theme")
-        if any(word in full_prompt.lower() for word in ["office", "boardroom", "conference"]):
-            subject_elements.append("professional office setting")
-        if any(word in full_prompt.lower() for word in ["executives", "business", "corporate"]):
-            subject_elements.append("business executives")
+        # MANDATORY Visual DNA elements to preserve
+        if "#000000" in full_prompt or "black background" in prompt_lower:
+            brand_elements.append("#000000 background")
+        if "#ff6c0d" in full_prompt or "pumpkin" in prompt_lower:
+            brand_elements.append("#ff6c0d orange")
+        if "#f9b208" in full_prompt or "yellow" in prompt_lower:
+            brand_elements.append("#f9b208 yellow")
+        if "blueprint" in prompt_lower or "technical" in prompt_lower:
+            visual_dna_elements.append("blueprint technical style")
+        if "flat design" in prompt_lower or "vector" in prompt_lower:
+            visual_dna_elements.append("flat vector design")
+        if "orthographic" in prompt_lower or "diagram" in prompt_lower:
+            visual_dna_elements.append("orthographic diagram")
+        
+        # Content detection for Visual DNA themes
         
         # Brand elements (no brand names mentioned)
         if any(word in full_prompt.lower() for word in ["navy", "#171717", "dark"]):
@@ -199,27 +209,40 @@ class RevAIConnectorAgent:
         if any(word in full_prompt.lower() for word in ["gold", "#F9B208"]):
             brand_elements.append("gold highlights")
         
-        # Build optimized prompt
-        tech_specs = photography_elements[:2]  # Max 2 technical elements
-        main_subject = subject_elements[:2]    # Max 2 subject elements
-        colors = brand_elements[:3]            # All color elements
+        # Build VISUAL DNA COMPLIANT prompt only
+        content_elements = []
+        if "bitcoin" in prompt_lower:
+            content_elements.append("Bitcoin financial diagram")
+        if "ethereum" in prompt_lower:
+            content_elements.append("Ethereum technical diagram")
         
-        # Create professional photography prompt
+        # Create STRICT Visual DNA compliant prompt
         compressed_parts = []
         
-        if tech_specs:
-            compressed_parts.append(", ".join(tech_specs))
-        if main_subject:
-            compressed_parts.append(", ".join(main_subject))
-        if colors:
-            compressed_parts.append(", ".join(colors))
+        # MANDATORY: Background and colors
+        compressed_parts.append("#000000 deep black background")
         
-        # Add professional quality markers
-        compressed_parts.append("professional business photography")
-        compressed_parts.append("high-end commercial style")
-        compressed_parts.append("natural authentic look")
+        # Add brand colors if detected
+        if brand_elements:
+            compressed_parts.extend(brand_elements[:2])
+        else:
+            compressed_parts.append("#ff6c0d orange accents")
         
-        compressed = ". ".join(compressed_parts)
+        # MANDATORY: Visual DNA style
+        compressed_parts.append("flat vector design")
+        compressed_parts.append("blueprint technical diagram")
+        compressed_parts.append("orthographic projection")
+        
+        # Content specific
+        if content_elements:
+            compressed_parts.extend(content_elements[:1])
+        
+        # CRITICAL: Enforce Visual DNA rules
+        compressed_parts.append("NO photography NO 3D NO gradients")
+        compressed_parts.append("geometric shapes white outlines")
+        compressed_parts.append("technical schematic style")
+        
+        compressed = ", ".join(compressed_parts)
         
         # Final safety check and truncation
         if len(compressed) > 850:

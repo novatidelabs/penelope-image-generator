@@ -1,0 +1,264 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BrandProfile",
+  "description": "JSON Schema for brand profiles in Two-Shot Prompting system, based on 'Mastering the Two-Shot Prompting Method for GPT-Image 1'",
+  "type": "object",
+  "properties": {
+    "brandName": { 
+      "type": "string",
+      "description": "Name or identifier of the brand"
+    },
+    "colors": {
+      "type": "object",
+      "description": "Brand color palette specification",
+      "properties": {
+        "primary": { 
+          "type": "string",
+          "description": "Primary brand color (hex code)",
+          "pattern": "^#[A-Fa-f0-9]{6}$"
+        },
+        "secondary": { 
+          "type": "array",
+          "description": "Secondary palette colors (hex codes)",
+          "items": {
+            "type": "string",
+            "pattern": "^#[A-Fa-f0-9]{6}$"
+          },
+          "minItems": 1,
+          "maxItems": 10
+        }
+      },
+      "required": ["primary"],
+      "additionalProperties": false
+    },
+    "styleDescriptors": {
+      "type": "array",
+      "description": "Keywords/phrases describing the brand's visual style",
+      "items": { 
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 50
+      },
+      "minItems": 1,
+      "maxItems": 15
+    },
+    "toneDescriptors": {
+      "type": "array",
+      "description": "Keywords for brand tone/mood",
+      "items": { 
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 30
+      },
+      "maxItems": 10
+    },
+    "forbiddenContent": {
+      "type": "array",
+      "description": "List of disallowed elements, styles, or content",
+      "items": { 
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 50
+      },
+      "maxItems": 20
+    },
+    "requiredElements": {
+      "type": "array",
+      "description": "List of elements that should appear if possible",
+      "items": { 
+        "type": "string",
+        "minLength": 5,
+        "maxLength": 100
+      },
+      "maxItems": 15
+    },
+    "compositionHints": {
+      "type": "array",
+      "description": "Composition or layout preferences",
+      "items": { 
+        "type": "string",
+        "minLength": 5,
+        "maxLength": 100
+      },
+      "maxItems": 15
+    },
+    "technicalConstraints": {
+      "type": "object",
+      "description": "Technical limitations and requirements",
+      "properties": {
+        "maxPromptLength": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 2000,
+          "description": "Maximum allowed prompt length in characters"
+        },
+        "aspectRatio": {
+          "type": "string",
+          "pattern": "^\\d+:\\d+$",
+          "description": "Required aspect ratio (e.g., '16:9')"
+        },
+        "resolution": {
+          "type": "string",
+          "pattern": "^\\d+x\\d+$",
+          "description": "Preferred resolution (e.g., '1920x1080')"
+        },
+        "colorCompliance": {
+          "type": "string",
+          "enum": ["strict", "flexible", "guidelines"],
+          "description": "Level of color compliance enforcement"
+        },
+        "logoPlacement": {
+          "type": "string",
+          "description": "Logo placement specification"
+        },
+        "edgeMargins": {
+          "type": "string",
+          "description": "Safe area margins specification"
+        },
+        "minimumTextSize": {
+          "type": "string",
+          "description": "Minimum text size requirements"
+        }
+      },
+      "additionalProperties": true
+    },
+    "contentTypeRules": {
+      "type": "object",
+      "description": "Rules specific to different content types",
+      "patternProperties": {
+        "^[a-z_]+$": {
+          "type": "object",
+          "properties": {
+            "template": { "type": "string" },
+            "validation": { "type": "string" },
+            "maxIcons": { "type": "integer", "minimum": 1, "maximum": 10 }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "qualityStandards": {
+      "type": "object",
+      "description": "Quality and compliance standards",
+      "properties": {
+        "minimumComplianceScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "requiredValidations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "professionalStandard": { "type": "string" },
+        "brandConsistency": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "revaiOptimization": {
+      "type": "object",
+      "description": "RevAI-specific optimization settings",
+      "properties": {
+        "photographyStyle": { "type": "string" },
+        "lightingSpec": { "type": "string" },
+        "antiAiTechniques": { "type": "string" },
+        "blueprintEnhancement": { "type": "string" },
+        "negativePromptSuggestions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "validationRules": {
+      "type": "object",
+      "description": "Detailed validation rules for automated checking",
+      "properties": {
+        "colorValidation": {
+          "type": "object",
+          "properties": {
+            "primaryMandatory": { "type": "boolean" },
+            "secondaryAllowed": {
+              "type": "array",
+              "items": { "type": "string", "pattern": "^#[A-Fa-f0-9]{6}$" }
+            },
+            "forbiddenColors": {
+              "type": "array", 
+              "items": { "type": "string", "pattern": "^#[A-Fa-f0-9]{6}$" }
+            },
+            "contrastMinimum": { "type": "number", "minimum": 1.0 }
+          },
+          "additionalProperties": true
+        },
+        "layoutValidation": {
+          "type": "object",
+          "properties": {
+            "aspectRatioEnforced": { "type": "string" },
+            "phiGridRequired": { "type": "boolean" },
+            "whitespaceMinimum": { "type": "string" },
+            "marginSafeArea": { "type": "string" }
+          },
+          "additionalProperties": true
+        },
+        "styleValidation": {
+          "type": "object",
+          "properties": {
+            "blueprintAestheticRequired": { "type": "boolean" },
+            "orthographicProjectionOnly": { "type": "boolean" },
+            "flatDesignEnforced": { "type": "boolean" },
+            "iconMaximum": { "type": "integer", "minimum": 1 }
+          },
+          "additionalProperties": true
+        },
+        "textValidation": {
+          "type": "object",
+          "properties": {
+            "figtreeOnly": { "type": "boolean" },
+            "whiteOnDarkRequired": { "type": "boolean" },
+            "minimalTextPrinciple": { "type": "boolean" },
+            "hierarchyRequired": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "examples": {
+      "type": "object",
+      "description": "Example prompts for reference",
+      "properties": {
+        "compliantPrompts": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Examples of brand-compliant prompts"
+        },
+        "nonCompliantPrompts": {
+          "type": "array", 
+          "items": { "type": "string" },
+          "description": "Examples of non-compliant prompts for training"
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Metadata about the brand profile",
+      "properties": {
+        "version": { "type": "string" },
+        "lastUpdated": { "type": "string", "format": "date" },
+        "specificationCompliance": { "type": "string" },
+        "rulesImplemented": { "type": "string" },
+        "createdBy": { "type": "string" },
+        "validatedBy": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "required": ["brandName", "colors", "styleDescriptors"],
+  "additionalProperties": false
+}
+

@@ -1,0 +1,19 @@
+{
+  "editorial_20250822_201323": {
+    "id": "editorial_20250822_201323",
+    "story_title": "Ethereum ETF Collection Impact",
+    "story_content": "Ethereum spot ETFs have collected 6.8% of total ETH supply into institutional vaults, permanently removing it from public trading and creating supply shortage.",
+    "financial_domain": "cryptocurrency",
+    "analogy_type": "architectural",
+    "universal_concept": "Secure vault collection system",
+    "generated_prompt": "A minimalist Saul Bass editorial illustration features a large transparent glass vault in the center with thick black outlines and orange bands orange coins with crypto symbols. geometric collection funnels with institution names. transparent vault with organized storage. percentage counters and depletion indicators. The composition maintains strict minimalism with clear spatial hierarchy. The composition uses Novatide's color palette: deep navy blue #0B1D4A background, bright orange #FF6C0D for primary elements, yellow #F9B208 for highlights, gray #A1A1AA for secondary elements, and white #FFFFFF for text. Vintage-inspired editorial illustration with stark geometric shapes and bold black outlines in the style of 1960s editorial posters. The design maintains professional editorial standards with high contrast, clear readability, and sophisticated visual hierarchy. 16:9 aspect ratio, vector-style precision, flat 2D design, maximum contrast optimization, editorial-grade composition. Architectural precision with structural clarity.",
+    "brand_compliance_score": 0.75,
+    "quality_metrics": {
+      "analogy_quality": 0.84,
+      "prompt_clarity": 1.0,
+      "universality_score": 0.9,
+      "complexity_optimization": 0.7
+    },
+    "generation_timestamp": "2025-08-22T20:13:23.329588"
+  }
+}

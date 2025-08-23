@@ -1,0 +1,166 @@
+{
+  "brandName": "Novatide",
+  "colors": {
+    "primary": "#ff6c0d",
+    "secondary": ["#000000", "#f9b208", "#ffffff"]
+  },
+  "styleDescriptors": [
+    "blueprint aesthetic",
+    "orthographic projection",
+    "high-impact visual metaphors",
+    "analytical precision",
+    "technical sophistication",
+    "financial authority",
+    "editorial magazine quality",
+    "geometric shapes",
+    "φ-grid positioning"
+  ],
+  "toneDescriptors": [
+    "authoritative",
+    "analytical", 
+    "professional",
+    "sophisticated",
+    "trustworthy",
+    "innovative",
+    "diagnostic"
+  ],
+  "forbiddenContent": [
+    "photography",
+    "photorealistic rendering",
+    "3D perspective effects",
+    "gradients",
+    "drop shadows",
+    "beveled edges",
+    "amateur aesthetics",
+    "cluttered compositions",
+    "non-figtree fonts",
+    "unauthorized colors",
+    "cliché financial imagery",
+    "stock photo cheesiness",
+    "cartoon elements",
+    "excessive detail"
+  ],
+  "requiredElements": [
+    "deep black background (#000000)",
+    "brand color accent (#ff6c0d)",
+    "16:9 aspect ratio",
+    "φ-grid positioning",
+    "high contrast ratios (>15:1)",
+    "figtree typography compliance",
+    "blueprint grid overlay",
+    "orthographic projection only"
+  ],
+  "compositionHints": [
+    "φ-grid intersection positioning",
+    "30% minimum whitespace",
+    "center focal point",
+    "ample negative space",
+    "movie poster style composition",
+    "high impact minimalism",
+    "asymmetrical balance for dynamic content",
+    "grid-based alignment for all elements"
+  ],
+  "technicalConstraints": {
+    "maxPromptLength": 850,
+    "aspectRatio": "16:9",
+    "resolution": "1920x1080",
+    "colorCompliance": "strict",
+    "logoPlacement": "top-right, 10% size, 30% opacity",
+    "edgeMargins": "5% safe area from borders",
+    "minimumTextSize": "20px for body, 70px for titles"
+  },
+  "contentTypeRules": {
+    "data_heavy": {
+      "template": "financial_data_chart",
+      "validation": "Must include quantitative data visualization",
+      "maxIcons": 3,
+      "gridEnhancement": true
+    },
+    "process_oriented": {
+      "template": "process_flow",
+      "validation": "Maximum 5 steps, clear progression",
+      "maxIcons": 5,
+      "arrowConnectors": true
+    },
+    "conceptual": {
+      "template": "concept_illustration",
+      "validation": "Single theme focus, analytical metaphors",
+      "maxIcons": 3,
+      "metaphoricalApproach": true
+    },
+    "comparative": {
+      "template": "comparison_infographic", 
+      "validation": "Balanced comparison, maximum 3 points per side",
+      "maxIcons": 6,
+      "dualColumnLayout": true
+    }
+  },
+  "qualityStandards": {
+    "minimumComplianceScore": 85,
+    "requiredValidations": [
+      "color_palette_strict",
+      "typography_compliance", 
+      "layout_grid_adherence",
+      "visual_dna_rules_3_1_to_5_18"
+    ],
+    "professionalStandard": "magazine-quality editorial visualization",
+    "brandConsistency": "unified identity across all outputs"
+  },
+  "revaiOptimization": {
+    "photographyStyle": "shot on Sony FX6, 85mm lens, f/2.8",
+    "lightingSpec": "softbox lighting, natural color grading",
+    "antiAiTechniques": "photojournalistic style, editorial photography",
+    "blueprintEnhancement": "flat orthographic technical drawing style",
+    "negativePromptSuggestions": [
+      "no photography",
+      "no 3D effects", 
+      "no gradients",
+      "no drop shadows",
+      "no realistic imagery"
+    ]
+  },
+  "validationRules": {
+    "colorValidation": {
+      "primaryMandatory": true,
+      "secondaryAllowed": ["#000000", "#f9b208", "#ffffff"],
+      "forbiddenColors": ["#ff0000", "#00ff00", "#0000ff"],
+      "contrastMinimum": 15.0
+    },
+    "layoutValidation": {
+      "aspectRatioEnforced": "16:9",
+      "phiGridRequired": true,
+      "whitespaceMinimum": "30%",
+      "marginSafeArea": "5%"
+    },
+    "styleValidation": {
+      "blueprintAestheticRequired": true,
+      "orthographicProjectionOnly": true,
+      "flatDesignEnforced": true,
+      "iconMaximum": 3
+    },
+    "textValidation": {
+      "figtreeOnly": true,
+      "whiteOnDarkRequired": true,
+      "minimalTextPrinciple": true,
+      "hierarchyRequired": ["Bold", "Regular"]
+    }
+  },
+  "examples": {
+    "compliantPrompts": [
+      "Professional editorial illustration of Bitcoin treasury analysis, blueprint aesthetic with orthographic projection, deep black background #000000, Novatide brand colors #ff6c0d accent, φ-grid positioning, 16:9 aspect ratio, flat design, high contrast, analytical precision style",
+      "Technical visualization of cryptocurrency market dynamics, high-impact visual metaphor, geometric shapes on deep black background, Novatide orange #ff6c0d highlights, blueprint grid overlay, orthographic projection, editorial magazine quality"
+    ],
+    "nonCompliantPrompts": [
+      "Realistic 3D rendering of Bitcoin with photo-realistic lighting and gradients",
+      "Colorful cartoon-style illustration with rainbow palette and drop shadows"
+    ]
+  },
+  "metadata": {
+    "version": "2.0",
+    "lastUpdated": "2025-01-12",
+    "specificationCompliance": "Visual DNA Specification – AI Alpha v2.0",
+    "rulesImplemented": "3.1-5.18",
+    "createdBy": "Novatide Labs AI Assistant",
+    "validatedBy": "Visual DNA Compliance Engine"
+  }
+}
