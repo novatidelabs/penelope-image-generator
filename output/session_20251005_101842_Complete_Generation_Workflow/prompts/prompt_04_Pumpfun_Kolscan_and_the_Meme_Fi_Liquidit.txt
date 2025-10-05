@@ -1,0 +1,54 @@
+STORY TITLE: Pump.fun, Kolscan, and the Meme Fi Liquidity Bet
+STORY ID: story_8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet_20250926_080948
+THEME: trading
+SENTIMENT: positive
+METAPHOR: Mechanical Exchange Engine
+COLOR PALETTE: Optimistic Growth Palette
+================================================================================
+
+STRUCTURED PROMPT FOR IMAGE GENERATION:
+--------------------------------------------------
+Editorial magazine cover illustration, Instagram Stories format 9:16 aspect ratio, pure Saul Bass aesthetic.
+
+CREATIVE CONCEPT:
+Mechanical Exchange Engine - Market mechanics, systematic trading, and value exchange processes
+
+VISUAL METAPHOR SYSTEM:
+- Primary Elements: Interlocking gear systems with precision engineering, Rotating exchange wheels and mechanical components, Value transfer chambers and transaction conduits, Mechanical precision indicators and gauges, Systematic rotation and exchange mechanisms
+- Composition Strategy: Mechanical precision with systematic exchange processes, interlocking components
+- Saul Bass Treatment: Precise mechanical forms with interlocking relationships, systematic rotation
+
+EDITORIAL COMPOSITION:
+- Format: Vertical Instagram Stories (9:16 aspect ratio)
+- Negative Space: 25% clear area at top for editorial text overlay
+- Visual Hierarchy: Asymmetrical balance with dramatic tension
+- Reading Flow: Strong vertical emphasis with polycentric focus
+
+COLOR PALETTE - Optimistic Growth Palette:
+- Background: #f4f4f5 (clean editorial base)
+- Primary Elements: #27272a (strong contrast)
+- Accent Highlights: #ff6c0d (strategic emphasis)
+- Secondary Details: #f9b208 (subtle support)
+- Emotional Tone: Confident and forward-moving
+- Color Description: Warm orange accents suggesting growth, opportunity, and positive market momentum
+
+SAUL BASS STYLE RULES:
+- Pure geometric abstraction with flat vector design
+- No gradients, 3D effects, or photographic elements
+- Sharp, clean edges with precise geometric relationships
+- High contrast editorial sophistication
+- Single soft elliptical shadow maximum
+- Minimal color palette with maximum impact
+- Readable and impactful at thumbnail size
+
+EDITORIAL STANDARDS:
+- Quality Level: The Economist/Wired magazine cover standard
+- Intellectual Sophistication: Abstract yet immediately comprehensible
+- Visual Impact: Dramatic geometric relationships through Systematic value exchange and market mechanics
+- Brand Alignment: Novatide editorial design system
+
+TECHNICAL SPECIFICATIONS:
+- Resolution: High-quality vector-style output
+- Aspect Ratio: Strict 9:16 for Instagram Stories format
+- Style: Editorial illustration, not decorative art
+- Complexity: Sophisticated simplicity - maximum impact, minimum elements

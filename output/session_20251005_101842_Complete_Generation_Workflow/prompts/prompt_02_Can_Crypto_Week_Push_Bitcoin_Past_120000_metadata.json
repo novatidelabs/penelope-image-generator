@@ -1,0 +1,47 @@
+{
+  "prompt_id": "prompt_02",
+  "story_id": "story_1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000__20250926_080948",
+  "story_title": "Can ‘Crypto Week’ Push Bitcoin Past $120,000",
+  "theme": "bitcoin",
+  "sentiment": "positive",
+  "metaphor": {
+    "name": "Digital Mountain Ascent",
+    "concept": "Value accumulation and digital scarcity through geometric elevation",
+    "elements": [
+      "Angular mountain peak with geometric steps",
+      "Golden ratio spiral pathway ascending upward",
+      "Crystalline summit with sharp, precise edges",
+      "Stepped progression platforms showing growth",
+      "Minimalist base representing solid foundation"
+    ]
+  },
+  "color_palette": {
+    "name": "Optimistic Growth Palette",
+    "colors": {
+      "background": "#f4f4f5",
+      "primary": "#27272a",
+      "accent": "#ff6c0d",
+      "secondary": "#f9b208"
+    },
+    "mood": "Confident and forward-moving"
+  },
+  "metadata": {
+    "story_analysis": {
+      "theme_detected": "bitcoin",
+      "sentiment_detected": "positive",
+      "analysis_source": "hybrid"
+    },
+    "creative_elements": {
+      "metaphor_name": "Digital Mountain Ascent",
+      "color_palette_name": "Optimistic Growth Palette",
+      "saul_bass_treatment": "Sharp angular forms with dramatic upward movement, minimal color palette for maximum impact"
+    },
+    "technical_specs": {
+      "aspect_ratio": "9:16",
+      "format": "Instagram Stories",
+      "style": "Saul Bass Editorial",
+      "quality_standard": "The Economist/Wired magazine cover"
+    }
+  },
+  "generation_timestamp": "2025-10-05T10:18:42.225187"
+}

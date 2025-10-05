@@ -1,0 +1,718 @@
+{
+  "session_id": "session_20250926_080947",
+  "timestamp": "2025-09-26T08:09:48.150031",
+  "summary": {
+    "total_stories": 9,
+    "total_analyses": 9,
+    "total_prompts": 9,
+    "total_images": 0,
+    "successful_images": 0,
+    "failed_images": 0,
+    "success_rate": 0,
+    "providers_used": [],
+    "processing_duration": 0.26051
+  },
+  "stories": [
+    {
+      "story": {
+        "id": "story_4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab_20250926_080948",
+        "title": "Ether’s 6.8% Supply Siphon How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab",
+        "content": "﻿# Ether’s 6.8% Supply Siphon: How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab\n\n\nBlackRock and Truth Social are turning to spot Ethereum ETFs in search of regulated yield, a shift that s...",
+        "source": "top_stories/4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.486181",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Yield’",
+          "Surpasses",
+          "Billion",
+          "Roughly",
+          "Macro",
+          "May",
+          "Loop",
+          "Approval",
+          "Headline",
+          "Together,"
+        ],
+        "sentiment": "positive",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.57,
+        "analysis_timestamp": "2025-09-26T08:09:48.139637"
+      },
+      "prompt": {
+        "id": "prompt_story_4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab_20250926_080948_20250926_080948",
+        "prompt_text": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork",
+        "full_prompt": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148132",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148212"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000__20250926_080948",
+        "title": "Can ‘Crypto Week’ Push Bitcoin Past $120,000",
+        "content": "﻿# Can ‘Crypto Week’ Push Bitcoin Past $120,000?\n\n\n# Bitcoin’s $118K Breakout: Institutional Tailwinds and Regulatory Hopes  \n\n\nWith Fed rate-cut bets building and core inflation refusing to fade, Bit...",
+        "source": "top_stories/1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000_.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.478244",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Persistent",
+          "Smell",
+          "Surpasses",
+          "Senate",
+          "Billion",
+          "Macro",
+          "Remaining",
+          "Exec",
+          "Vacuuming",
+          "21Shares"
+        ],
+        "sentiment": "positive",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.53,
+        "analysis_timestamp": "2025-09-26T08:09:48.140864"
+      },
+      "prompt": {
+        "id": "prompt_story_1 - Can ‘Crypto Week’ Push Bitcoin Past $120,000__20250926_080948_20250926_080948",
+        "prompt_text": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork",
+        "full_prompt": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148290",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148350"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest_20250926_080948",
+        "title": "MicroStrategy in Reverse Bit Digital Trades Bitcoin for a $173 Million Ether War Chest",
+        "content": "﻿# MicroStrategy in Reverse: Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest\n\n\n## From Bitcoin Bellwether to Ethereum Powerhouse: Bit Digital’s $173 M Treasury Pivot  \n\n\nBit Digital’...",
+        "source": "top_stories/5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.487576",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "May",
+          "More",
+          "Liquid",
+          "$172M",
+          "Are",
+          "Miner",
+          "Together,",
+          "U.S.",
+          "Holdings",
+          "Bitcoin:"
+        ],
+        "sentiment": "negative",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.72,
+        "analysis_timestamp": "2025-09-26T08:09:48.141681"
+      },
+      "prompt": {
+        "id": "prompt_story_5 - MicroStrategy in Reverse_ Bit Digital Trades 280 Bitcoin for a $173 Million Ether War Chest_20250926_080948_20250926_080948",
+        "prompt_text": "Conceptual artwork representing cryptocurrency and digital finance, symbolic elements, dramatic composition, professional illustration",
+        "full_prompt": "Conceptual artwork representing cryptocurrency and digital finance, symbolic elements, dramatic composition, professional illustration, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148417",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148471"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet_20250926_080948",
+        "title": "Pump.fun, Kolscan, and the Meme Fi Liquidity Bet",
+        "content": "﻿# Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet\n\n\n## Meme Momentum vs. Macro Gravity  \n\n\nBONK’s token popped 25 % in a single day, even eclipsing Pump.fun’s own platform volume—rotation risk in re...",
+        "source": "top_stories/8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.490689",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Critics",
+          "Likelihood",
+          "Coins",
+          "Regional",
+          "Bearish",
+          "Billion",
+          "Its",
+          "Macro",
+          "Free",
+          "Buys"
+        ],
+        "sentiment": "positive",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.53,
+        "analysis_timestamp": "2025-09-26T08:09:48.142353"
+      },
+      "prompt": {
+        "id": "prompt_story_8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet_20250926_080948_20250926_080948",
+        "prompt_text": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork",
+        "full_prompt": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148530",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148580"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_2 - How Long Before the Bitcoin Treasury Boom Bites Back__20250926_080948",
+        "title": "How Long Before the Bitcoin Treasury Boom Bites Back",
+        "content": "﻿# How Long Before the Bitcoin Treasury Boom Bites Back?\n\n\n## Can Boardrooms Corner the Float?  \nBoardrooms are swapping idle cash for roughly 730,000 Bitcoin, squeezing the free float of the world’s ...",
+        "source": "top_stories/2 - How Long Before the Bitcoin Treasury Boom Bites Back_.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.480296",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Boom",
+          "Know",
+          "Drawdown",
+          "Macro",
+          "Mitrade",
+          "Shrewd",
+          "Sustainability",
+          "Strategy,",
+          "Dice",
+          "Regulators"
+        ],
+        "sentiment": "negative",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.48,
+        "analysis_timestamp": "2025-09-26T08:09:48.143232"
+      },
+      "prompt": {
+        "id": "prompt_story_2 - How Long Before the Bitcoin Treasury Boom Bites Back__20250926_080948_20250926_080948",
+        "prompt_text": "Conceptual artwork representing cryptocurrency and digital finance, symbolic elements, dramatic composition, professional illustration",
+        "full_prompt": "Conceptual artwork representing cryptocurrency and digital finance, symbolic elements, dramatic composition, professional illustration, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148642",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148691"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_3 - Bitcoin, Wrapped_20250926_080948",
+        "title": "Bitcoin, Wrapped",
+        "content": "﻿# Bitcoin, Wrapped\n\n\n# IBIT’s Lightning Ascent: BlackRock’s Bitcoin ETF Redefines “Digital Gold”\n\n\nWall Street is quietly dissecting IBIT’s blueprint—after just 18 months, the fund custodies 700,000 ...",
+        "source": "top_stories/3 - Bitcoin, Wrapped.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.483411",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "growth",
+          "challenge"
+        ],
+        "main_entities": [
+          "Surpasses",
+          "Billion",
+          "Risk,",
+          "Regulators",
+          "Impacts",
+          "Blitz",
+          "U.S.",
+          "Historical",
+          "Lightning",
+          "Flash"
+        ],
+        "sentiment": "neutral",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.55,
+        "analysis_timestamp": "2025-09-26T08:09:48.144106"
+      },
+      "prompt": {
+        "id": "prompt_story_3 - Bitcoin, Wrapped_20250926_080948_20250926_080948",
+        "prompt_text": "Abstract visualization of cryptocurrency and digital finance, geometric composition, modern design, editorial style, professional artwork",
+        "full_prompt": "Abstract visualization of cryptocurrency and digital finance, geometric composition, modern design, editorial style, professional artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148749",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148798"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_7 - Platforms as Portfolios_20250926_080948",
+        "title": "Platforms as Portfolios",
+        "content": "﻿# Platforms as Portfolios\n\n\nRegulators at the U.S. SEC have now codified disclosure rules for multi-asset crypto ETFs, signaling that these products belong in mainstream asset-allocation conversation...",
+        "source": "top_stories/7 - Platforms as Portfolios.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-08-04T22:32:22.896325",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Approval",
+          "Deriv",
+          "Behind",
+          "Regulators",
+          "Two",
+          "Continues:",
+          "Prediction",
+          "U.S.",
+          "Wait",
+          "Cryptopolitan"
+        ],
+        "sentiment": "neutral",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.7,
+        "analysis_timestamp": "2025-09-26T08:09:48.145117"
+      },
+      "prompt": {
+        "id": "prompt_story_7 - Platforms as Portfolios_20250926_080948_20250926_080948",
+        "prompt_text": "Abstract visualization of cryptocurrency and digital finance, geometric composition, modern design, editorial style, professional artwork",
+        "full_prompt": "Abstract visualization of cryptocurrency and digital finance, geometric composition, modern design, editorial style, professional artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148857",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.148904"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_9 - The FTX Solana Overhang_20250926_080948",
+        "title": "The FTX Solana Overhang",
+        "content": "﻿# The FTX Solana Overhang\n\n\nA payout-blocking motion has stalled in Delaware bankruptcy court, extending the regulatory limbo over crypto’s US$837 million “Solana estate” segment [44][19].  \nMacro pu...",
+        "source": "top_stories/9 - The FTX Solana Overhang.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-30T13:54:27.491670",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "growth"
+        ],
+        "main_entities": [
+          "Post-2023",
+          "Billion",
+          "Macro",
+          "Free",
+          "Backlash",
+          "Versus",
+          "Impacts",
+          "U.S.",
+          "Expands",
+          "Price,"
+        ],
+        "sentiment": "negative",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.59,
+        "analysis_timestamp": "2025-09-26T08:09:48.146081"
+      },
+      "prompt": {
+        "id": "prompt_story_9 - The FTX Solana Overhang_20250926_080948_20250926_080948",
+        "prompt_text": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork",
+        "full_prompt": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.148962",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.149010"
+        }
+      },
+      "image": null
+    },
+    {
+      "story": {
+        "id": "story_10 - Can Solana Handle Bullish’s $1.4 Trillion Speed Test__20250926_080948",
+        "title": "Can Solana Handle Bullish’s $1.4 Trillion Speed Test",
+        "content": "﻿# Can Solana Handle Bullish’s $1.4 Trillion Speed Test?\n\n\nA Hong Kong–licensed exchange is shifting $1.4 trillion in trades onto Solana, testing whether public rails can finally clear Wall Street’s s...",
+        "source": "top_stories/10 - Can Solana Handle Bullish’s $1.4 Trillion Speed Test_.txt",
+        "type": "cryptocurrency",
+        "status": "analyzed",
+        "created_at": "2025-07-31T17:02:14.202311",
+        "metadata": {
+          "analysis_completed": true
+        }
+      },
+      "analysis": {
+        "key_themes": [
+          "technology",
+          "finance",
+          "cryptocurrency",
+          "business",
+          "growth"
+        ],
+        "main_entities": [
+          "Security",
+          "Regional",
+          "Dogecoin",
+          "Its",
+          "May",
+          "Validators:",
+          "Approval",
+          "Showdown",
+          "Bank",
+          "Make"
+        ],
+        "sentiment": "positive",
+        "visual_concepts": [
+          "circuit boards",
+          "digital networks",
+          "futuristic interfaces",
+          "charts and graphs",
+          "money symbols",
+          "trading floors",
+          "digital coins",
+          "blockchain visualization"
+        ],
+        "suggested_metaphors": [
+          "digital transformation as evolution",
+          "data as flowing water",
+          "market as ocean waves",
+          "investment as planting seeds",
+          "digital gold mining"
+        ],
+        "complexity_score": 0.51,
+        "analysis_timestamp": "2025-09-26T08:09:48.147061"
+      },
+      "prompt": {
+        "id": "prompt_story_10 - Can Solana Handle Bullish’s $1.4 Trillion Speed Test__20250926_080948_20250926_080948",
+        "prompt_text": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork",
+        "full_prompt": "Professional editorial illustration showing cryptocurrency and digital finance, dramatic lighting, high contrast, magazine cover style, detailed artwork, professional style, high quality, detailed, professional",
+        "prompt_type": "editorial",
+        "target_provider": "reve_ai",
+        "status": "validated",
+        "created_at": "2025-09-26T08:09:48.149069",
+        "optimization_params": {
+          "quality": "high",
+          "style": "professional"
+        },
+        "metadata": {
+          "validation_results": {
+            "length_check": true,
+            "quality_check": true,
+            "brand_compliance": true,
+            "provider_compatibility": true
+          },
+          "validation_timestamp": "2025-09-26T08:09:48.149120"
+        }
+      },
+      "image": null
+    }
+  ]
+}

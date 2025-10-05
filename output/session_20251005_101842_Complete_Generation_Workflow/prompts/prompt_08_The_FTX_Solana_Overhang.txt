@@ -1,0 +1,54 @@
+STORY TITLE: The FTX Solana Overhang
+STORY ID: story_9 - The FTX Solana Overhang_20250926_080948
+THEME: solana
+SENTIMENT: negative
+METAPHOR: High-Speed Processing Pipeline
+COLOR PALETTE: Cautionary Analysis Palette
+================================================================================
+
+STRUCTURED PROMPT FOR IMAGE GENERATION:
+--------------------------------------------------
+Editorial magazine cover illustration, Instagram Stories format 9:16 aspect ratio, pure Saul Bass aesthetic.
+
+CREATIVE CONCEPT:
+High-Speed Processing Pipeline - High-performance blockchain, scalability solutions, and processing efficiency
+
+VISUAL METAPHOR SYSTEM:
+- Primary Elements: Streamlined tubes with aerodynamic form design, Velocity indicators and dynamic speed lines, Compression chambers showing processing efficiency, Throughput meters and performance gauges, Parallel processing channels for scalability
+- Composition Strategy: Horizontal speed emphasis with compressed forms, dynamic flow direction
+- Saul Bass Treatment: Streamlined geometric forms with motion emphasis, compressed spatial relationships
+
+EDITORIAL COMPOSITION:
+- Format: Vertical Instagram Stories (9:16 aspect ratio)
+- Negative Space: 25% clear area at top for editorial text overlay
+- Visual Hierarchy: Asymmetrical balance with dramatic tension
+- Reading Flow: Strong vertical emphasis with polycentric focus
+
+COLOR PALETTE - Cautionary Analysis Palette:
+- Background: #f4f4f5 (clean editorial base)
+- Primary Elements: #27272a (strong contrast)
+- Accent Highlights: #e31c23 (strategic emphasis)
+- Secondary Details: #8b0000 (subtle support)
+- Emotional Tone: Alert and analytical
+- Color Description: Red accents indicating caution, risk analysis, and market warnings
+
+SAUL BASS STYLE RULES:
+- Pure geometric abstraction with flat vector design
+- No gradients, 3D effects, or photographic elements
+- Sharp, clean edges with precise geometric relationships
+- High contrast editorial sophistication
+- Single soft elliptical shadow maximum
+- Minimal color palette with maximum impact
+- Readable and impactful at thumbnail size
+
+EDITORIAL STANDARDS:
+- Quality Level: The Economist/Wired magazine cover standard
+- Intellectual Sophistication: Abstract yet immediately comprehensible
+- Visual Impact: Dramatic geometric relationships through Speed and efficiency in blockchain transaction processing
+- Brand Alignment: Novatide editorial design system
+
+TECHNICAL SPECIFICATIONS:
+- Resolution: High-quality vector-style output
+- Aspect Ratio: Strict 9:16 for Instagram Stories format
+- Style: Editorial illustration, not decorative art
+- Complexity: Sophisticated simplicity - maximum impact, minimum elements

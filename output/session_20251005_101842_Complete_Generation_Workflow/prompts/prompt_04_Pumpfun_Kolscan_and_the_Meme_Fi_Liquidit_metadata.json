@@ -1,0 +1,47 @@
+{
+  "prompt_id": "prompt_04",
+  "story_id": "story_8 - Pump.fun, Kolscan, and the Meme-Fi Liquidity Bet_20250926_080948",
+  "story_title": "Pump.fun, Kolscan, and the Meme Fi Liquidity Bet",
+  "theme": "trading",
+  "sentiment": "positive",
+  "metaphor": {
+    "name": "Mechanical Exchange Engine",
+    "concept": "Systematic value exchange and market mechanics",
+    "elements": [
+      "Interlocking gear systems with precision engineering",
+      "Rotating exchange wheels and mechanical components",
+      "Value transfer chambers and transaction conduits",
+      "Mechanical precision indicators and gauges",
+      "Systematic rotation and exchange mechanisms"
+    ]
+  },
+  "color_palette": {
+    "name": "Optimistic Growth Palette",
+    "colors": {
+      "background": "#f4f4f5",
+      "primary": "#27272a",
+      "accent": "#ff6c0d",
+      "secondary": "#f9b208"
+    },
+    "mood": "Confident and forward-moving"
+  },
+  "metadata": {
+    "story_analysis": {
+      "theme_detected": "trading",
+      "sentiment_detected": "positive",
+      "analysis_source": "hybrid"
+    },
+    "creative_elements": {
+      "metaphor_name": "Mechanical Exchange Engine",
+      "color_palette_name": "Optimistic Growth Palette",
+      "saul_bass_treatment": "Precise mechanical forms with interlocking relationships, systematic rotation"
+    },
+    "technical_specs": {
+      "aspect_ratio": "9:16",
+      "format": "Instagram Stories",
+      "style": "Saul Bass Editorial",
+      "quality_standard": "The Economist/Wired magazine cover"
+    }
+  },
+  "generation_timestamp": "2025-10-05T10:18:42.227172"
+}

@@ -1,0 +1,54 @@
+STORY TITLE: Bitcoin, Wrapped
+STORY ID: story_3 - Bitcoin, Wrapped_20250926_080948
+THEME: bitcoin
+SENTIMENT: neutral
+METAPHOR: Digital Mountain Ascent
+COLOR PALETTE: Balanced Editorial Palette
+================================================================================
+
+STRUCTURED PROMPT FOR IMAGE GENERATION:
+--------------------------------------------------
+Editorial magazine cover illustration, Instagram Stories format 9:16 aspect ratio, pure Saul Bass aesthetic.
+
+CREATIVE CONCEPT:
+Digital Mountain Ascent - Digital asset value accumulation, scarcity economics, and institutional adoption
+
+VISUAL METAPHOR SYSTEM:
+- Primary Elements: Angular mountain peak with geometric steps, Golden ratio spiral pathway ascending upward, Crystalline summit with sharp, precise edges, Stepped progression platforms showing growth, Minimalist base representing solid foundation
+- Composition Strategy: Vertical ascent with asymmetrical peak placement, emphasizing upward momentum
+- Saul Bass Treatment: Sharp angular forms with dramatic upward movement, minimal color palette for maximum impact
+
+EDITORIAL COMPOSITION:
+- Format: Vertical Instagram Stories (9:16 aspect ratio)
+- Negative Space: 25% clear area at top for editorial text overlay
+- Visual Hierarchy: Asymmetrical balance with dramatic tension
+- Reading Flow: Strong vertical emphasis with polycentric focus
+
+COLOR PALETTE - Balanced Editorial Palette:
+- Background: #f4f4f5 (clean editorial base)
+- Primary Elements: #27272a (strong contrast)
+- Accent Highlights: #367fba (strategic emphasis)
+- Secondary Details: #56666a (subtle support)
+- Emotional Tone: Balanced and authoritative
+- Color Description: Blue accents for objective editorial perspective and professional analysis
+
+SAUL BASS STYLE RULES:
+- Pure geometric abstraction with flat vector design
+- No gradients, 3D effects, or photographic elements
+- Sharp, clean edges with precise geometric relationships
+- High contrast editorial sophistication
+- Single soft elliptical shadow maximum
+- Minimal color palette with maximum impact
+- Readable and impactful at thumbnail size
+
+EDITORIAL STANDARDS:
+- Quality Level: The Economist/Wired magazine cover standard
+- Intellectual Sophistication: Abstract yet immediately comprehensible
+- Visual Impact: Dramatic geometric relationships through Value accumulation and digital scarcity through geometric elevation
+- Brand Alignment: Novatide editorial design system
+
+TECHNICAL SPECIFICATIONS:
+- Resolution: High-quality vector-style output
+- Aspect Ratio: Strict 9:16 for Instagram Stories format
+- Style: Editorial illustration, not decorative art
+- Complexity: Sophisticated simplicity - maximum impact, minimum elements

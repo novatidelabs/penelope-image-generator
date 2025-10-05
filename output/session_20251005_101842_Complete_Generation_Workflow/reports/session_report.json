@@ -1,0 +1,54 @@
+{
+  "session_info": {
+    "session_id": "session_20251005_101842",
+    "session_name": "Complete Generation Workflow",
+    "created_at": "2025-10-05T10:18:42.222436",
+    "duration": null
+  },
+  "statistics": {
+    "total_requests": 0,
+    "successful_generations": 0,
+    "failed_generations": 0,
+    "credit_exhausted_generations": 0,
+    "success_rate_percent": 0.0,
+    "total_credits_used": 0
+  },
+  "generated_images": [],
+  "configuration": {
+    "services_status": {
+      "reve_ai": {
+        "available": false,
+        "info": {
+          "status": "credit_exhausted",
+          "error": "Partner API budget has run out. Please add more funds in the API Budget edit panel and re-try the request.",
+          "credits_available": 14,
+          "credits_needed": 18
+        },
+        "last_checked": "2025-10-05T10:18:41.797303"
+      },
+      "midjourney": {
+        "available": true,
+        "info": {
+          "status": "connected",
+          "channel_accessible": true,
+          "recent_messages": 1,
+          "permissions": "read_messages"
+        },
+        "last_checked": "2025-10-05T10:18:42.219777"
+      }
+    },
+    "total_stories": 9,
+    "session_type": "complete_workflow"
+  },
+  "workflow_results": {
+    "prompts_generated": 9,
+    "prompts_saved": 9,
+    "reve_images_generated": 0,
+    "reve_credit_exhausted": 0,
+    "midjourney_images_downloaded": 2
+  },
+  "services_used": {
+    "reve_ai": false,
+    "midjourney": true
+  }
+}

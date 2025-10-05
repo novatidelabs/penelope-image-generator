@@ -1,0 +1,54 @@
+STORY TITLE: Ether’s 6.8% Supply Siphon How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab
+STORY ID: story_4 - Ether’s 6.8% Supply Siphon_ How Spot ETFs Turned Yield Hunger Into a $5 Billion Land Grab_20250926_080948
+THEME: etf
+SENTIMENT: positive
+METAPHOR: Institutional Funnel System
+COLOR PALETTE: Optimistic Growth Palette
+================================================================================
+
+STRUCTURED PROMPT FOR IMAGE GENERATION:
+--------------------------------------------------
+Editorial magazine cover illustration, Instagram Stories format 9:16 aspect ratio, pure Saul Bass aesthetic.
+
+CREATIVE CONCEPT:
+Institutional Funnel System - Institutional capital flows, traditional finance integration, regulated access
+
+VISUAL METAPHOR SYSTEM:
+- Primary Elements: Inverted triangular funnels with precision engineering, Directional flow arrows showing capital movement, Collection basin at convergence point, Multiple input streams from various sources, Filtering mechanisms for institutional requirements
+- Composition Strategy: Systematic channeling from multiple sources to single output, hierarchical flow
+- Saul Bass Treatment: Clean funnel shapes with directional emphasis, systematic geometric arrangement
+
+EDITORIAL COMPOSITION:
+- Format: Vertical Instagram Stories (9:16 aspect ratio)
+- Negative Space: 25% clear area at top for editorial text overlay
+- Visual Hierarchy: Asymmetrical balance with dramatic tension
+- Reading Flow: Strong vertical emphasis with polycentric focus
+
+COLOR PALETTE - Optimistic Growth Palette:
+- Background: #f4f4f5 (clean editorial base)
+- Primary Elements: #27272a (strong contrast)
+- Accent Highlights: #ff6c0d (strategic emphasis)
+- Secondary Details: #f9b208 (subtle support)
+- Emotional Tone: Confident and forward-moving
+- Color Description: Warm orange accents suggesting growth, opportunity, and positive market momentum
+
+SAUL BASS STYLE RULES:
+- Pure geometric abstraction with flat vector design
+- No gradients, 3D effects, or photographic elements
+- Sharp, clean edges with precise geometric relationships
+- High contrast editorial sophistication
+- Single soft elliptical shadow maximum
+- Minimal color palette with maximum impact
+- Readable and impactful at thumbnail size
+
+EDITORIAL STANDARDS:
+- Quality Level: The Economist/Wired magazine cover standard
+- Intellectual Sophistication: Abstract yet immediately comprehensible
+- Visual Impact: Dramatic geometric relationships through Traditional finance channeling into digital asset markets
+- Brand Alignment: Novatide editorial design system
+
+TECHNICAL SPECIFICATIONS:
+- Resolution: High-quality vector-style output
+- Aspect Ratio: Strict 9:16 for Instagram Stories format
+- Style: Editorial illustration, not decorative art
+- Complexity: Sophisticated simplicity - maximum impact, minimum elements

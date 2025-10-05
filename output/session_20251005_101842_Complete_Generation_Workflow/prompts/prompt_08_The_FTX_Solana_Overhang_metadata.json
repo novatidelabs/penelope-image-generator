@@ -1,0 +1,47 @@
+{
+  "prompt_id": "prompt_08",
+  "story_id": "story_9 - The FTX Solana Overhang_20250926_080948",
+  "story_title": "The FTX Solana Overhang",
+  "theme": "solana",
+  "sentiment": "negative",
+  "metaphor": {
+    "name": "High-Speed Processing Pipeline",
+    "concept": "Speed and efficiency in blockchain transaction processing",
+    "elements": [
+      "Streamlined tubes with aerodynamic form design",
+      "Velocity indicators and dynamic speed lines",
+      "Compression chambers showing processing efficiency",
+      "Throughput meters and performance gauges",
+      "Parallel processing channels for scalability"
+    ]
+  },
+  "color_palette": {
+    "name": "Cautionary Analysis Palette",
+    "colors": {
+      "background": "#f4f4f5",
+      "primary": "#27272a",
+      "accent": "#e31c23",
+      "secondary": "#8b0000"
+    },
+    "mood": "Alert and analytical"
+  },
+  "metadata": {
+    "story_analysis": {
+      "theme_detected": "solana",
+      "sentiment_detected": "negative",
+      "analysis_source": "hybrid"
+    },
+    "creative_elements": {
+      "metaphor_name": "High-Speed Processing Pipeline",
+      "color_palette_name": "Cautionary Analysis Palette",
+      "saul_bass_treatment": "Streamlined geometric forms with motion emphasis, compressed spatial relationships"
+    },
+    "technical_specs": {
+      "aspect_ratio": "9:16",
+      "format": "Instagram Stories",
+      "style": "Saul Bass Editorial",
+      "quality_standard": "The Economist/Wired magazine cover"
+    }
+  },
+  "generation_timestamp": "2025-10-05T10:18:42.230587"
+}
