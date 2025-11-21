@@ -1,0 +1,67 @@
+name: Notify Slack on PR Events to Develop
+
+on:
+  pull_request:
+    types: [opened, closed]
+    branches: [develop]
+
+jobs:
+  notify-created:
+    runs-on: ubuntu-latest
+    if: github.event.action == 'opened' && github.event.pull_request.base.ref == 'develop'
+    steps:
+      - name: Notify Slack - PR Created
+        uses: 8398a7/action-slack@v3
+        with:
+          status: custom
+          custom_payload: |
+            {
+              "text": ":bell: *New Pull Request Created!*",
+              "attachments": [
+                {
+                  "color": "#61ede6",
+                  "fields": [
+                    {"title": "Repository", "value": "${{ github.event.repository.name }}", "short": true},
+                    {"title": "Title", "value": "${{ github.event.pull_request.title }}", "short": true},
+                    {"title": "Source Branch", "value": "${{ github.event.pull_request.head.ref }}", "short": true},
+                    {"title": "Target Branch", "value": "${{ github.event.pull_request.base.ref }}", "short": true},
+                    {"title": "Author", "value": "${{ github.event.pull_request.user.login }}", "short": true},
+                    {"title": "PR Link", "value": "<${{ github.event.pull_request.html_url }}|View PR>", "short": true},
+                    {"title": "SonarQube", "value": "<${{ secrets.SONAR_HOST_URL }}/dashboard?id=${{ github.event.repository.name }}|View in SonarQube>", "short": true}
+                  ],
+                  "footer": "🔄 New PR ready for review!"
+                }
+              ]
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL_PENELOPE }}
+
+  notify-merged:
+    runs-on: ubuntu-latest
+    if: github.event.action == 'closed' && github.event.pull_request.merged == true && github.event.pull_request.base.ref == 'develop'
+    steps:
+      - name: Notify Slack - PR Merged
+        uses: 8398a7/action-slack@v3
+        with:
+          status: custom
+          custom_payload: |
+            {
+              "text": ":rocket: *Pull Request Merged!*",
+              "attachments": [
+                {
+                  "color": "#36a64f",
+                  "fields": [
+                    {"title": "Repository", "value": "${{ github.event.repository.name }}", "short": true},
+                    {"title": "Title", "value": "${{ github.event.pull_request.title }}", "short": true},
+                    {"title": "Source Branch", "value": "${{ github.event.pull_request.head.ref }}", "short": true},
+                    {"title": "Target Branch", "value": "${{ github.event.pull_request.base.ref }}", "short": true},
+                    {"title": "Author", "value": "${{ github.event.pull_request.user.login }}", "short": true},
+                    {"title": "PR Link", "value": "<${{ github.event.pull_request.html_url }}|View PR>", "short": true},
+                    {"title": "SonarQube", "value": "<${{ secrets.SONAR_HOST_URL }}/dashboard?id=${{ github.event.repository.name }}|View in SonarQube>", "short": true}
+                  ],
+                  "footer": "✅ Merge complete! Please run `git pull` to sync your local environment."
+                }
+              ]
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL_PENELOPE }}
